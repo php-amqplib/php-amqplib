@@ -126,11 +126,11 @@ If you are publishing many messages with identical properties (e.g., content typ
 ```php
 $properties = [
     'content_type' => 'text/plain',
-    'delivery_mode' => AMQPMessage::DELIVERY_MODE_PERSISTENT
+    'delivery_mode' => AMQPMessage::DELIVERY_MODE_PERSISTENT,
 ];
 
 // Create the message once
-$msg = new AMQPMessage("", $properties);
+$msg = new AMQPMessage('', $properties);
 
 // Loop and update only the body
 foreach ($data as $body) {
@@ -176,12 +176,10 @@ while (true) {
             $channel = $connection->channel();
         }
         
-        // Application logic
+        // Subscribe to single queue
         $channel->basic_consume('my_queue', '', false, false, false, false, $callback);
-        while ($channel->is_consuming()) {
-            $channel->wait();
-        }
-        
+        // Wait and process all incoming messages in an endless loop until connection exception or manual stop using self::stopConsume()
+        $channel->consume();       
     } catch (\PhpAmqpLib\Exception\AMQPException $e) {
         // Log and clean up
         if ($channel) {

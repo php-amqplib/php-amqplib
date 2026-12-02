@@ -1,5 +1,50 @@
 # Changelog
 
+## [v3.8.0](https://github.com/php-amqplib/php-amqplib/tree/v3.8.0) (2026-12-02)
+
+[Full Changelog](https://github.com/php-amqplib/php-amqplib/compare/v3.7.5...v3.8.0)
+
+**Implemented enhancements:**
+
+- AMQPChannel improvements and modernisation [\#1250](https://github.com/php-amqplib/php-amqplib/pull/1250) ([ramunasd](https://github.com/ramunasd))
+
+**Fixed bugs:**
+
+- queue\_declare silently returning null on timeout [\#1101](https://github.com/php-amqplib/php-amqplib/issues/1101)
+- Don't turn deprecations into exceptions during socket calls [\#1252](https://github.com/php-amqplib/php-amqplib/pull/1252) ([ramunasd](https://github.com/ramunasd))
+- fix: signal heartbeat test failing in dockerized environment [\#1251](https://github.com/php-amqplib/php-amqplib/pull/1251) ([ramunasd](https://github.com/ramunasd))
+
+**Security fixes:**
+
+- Replaced Httpful with Guzzle [\#1234](https://github.com/php-amqplib/php-amqplib/pull/1234) ([fazed](https://github.com/fazed))
+
+**Closed issues:**
+
+- set\_error\_handler changes PHP deprecations into hard failures [\#1243](https://github.com/php-amqplib/php-amqplib/issues/1243)
+
+**Merged pull requests:**
+
+- fix: PHPUnit warnings and deprecations [\#1253](https://github.com/php-amqplib/php-amqplib/pull/1253) ([ramunasd](https://github.com/ramunasd))
+- drop support for PHP7, update dependencies [\#1247](https://github.com/php-amqplib/php-amqplib/pull/1247) ([ramunasd](https://github.com/ramunasd))
+- Optimize hot paths: eliminate redundant strlen calls and use native pack [\#1233](https://github.com/php-amqplib/php-amqplib/pull/1233) ([Copilot](https://github.com/apps/copilot-swe-agent))
+
+## [v3.7.5](https://github.com/php-amqplib/php-amqplib/tree/v3.7.5) (2026-09-28)
+
+[Full Changelog](https://github.com/php-amqplib/php-amqplib/compare/v3.7.4...v3.7.5)
+
+**Implemented enhancements:**
+
+- Add support for phpseclib/phpseclib v4 [\#1246](https://github.com/php-amqplib/php-amqplib/pull/1246) ([gd6tm](https://github.com/gd6tm))
+
+**Closed issues:**
+
+- Functional tests fail on RabbitMQ 4.3+ \(transient\_nonexcl\_queues now denied by default\) [\#1241](https://github.com/php-amqplib/php-amqplib/issues/1241)
+- PHP 8.5 support / `ord()` failure. [\#1240](https://github.com/php-amqplib/php-amqplib/issues/1240)
+
+**Merged pull requests:**
+
+- tests: declare durable queues so the suite runs on RabbitMQ 4.3+ [\#1242](https://github.com/php-amqplib/php-amqplib/pull/1242) ([syedusmanali](https://github.com/syedusmanali))
+
 ## [v3.7.4](https://github.com/php-amqplib/php-amqplib/tree/v3.7.4) (2025-11-23)
 
 [Full Changelog](https://github.com/php-amqplib/php-amqplib/compare/v3.7.3...v3.7.4)
@@ -78,7 +123,7 @@
 
 **Merged pull requests:**
 
-- Trigger ssl\_protocol deprecation when it is really not null and not AMQPConnectionConfig instance [\#1163](https://github.com/php-amqplib/php-amqplib/pull/1163) ([SergeyKhrystenko](https://github.com/SergeyKhrystenko))
+- Trigger ssl\_protocol deprecation when it is really not null and not AMQPConnectionConfig instance [\#1163](https://github.com/php-amqplib/php-amqplib/pull/1163) ([SergiiKhrystenko](https://github.com/SergiiKhrystenko))
 
 ## [v3.6.1](https://github.com/php-amqplib/php-amqplib/tree/v3.6.1) (2024-02-07)
 
@@ -694,7 +739,7 @@
 - fix unknown var [\#681](https://github.com/php-amqplib/php-amqplib/pull/681) ([anarbekb](https://github.com/anarbekb))
 - Revert default SSL options [\#677](https://github.com/php-amqplib/php-amqplib/pull/677) ([ramunasd](https://github.com/ramunasd))
 - fix regression after \#675 due to too early changed flag [\#676](https://github.com/php-amqplib/php-amqplib/pull/676) ([ramunasd](https://github.com/ramunasd))
-- Ensure amqp client status is closed that network had been rst [\#675](https://github.com/php-amqplib/php-amqplib/pull/675) ([wjcgithub](https://github.com/wjcgithub))
+- Ensure amqp client status is closed that network had been rst [\#675](https://github.com/php-amqplib/php-amqplib/pull/675) ([evander-wang](https://github.com/evander-wang))
 
 ## [v2.9.1](https://github.com/php-amqplib/php-amqplib/tree/v2.9.1) (2019-03-26)
 
@@ -963,7 +1008,6 @@
 - don't throw an exception in an error handler [\#581](https://github.com/php-amqplib/php-amqplib/pull/581) ([deweller](https://github.com/deweller))
 - Cleanup serialized\_properties on property set [\#577](https://github.com/php-amqplib/php-amqplib/pull/577) ([p-golovin](https://github.com/p-golovin))
 - Annotate at @throws \ErrorException at AbstractChannel::wait [\#575](https://github.com/php-amqplib/php-amqplib/pull/575) ([nohponex](https://github.com/nohponex))
-- Structuring tests [\#574](https://github.com/php-amqplib/php-amqplib/pull/574) ([ghost](https://github.com/ghost))
 - Test with php 5.3 and 7.2 [\#569](https://github.com/php-amqplib/php-amqplib/pull/569) ([snapshotpl](https://github.com/snapshotpl))
 - Add extended datatype for bytes [\#568](https://github.com/php-amqplib/php-amqplib/pull/568) ([masell](https://github.com/masell))
 - Fwrite \ErrorException not being thrown to the top function call when doing basic\_publish [\#564](https://github.com/php-amqplib/php-amqplib/pull/564) ([dp-indrak](https://github.com/dp-indrak))
