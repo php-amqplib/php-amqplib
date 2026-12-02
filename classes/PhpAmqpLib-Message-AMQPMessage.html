@@ -6,11 +6,14 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base href="../">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png"/>
     <link rel="icon" href="images/favicon.ico"/>
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png"/>
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/base.css">
             <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
         <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="css/template.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0/css/all.min.css" integrity="sha256-ybRkN9dBjhcS2qrW1z+hfCxq+1aBdwyQM5wlQoQVt/0=" crossorigin="anonymous" />
@@ -19,6 +22,7 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-highlight/prism-line-highlight.css">
                 <script src="https://cdn.jsdelivr.net/npm/fuse.js@3.4.6"></script>
         <script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
+        <script src="js/template.js"></script>
         <script src="js/search.js"></script>
         <script defer src="js/searchIndex.js"></script>
     </head>
@@ -52,8 +56,8 @@
 <label class="phpdocumentor-sidebar__menu-icon" for="sidebar-button">
     Menu
 </label>
-<aside class="phpdocumentor-column -four phpdocumentor-sidebar">
-                    <section class="phpdocumentor-sidebar__category">
+<aside class="phpdocumentor-column -three phpdocumentor-sidebar">
+                    <section class="phpdocumentor-sidebar__category -namespaces">
             <h2 class="phpdocumentor-sidebar__category-header">Namespaces</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="namespaces/phpamqplib.html" class="">PhpAmqpLib</a>
@@ -90,7 +94,7 @@
             </ul>
 
                         </section>
-                <section class="phpdocumentor-sidebar__category">
+                <section class="phpdocumentor-sidebar__category -packages">
             <h2 class="phpdocumentor-sidebar__category-header">Packages</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="packages/PhpAmqpLib.html" class="">PhpAmqpLib</a>
@@ -98,21 +102,22 @@
 
                         </section>
             
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -reports">
         <h2 class="phpdocumentor-sidebar__category-header">Reports</h2>
                 <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/deprecated.html">Deprecated</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/errors.html">Errors</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/markers.html">Markers</a></h3>
     </section>
 
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -indices">
         <h2 class="phpdocumentor-sidebar__category-header">Indices</h2>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="indices/files.html">Files</a></h3>
     </section>
 </aside>
 
-            <div class="phpdocumentor-column -eight phpdocumentor-content">
-                    <ul class="phpdocumentor-breadcrumbs">
+            <div class="phpdocumentor-column -nine phpdocumentor-content">
+                                <section>
+                                        <ul class="phpdocumentor-breadcrumbs">
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/phpamqplib.html">PhpAmqpLib</a></li>
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/phpamqplib-message.html">Message</a></li>
     </ul>
@@ -132,6 +137,11 @@
     
     </h2>
 
+<div class="phpdocumentor-label-line">
+
+
+</div>
+
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
@@ -145,151 +155,160 @@
 
 
 
-
-
-
-
+    
+    
 <h3 id="toc">
     Table of Contents
-    <a href="#toc" class="headerlink"><i class="fas fa-link"></i></a>
+    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#toc" class="headerlink"><i class="fas fa-link"></i></a>
+
 </h3>
 
+
+
+
+
+
+
+<h4 id="toc-constants">
+    Constants
+    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#toc-constants" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
 <dl class="phpdocumentor-table-of-contents">
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#constant_DELIVERY_MODE_NON_PERSISTENT">DELIVERY_MODE_NON_PERSISTENT</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#constant_DELIVERY_MODE_NON_PERSISTENT">DELIVERY_MODE_NON_PERSISTENT</a>
     <span>
-        &nbsp;= 1                            </span>
+        &nbsp;: mixed&nbsp;= 1                            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#constant_DELIVERY_MODE_PERSISTENT">DELIVERY_MODE_PERSISTENT</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#constant_DELIVERY_MODE_PERSISTENT">DELIVERY_MODE_PERSISTENT</a>
     <span>
-        &nbsp;= 2                            </span>
+        &nbsp;: mixed&nbsp;= 2                            </span>
 </dt>
-<dd></dd>
 
-                    <dt class="phpdocumentor-table-of-contents__entry -property -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_body">$body</a>
+    </dl>
+
+
+<h4 id="toc-properties">
+    Properties
+    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#toc-properties" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
+<dl class="phpdocumentor-table-of-contents">
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="-deprecated" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_body">$body</a>
     <span>
                         &nbsp;: string            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_body_size">$body_size</a>
+    <a class="-deprecated" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_body_size">$body_size</a>
     <span>
                         &nbsp;: int            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_content_encoding">$content_encoding</a>
+    <a class="-deprecated" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_content_encoding">$content_encoding</a>
     <span>
                         &nbsp;: string            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_is_truncated">$is_truncated</a>
+    <a class="-deprecated" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_is_truncated">$is_truncated</a>
     <span>
                         &nbsp;: bool            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_properties">$properties</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_properties">$properties</a>
     <span>
                         &nbsp;: array&lt;string|int, mixed&gt;            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_propertyDefinitions">$propertyDefinitions</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_propertyDefinitions">$propertyDefinitions</a>
     <span>
                         &nbsp;: array&lt;string|int, mixed&gt;            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_serialized_properties">$serialized_properties</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_serialized_properties">$serialized_properties</a>
     <span>
                         &nbsp;: null|string            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_channel">$channel</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_channel">$channel</a>
     <span>
                         &nbsp;: <a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a>|null            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_consumerTag">$consumerTag</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_consumerTag">$consumerTag</a>
     <span>
                         &nbsp;: string|null            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_deliveryTag">$deliveryTag</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_deliveryTag">$deliveryTag</a>
     <span>
                         &nbsp;: int            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_exchange">$exchange</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_exchange">$exchange</a>
     <span>
                         &nbsp;: string|null            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_messageCount">$messageCount</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_messageCount">$messageCount</a>
     <span>
                         &nbsp;: int|null            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_redelivered">$redelivered</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_redelivered">$redelivered</a>
     <span>
                         &nbsp;: bool|null            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_responded">$responded</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_responded">$responded</a>
     <span>
                         &nbsp;: bool            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_routingKey">$routingKey</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_routingKey">$routingKey</a>
     <span>
                         &nbsp;: string|null            </span>
 </dt>
-<dd></dd>
 
-                <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method___construct">__construct()</a>
+    </dl>
+
+<h4 id="toc-methods">
+    Methods
+    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#toc-methods" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
+<dl class="phpdocumentor-table-of-contents">
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method___construct">__construct()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_ack">ack()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_ack">ack()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
 <dd>Acknowledge one or more messages.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_get">get()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_get">get()</a>
     <span>
                                 &nbsp;: mixed|<a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a>    </span>
 </dt>
@@ -297,77 +316,68 @@
 and if present - the &#039;delivery_info&#039; dictionary.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_get_properties">get_properties()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_get_properties">get_properties()</a>
     <span>
                                 &nbsp;: array&lt;string|int, mixed&gt;    </span>
 </dt>
 <dd>Returns the properties content</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getBody">getBody()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getBody">getBody()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getBodySize">getBodySize()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getBodySize">getBodySize()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getChannel">getChannel()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getChannel">getChannel()</a>
     <span>
                                 &nbsp;: <a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a>|null    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getConsumerTag">getConsumerTag()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getConsumerTag">getConsumerTag()</a>
     <span>
                                 &nbsp;: string|null    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getContentEncoding">getContentEncoding()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getContentEncoding">getContentEncoding()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getDeliveryTag">getDeliveryTag()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getDeliveryTag">getDeliveryTag()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getExchange">getExchange()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getExchange">getExchange()</a>
     <span>
                                 &nbsp;: string|null    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getMessageCount">getMessageCount()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getMessageCount">getMessageCount()</a>
     <span>
                                 &nbsp;: int|null    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getRoutingKey">getRoutingKey()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getRoutingKey">getRoutingKey()</a>
     <span>
                                 &nbsp;: string|null    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_has">has()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_has">has()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
@@ -375,21 +385,19 @@ and if present - the &#039;delivery_info&#039; dictionary.</dd>
 or if present - in the &#039;delivery_info&#039; dictionary.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_isRedelivered">isRedelivered()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_isRedelivered">isRedelivered()</a>
     <span>
                                 &nbsp;: bool|null    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_isTruncated">isTruncated()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_isTruncated">isTruncated()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_load_properties">load_properties()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_load_properties">load_properties()</a>
     <span>
                                 &nbsp;: $this    </span>
 </dt>
@@ -399,21 +407,21 @@ into a dictionary stored in this object as an attribute named
 &#039;properties&#039;.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_nack">nack()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_nack">nack()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
 <dd>Reject one or more incoming messages.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_reject">reject()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_reject">reject()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
 <dd>Reject an incoming message.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_serialize_properties">serialize_properties()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_serialize_properties">serialize_properties()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
@@ -422,83 +430,74 @@ raw bytes making up a set of property flags and a property
 list, suitable for putting into a content frame header.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_set">set()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_set">set()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
 <dd>Sets a property value</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setBody">setBody()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setBody">setBody()</a>
     <span>
                                 &nbsp;: $this    </span>
 </dt>
 <dd>Sets the message payload</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setBodySize">setBodySize()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setBodySize">setBodySize()</a>
     <span>
                                 &nbsp;: <a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a>    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setChannel">setChannel()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setChannel">setChannel()</a>
     <span>
                                 &nbsp;: $this    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setConsumerTag">setConsumerTag()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setConsumerTag">setConsumerTag()</a>
     <span>
                                 &nbsp;: $this    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setDeliveryInfo">setDeliveryInfo()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setDeliveryInfo">setDeliveryInfo()</a>
     <span>
                                 &nbsp;: $this    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setDeliveryTag">setDeliveryTag()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setDeliveryTag">setDeliveryTag()</a>
     <span>
                                 &nbsp;: $this    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setIsTruncated">setIsTruncated()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setIsTruncated">setIsTruncated()</a>
     <span>
                                 &nbsp;: <a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a>    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setMessageCount">setMessageCount()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setMessageCount">setMessageCount()</a>
     <span>
                                 &nbsp;: $this    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_assertUnacked">assertUnacked()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_assertUnacked">assertUnacked()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_onResponse">onResponse()</a>
+    <a class="" href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_onResponse">onResponse()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
-<dd></dd>
 
-        </dl>
+    </dl>
 
 
 
@@ -507,11 +506,13 @@ list, suitable for putting into a content frame header.</dd>
         <h3 class="phpdocumentor-elements__header" id="constants">
             Constants
             <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#constants" class="headerlink"><i class="fas fa-link"></i></a>
+
         </h3>
                     <article class="phpdocumentor-element -constant -public ">
     <h4 class="phpdocumentor-element__name" id="constant_DELIVERY_MODE_NON_PERSISTENT">
         DELIVERY_MODE_NON_PERSISTENT
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#constant_DELIVERY_MODE_NON_PERSISTENT" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
 
     <aside class="phpdocumentor-element-found-in">
@@ -522,6 +523,7 @@ list, suitable for putting into a content frame header.</dd>
     </aside>
 
     
+    
     <code class="phpdocumentor-signature phpdocumentor-code ">
     <span class="phpdocumentor-signature__visibility">public</span>
         <span class="phpdocumentor-signature__type">mixed</span>
@@ -530,17 +532,17 @@ list, suitable for putting into a content frame header.</dd>
 </code>
 
 
-        <section class="phpdocumentor-description"></section>
-
-        <section class="phpdocumentor-description"></section>
-
+    
+    
     
 
-</article>
+        
+    </article>
                     <article class="phpdocumentor-element -constant -public ">
     <h4 class="phpdocumentor-element__name" id="constant_DELIVERY_MODE_PERSISTENT">
         DELIVERY_MODE_PERSISTENT
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#constant_DELIVERY_MODE_PERSISTENT" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
 
     <aside class="phpdocumentor-element-found-in">
@@ -551,6 +553,7 @@ list, suitable for putting into a content frame header.</dd>
     </aside>
 
     
+    
     <code class="phpdocumentor-signature phpdocumentor-code ">
     <span class="phpdocumentor-signature__visibility">public</span>
         <span class="phpdocumentor-signature__type">mixed</span>
@@ -559,13 +562,12 @@ list, suitable for putting into a content frame header.</dd>
 </code>
 
 
-        <section class="phpdocumentor-description"></section>
-
-        <section class="phpdocumentor-description"></section>
-
+    
+    
     
 
-</article>
+        
+    </article>
             </section>
 
         
@@ -573,51 +575,21 @@ list, suitable for putting into a content frame header.</dd>
         <h3 class="phpdocumentor-elements__header" id="properties">
             Properties
             <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#properties" class="headerlink"><i class="fas fa-link"></i></a>
+
         </h3>
                     <article
         class="
             phpdocumentor-element
             -property
             -public
-                                                        "
+                        -deprecated                                            "
 >
     <h4 class="phpdocumentor-element__name" id="property_body">
         $body
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_body" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">19</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-        <span class="phpdocumentor-signature__type">string</span>
-    <span class="phpdocumentor-signature__name">$body</span>
-    </code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -public
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_body_size">
-        $body_size
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_body_size" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
@@ -627,15 +599,26 @@ list, suitable for putting into a content frame header.</dd>
     </aside>
 
     
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-        <span class="phpdocumentor-signature__type">int</span>
-    <span class="phpdocumentor-signature__name">$body_size</span>
+                <div class="phpdocumentor-admonition">
+        <svg class="phpdocumentor-admonition__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+            <article>
+                <p>Will be removed in version 4.0, use getBody() instead.</p>
+
+            </article>
+        </div>
+    
+    <code class="phpdocumentor-code phpdocumentor-signature -deprecated">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string</span>
+    <span class="phpdocumentor-signature__name">$body</span>
     </code>
 
     
     
     
+
+        
+        
 
 </article>
                     <article
@@ -643,13 +626,14 @@ list, suitable for putting into a content frame header.</dd>
             phpdocumentor-element
             -property
             -public
-                                                        "
+                        -deprecated                                            "
 >
-    <h4 class="phpdocumentor-element__name" id="property_content_encoding">
-        $content_encoding
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_content_encoding" class="headerlink"><i class="fas fa-link"></i></a>
+    <h4 class="phpdocumentor-element__name" id="property_body_size">
+        $body_size
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_body_size" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
@@ -659,15 +643,26 @@ list, suitable for putting into a content frame header.</dd>
     </aside>
 
     
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-        <span class="phpdocumentor-signature__type">string</span>
-    <span class="phpdocumentor-signature__name">$content_encoding</span>
+                <div class="phpdocumentor-admonition">
+        <svg class="phpdocumentor-admonition__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+            <article>
+                <p>Will be removed in version 4.0, use getBodySize() instead.</p>
+
+            </article>
+        </div>
+    
+    <code class="phpdocumentor-code phpdocumentor-signature -deprecated">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">int</span>
+    <span class="phpdocumentor-signature__name">$body_size</span>
     </code>
 
     
     
     
+
+        
+        
 
 </article>
                     <article
@@ -675,241 +670,14 @@ list, suitable for putting into a content frame header.</dd>
             phpdocumentor-element
             -property
             -public
-                                                        "
+                        -deprecated                                            "
 >
-    <h4 class="phpdocumentor-element__name" id="property_is_truncated">
-        $is_truncated
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_is_truncated" class="headerlink"><i class="fas fa-link"></i></a>
+    <h4 class="phpdocumentor-element__name" id="property_content_encoding">
+        $content_encoding
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_content_encoding" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">25</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-        <span class="phpdocumentor-signature__type">bool</span>
-    <span class="phpdocumentor-signature__name">$is_truncated</span>
-     = <span class="phpdocumentor-signature__default-value">false</span></code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_properties">
-        $properties
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_properties" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">62</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">array&lt;string|int, mixed&gt;</span>
-    <span class="phpdocumentor-signature__name">$properties</span>
-     = <span class="phpdocumentor-signature__default-value">array()</span></code>
-
-    
-        <section class="phpdocumentor-description"><p>Properties content</p>
-</section>
-
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-            -static                                            "
->
-    <h4 class="phpdocumentor-element__name" id="property_propertyDefinitions">
-        $propertyDefinitions
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_propertyDefinitions" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">68</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-    <span class="phpdocumentor-signature__static">static</span>    <span class="phpdocumentor-signature__type">array&lt;string|int, mixed&gt;</span>
-    <span class="phpdocumentor-signature__name">$propertyDefinitions</span>
-     = <span class="phpdocumentor-signature__default-value">array(&#039;content_type&#039; =&gt; &#039;shortstr&#039;, &#039;content_encoding&#039; =&gt; &#039;shortstr&#039;, &#039;application_headers&#039; =&gt; &#039;table_object&#039;, &#039;delivery_mode&#039; =&gt; &#039;octet&#039;, &#039;priority&#039; =&gt; &#039;octet&#039;, &#039;correlation_id&#039; =&gt; &#039;shortstr&#039;, &#039;reply_to&#039; =&gt; &#039;shortstr&#039;, &#039;expiration&#039; =&gt; &#039;shortstr&#039;, &#039;message_id&#039; =&gt; &#039;shortstr&#039;, &#039;timestamp&#039; =&gt; &#039;timestamp&#039;, &#039;type&#039; =&gt; &#039;shortstr&#039;, &#039;user_id&#039; =&gt; &#039;shortstr&#039;, &#039;app_id&#039; =&gt; &#039;shortstr&#039;, &#039;cluster_id&#039; =&gt; &#039;shortstr&#039;)</span></code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_serialized_properties">
-        $serialized_properties
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_serialized_properties" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">65</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">null|string</span>
-    <span class="phpdocumentor-signature__name">$serialized_properties</span>
-    </code>
-
-    
-        <section class="phpdocumentor-description"><p>Compiled properties</p>
-</section>
-
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -private
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_channel">
-        $channel
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_channel" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">49</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">private</span>
-        <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a>|null</span>
-    <span class="phpdocumentor-signature__name">$channel</span>
-    </code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -private
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_consumerTag">
-        $consumerTag
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_consumerTag" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">34</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">private</span>
-        <span class="phpdocumentor-signature__type">string|null</span>
-    <span class="phpdocumentor-signature__name">$consumerTag</span>
-    </code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -private
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_deliveryTag">
-        $deliveryTag
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_deliveryTag" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">31</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">private</span>
-        <span class="phpdocumentor-signature__type">int</span>
-    <span class="phpdocumentor-signature__name">$deliveryTag</span>
-    </code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -private
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_exchange">
-        $exchange
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_exchange" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
@@ -919,15 +687,185 @@ list, suitable for putting into a content frame header.</dd>
     </aside>
 
     
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">private</span>
-        <span class="phpdocumentor-signature__type">string|null</span>
-    <span class="phpdocumentor-signature__name">$exchange</span>
+                <div class="phpdocumentor-admonition">
+        <svg class="phpdocumentor-admonition__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+            <article>
+                <p>Will be removed in version 4.0, use getContentEncoding() instead.</p>
+
+            </article>
+        </div>
+    
+    <code class="phpdocumentor-code phpdocumentor-signature -deprecated">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string</span>
+    <span class="phpdocumentor-signature__name">$content_encoding</span>
     </code>
 
     
     
     
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                        -deprecated                                            "
+>
+    <h4 class="phpdocumentor-element__name" id="property_is_truncated">
+        $is_truncated
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_is_truncated" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">34</span>
+
+    </aside>
+
+    
+                <div class="phpdocumentor-admonition">
+        <svg class="phpdocumentor-admonition__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+            <article>
+                <p>Will be removed in version 4.0, use isTruncated() instead.</p>
+
+            </article>
+        </div>
+    
+    <code class="phpdocumentor-code phpdocumentor-signature -deprecated">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">bool</span>
+    <span class="phpdocumentor-signature__name">$is_truncated</span>
+     = <span class="phpdocumentor-signature__default-value">false</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_properties">
+        $properties
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_properties" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">74</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">array&lt;string|int, mixed&gt;</span>
+    <span class="phpdocumentor-signature__name">$properties</span>
+     = <span class="phpdocumentor-signature__default-value">array()</span></code>
+
+    
+        <section class="phpdocumentor-description"><p>Properties content</p>
+</section>
+
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+            -static                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="property_propertyDefinitions">
+        $propertyDefinitions
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_propertyDefinitions" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">80</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+        <span class="phpdocumentor-signature__static">static</span>    <span class="phpdocumentor-signature__type">array&lt;string|int, mixed&gt;</span>
+    <span class="phpdocumentor-signature__name">$propertyDefinitions</span>
+     = <span class="phpdocumentor-signature__default-value">array(&#039;content_type&#039; =&gt; &#039;shortstr&#039;, &#039;content_encoding&#039; =&gt; &#039;shortstr&#039;, &#039;application_headers&#039; =&gt; &#039;table_object&#039;, &#039;delivery_mode&#039; =&gt; &#039;octet&#039;, &#039;priority&#039; =&gt; &#039;octet&#039;, &#039;correlation_id&#039; =&gt; &#039;shortstr&#039;, &#039;reply_to&#039; =&gt; &#039;shortstr&#039;, &#039;expiration&#039; =&gt; &#039;shortstr&#039;, &#039;message_id&#039; =&gt; &#039;shortstr&#039;, &#039;timestamp&#039; =&gt; &#039;timestamp&#039;, &#039;type&#039; =&gt; &#039;shortstr&#039;, &#039;user_id&#039; =&gt; &#039;shortstr&#039;, &#039;app_id&#039; =&gt; &#039;shortstr&#039;, &#039;cluster_id&#039; =&gt; &#039;shortstr&#039;)</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_serialized_properties">
+        $serialized_properties
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_serialized_properties" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">77</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">null|string</span>
+    <span class="phpdocumentor-signature__name">$serialized_properties</span>
+    </code>
+
+    
+        <section class="phpdocumentor-description"><p>Compiled properties</p>
+</section>
+
+    
+
+        
+        
 
 </article>
                     <article
@@ -935,13 +873,51 @@ list, suitable for putting into a content frame header.</dd>
             phpdocumentor-element
             -property
             -private
-                                                        "
+                                                                    "
 >
-    <h4 class="phpdocumentor-element__name" id="property_messageCount">
-        $messageCount
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_messageCount" class="headerlink"><i class="fas fa-link"></i></a>
+    <h4 class="phpdocumentor-element__name" id="property_channel">
+        $channel
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_channel" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">61</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a>|null</span>
+    <span class="phpdocumentor-signature__name">$channel</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_consumerTag">
+        $consumerTag
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_consumerTag" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
@@ -951,47 +927,19 @@ list, suitable for putting into a content frame header.</dd>
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">private</span>
-        <span class="phpdocumentor-signature__type">int|null</span>
-    <span class="phpdocumentor-signature__name">$messageCount</span>
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$consumerTag</span>
     </code>
 
     
     
     
 
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -private
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_redelivered">
-        $redelivered
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_redelivered" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">37</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">private</span>
-        <span class="phpdocumentor-signature__type">bool|null</span>
-    <span class="phpdocumentor-signature__name">$redelivered</span>
-    </code>
-
-    
-    
-    
+        
+        
 
 </article>
                     <article
@@ -999,45 +947,14 @@ list, suitable for putting into a content frame header.</dd>
             phpdocumentor-element
             -property
             -private
-                                                        "
+                                                                    "
 >
-    <h4 class="phpdocumentor-element__name" id="property_responded">
-        $responded
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_responded" class="headerlink"><i class="fas fa-link"></i></a>
+    <h4 class="phpdocumentor-element__name" id="property_deliveryTag">
+        $deliveryTag
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_deliveryTag" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">52</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">private</span>
-        <span class="phpdocumentor-signature__type">bool</span>
-    <span class="phpdocumentor-signature__name">$responded</span>
-     = <span class="phpdocumentor-signature__default-value">false</span></code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -private
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_routingKey">
-        $routingKey
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_routingKey" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
@@ -1047,15 +964,204 @@ list, suitable for putting into a content frame header.</dd>
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">private</span>
-        <span class="phpdocumentor-signature__type">string|null</span>
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type">int</span>
+    <span class="phpdocumentor-signature__name">$deliveryTag</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_exchange">
+        $exchange
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_exchange" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">52</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$exchange</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_messageCount">
+        $messageCount
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_messageCount" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">58</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type">int|null</span>
+    <span class="phpdocumentor-signature__name">$messageCount</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_redelivered">
+        $redelivered
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_redelivered" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">49</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type">bool|null</span>
+    <span class="phpdocumentor-signature__name">$redelivered</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_responded">
+        $responded
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_responded" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">64</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type">bool</span>
+    <span class="phpdocumentor-signature__name">$responded</span>
+     = <span class="phpdocumentor-signature__default-value">false</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_routingKey">
+        $routingKey
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_routingKey" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">55</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
     <span class="phpdocumentor-signature__name">$routingKey</span>
     </code>
 
     
     
     
+
+        
+        
 
 </article>
             </section>
@@ -1064,6 +1170,7 @@ list, suitable for putting into a content frame header.</dd>
         <h3 class="phpdocumentor-elements__header" id="methods">
             Methods
             <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#methods" class="headerlink"><i class="fas fa-link"></i></a>
+
         </h3>
                     <article
         class="phpdocumentor-element
@@ -1074,33 +1181,37 @@ list, suitable for putting into a content frame header.</dd>
     <h4 class="phpdocumentor-element__name" id="method___construct">
         __construct()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method___construct" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">89</span>
+    <span class="phpdocumentor-element-found-in__line">101</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$body</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">&#039;&#039;</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$properties</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">array()</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$body</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">''</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$properties</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">array()</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$body</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">&#039;&#039;</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$body</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">''</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$properties</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">array()</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$properties</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, mixed&gt;</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">array()</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
@@ -1108,10 +1219,8 @@ list, suitable for putting into a content frame header.</dd>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -1123,11 +1232,12 @@ list, suitable for putting into a content frame header.</dd>
     <h4 class="phpdocumentor-element__name" id="method_ack">
         ack()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_ack" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">106</span>
+    <span class="phpdocumentor-element-found-in__line">118</span>
 
     </aside>
 
@@ -1135,15 +1245,18 @@ list, suitable for putting into a content frame header.</dd>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">ack</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$multiple</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">ack</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$multiple</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$multiple</span>
-                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$multiple</span>
+                : <span class="phpdocumentor-argument-list__argument__type">bool</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">false</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>If true, the delivery tag is treated as &quot;up to and including&quot;,
 so that multiple messages can be acknowledged with a single method.</p>
@@ -1153,32 +1266,29 @@ so that multiple messages can be acknowledged with a single method.</p>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_ack_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_ack_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                             <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
+                                                                                                        
                                     </dd>
-                                                <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">link</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                                <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">link</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                                                         <a class="phpdocumentor-tag-link" href="https://www.rabbitmq.com/amqp-0-9-1-reference.html#basic.ack"> https://www.rabbitmq.com/amqp-0-9-1-reference.html#basic.ack </a>
-                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -1190,11 +1300,12 @@ so that multiple messages can be acknowledged with a single method.</p>
     <h4 class="phpdocumentor-element__name" id="method_get">
         get()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_get" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">392</span>
+    <span class="phpdocumentor-element-found-in__line">404</span>
 
     </aside>
 
@@ -1203,14 +1314,17 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">get</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$name</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed|<a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">get</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$name</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed|<a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a></span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$name</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$name</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -1218,26 +1332,28 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_get_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_get_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><abbr title="\OutOfBoundsException">OutOfBoundsException</abbr></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed|<a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a></span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">mixed|<a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1248,11 +1364,12 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_get_properties">
         get_properties()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_get_properties" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">413</span>
+    <span class="phpdocumentor-element-found-in__line">425</span>
 
     </aside>
 
@@ -1260,17 +1377,22 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">get_properties</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span></code>
+                    <span class="phpdocumentor-signature__name">get_properties</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1281,28 +1403,34 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_getBody">
         getBody()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getBody" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">278</span>
+    <span class="phpdocumentor-element-found-in__line">290</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getBody</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+                    <span class="phpdocumentor-signature__name">getBody</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1313,28 +1441,34 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_getBodySize">
         getBodySize()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getBodySize" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">307</span>
+    <span class="phpdocumentor-element-found-in__line">319</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getBodySize</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
+                    <span class="phpdocumentor-signature__name">getBodySize</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1345,42 +1479,48 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_getChannel">
         getChannel()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getChannel" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">164</span>
+    <span class="phpdocumentor-element-found-in__line">176</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getChannel</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a>|null</span></code>
+                    <span class="phpdocumentor-signature__name">getChannel</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a>|null</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_getChannel_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getChannel_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                             <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
+                                                                                                        
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a>|null</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a>|null</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1391,42 +1531,48 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_getConsumerTag">
         getConsumerTag()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getConsumerTag" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">235</span>
+    <span class="phpdocumentor-element-found-in__line">247</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getConsumerTag</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string|null</span></code>
+                    <span class="phpdocumentor-signature__name">getConsumerTag</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string|null</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_getConsumerTag_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getConsumerTag_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                             <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
+                                                                                                        
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string|null</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string|null</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1437,28 +1583,34 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_getContentEncoding">
         getContentEncoding()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getContentEncoding" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">299</span>
+    <span class="phpdocumentor-element-found-in__line">311</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getContentEncoding</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+                    <span class="phpdocumentor-signature__name">getContentEncoding</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1469,42 +1621,48 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_getDeliveryTag">
         getDeliveryTag()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getDeliveryTag" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">363</span>
+    <span class="phpdocumentor-element-found-in__line">375</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getDeliveryTag</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
+                    <span class="phpdocumentor-signature__name">getDeliveryTag</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_getDeliveryTag_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getDeliveryTag_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPEmptyDeliveryTagException.html"><abbr title="\PhpAmqpLib\Exception\AMQPEmptyDeliveryTagException">AMQPEmptyDeliveryTagException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1515,42 +1673,48 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_getExchange">
         getExchange()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getExchange" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">217</span>
+    <span class="phpdocumentor-element-found-in__line">229</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getExchange</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string|null</span></code>
+                    <span class="phpdocumentor-signature__name">getExchange</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string|null</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_getExchange_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getExchange_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                             <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
+                                                                                                        
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string|null</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string|null</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1561,42 +1725,48 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_getMessageCount">
         getMessageCount()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getMessageCount" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">257</span>
+    <span class="phpdocumentor-element-found-in__line">269</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getMessageCount</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|null</span></code>
+                    <span class="phpdocumentor-signature__name">getMessageCount</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|null</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_getMessageCount_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getMessageCount_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                             <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
+                                                                                                        
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int|null</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int|null</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1607,42 +1777,48 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_getRoutingKey">
         getRoutingKey()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getRoutingKey" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">226</span>
+    <span class="phpdocumentor-element-found-in__line">238</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getRoutingKey</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string|null</span></code>
+                    <span class="phpdocumentor-signature__name">getRoutingKey</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string|null</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_getRoutingKey_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getRoutingKey_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                             <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
+                                                                                                        
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string|null</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string|null</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1653,11 +1829,12 @@ and if present - the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_has">
         has()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_has" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">379</span>
+    <span class="phpdocumentor-element-found-in__line">391</span>
 
     </aside>
 
@@ -1666,14 +1843,17 @@ or if present - in the &#039;delivery_info&#039; dictionary.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">has</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$name</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+                    <span class="phpdocumentor-signature__name">has</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$name</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$name</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$name</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -1682,11 +1862,13 @@ or if present - in the &#039;delivery_info&#039; dictionary.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">bool</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1697,42 +1879,48 @@ or if present - in the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_isRedelivered">
         isRedelivered()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_isRedelivered" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">208</span>
+    <span class="phpdocumentor-element-found-in__line">220</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">isRedelivered</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool|null</span></code>
+                    <span class="phpdocumentor-signature__name">isRedelivered</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool|null</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_isRedelivered_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_isRedelivered_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                             <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
+                                                                                                        
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">bool|null</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool|null</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1743,28 +1931,34 @@ or if present - in the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_isTruncated">
         isTruncated()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_isTruncated" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">326</span>
+    <span class="phpdocumentor-element-found-in__line">338</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">isTruncated</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+                    <span class="phpdocumentor-signature__name">isTruncated</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">bool</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1775,11 +1969,12 @@ or if present - in the &#039;delivery_info&#039; dictionary.</p>
     <h4 class="phpdocumentor-element__name" id="method_load_properties">
         load_properties()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_load_properties" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">453</span>
+    <span class="phpdocumentor-element-found-in__line">465</span>
 
     </aside>
 
@@ -1790,14 +1985,17 @@ into a dictionary stored in this object as an attribute named
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">load_properties</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$reader</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+                    <span class="phpdocumentor-signature__name">load_properties</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$reader</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$reader</span>
-                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a></span>
+                <span class="phpdocumentor-argument-list__argument__name">$reader</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>NOTE: do not mutate $reader</p>
@@ -1808,11 +2006,13 @@ into a dictionary stored in this object as an attribute named
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">$this</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">$this</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1823,11 +2023,12 @@ into a dictionary stored in this object as an attribute named
     <h4 class="phpdocumentor-element__name" id="method_nack">
         nack()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_nack" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">123</span>
+    <span class="phpdocumentor-element-found-in__line">135</span>
 
     </aside>
 
@@ -1835,15 +2036,18 @@ into a dictionary stored in this object as an attribute named
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">nack</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$requeue</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$multiple</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">nack</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$requeue</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$multiple</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$requeue</span>
-                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$requeue</span>
+                : <span class="phpdocumentor-argument-list__argument__type">bool</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">false</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>If true, the server will attempt to requeue the message. If requeue is false or the requeue
 attempt fails the messages are discarded or dead-lettered.</p>
@@ -1851,9 +2055,9 @@ attempt fails the messages are discarded or dead-lettered.</p>
 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$multiple</span>
-                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$multiple</span>
+                : <span class="phpdocumentor-argument-list__argument__type">bool</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">false</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>If true, the delivery tag is treated as &quot;up to and including&quot;,
 so that multiple messages can be rejected with a single method.</p>
@@ -1863,32 +2067,29 @@ so that multiple messages can be rejected with a single method.</p>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_nack_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_nack_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                             <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
+                                                                                                        
                                     </dd>
-                                                <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">link</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                                <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">link</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                                                         <a class="phpdocumentor-tag-link" href="https://www.rabbitmq.com/amqp-0-9-1-reference.html#basic.nack"> https://www.rabbitmq.com/amqp-0-9-1-reference.html#basic.nack </a>
-                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -1900,11 +2101,12 @@ so that multiple messages can be rejected with a single method.</p>
     <h4 class="phpdocumentor-element__name" id="method_reject">
         reject()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_reject" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">138</span>
+    <span class="phpdocumentor-element-found-in__line">150</span>
 
     </aside>
 
@@ -1912,15 +2114,18 @@ so that multiple messages can be rejected with a single method.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">reject</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$requeue</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">true</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">reject</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$requeue</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">true</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$requeue</span>
-                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">true</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$requeue</span>
+                : <span class="phpdocumentor-argument-list__argument__type">bool</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">true</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>If requeue is true, the server will attempt to requeue the message.
 If requeue is false or the requeue attempt fails the messages are discarded or dead-lettered.</p>
@@ -1930,32 +2135,29 @@ If requeue is false or the requeue attempt fails the messages are discarded or d
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_reject_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_reject_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                             <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
+                                                                                                        
                                     </dd>
-                                                <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">link</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                                <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">link</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                                                         <a class="phpdocumentor-tag-link" href="https://www.rabbitmq.com/amqp-0-9-1-reference.html#basic.reject"> https://www.rabbitmq.com/amqp-0-9-1-reference.html#basic.reject </a>
-                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -1967,11 +2169,12 @@ If requeue is false or the requeue attempt fails the messages are discarded or d
     <h4 class="phpdocumentor-element__name" id="method_serialize_properties">
         serialize_properties()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_serialize_properties" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">500</span>
+    <span class="phpdocumentor-element-found-in__line">512</span>
 
     </aside>
 
@@ -1981,32 +2184,37 @@ list, suitable for putting into a content frame header.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">serialize_properties</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+                    <span class="phpdocumentor-signature__name">serialize_properties</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_serialize_properties_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_serialize_properties_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">todo</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                                
-                                                 <section class="phpdocumentor-description"><p>Inject the AMQPWriter to make the method easier to test</p>
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">todo</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                                                            <section class="phpdocumentor-description"><p>Inject the AMQPWriter to make the method easier to test</p>
 </section>
 
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2017,11 +2225,12 @@ list, suitable for putting into a content frame header.</p>
     <h4 class="phpdocumentor-element__name" id="method_set">
         set()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_set" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">425</span>
+    <span class="phpdocumentor-element-found-in__line">437</span>
 
     </aside>
 
@@ -2029,14 +2238,17 @@ list, suitable for putting into a content frame header.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">set</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$name</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$value</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">set</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$name</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$value</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$name</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$name</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>The property name (one of the property definition)</p>
@@ -2044,8 +2256,8 @@ list, suitable for putting into a content frame header.</p>
 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$value</span>
-                : <span class="phpdocumentor-signature__argument__return-type">mixed</span>
+                <span class="phpdocumentor-argument-list__argument__name">$value</span>
+                : <span class="phpdocumentor-argument-list__argument__type">mixed</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>The property value</p>
@@ -2055,25 +2267,23 @@ list, suitable for putting into a content frame header.</p>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_set_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_set_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><abbr title="\OutOfBoundsException">OutOfBoundsException</abbr></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -2085,11 +2295,12 @@ list, suitable for putting into a content frame header.</p>
     <h4 class="phpdocumentor-element__name" id="method_setBody">
         setBody()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setBody" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">289</span>
+    <span class="phpdocumentor-element-found-in__line">301</span>
 
     </aside>
 
@@ -2097,14 +2308,17 @@ list, suitable for putting into a content frame header.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">setBody</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$body</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+                    <span class="phpdocumentor-signature__name">setBody</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$body</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$body</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$body</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2113,11 +2327,13 @@ list, suitable for putting into a content frame header.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">$this</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">$this</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2128,25 +2344,29 @@ list, suitable for putting into a content frame header.</p>
     <h4 class="phpdocumentor-element__name" id="method_setBodySize">
         setBodySize()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setBodySize" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">316</span>
+    <span class="phpdocumentor-element-found-in__line">328</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">setBodySize</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$body_size</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">setBodySize</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$body_size</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$body_size</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
+                <span class="phpdocumentor-argument-list__argument__name">$body_size</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>Message body size in byte(s)</p>
@@ -2157,11 +2377,13 @@ list, suitable for putting into a content frame header.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2172,25 +2394,29 @@ list, suitable for putting into a content frame header.</p>
     <h4 class="phpdocumentor-element__name" id="method_setChannel">
         setChannel()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setChannel" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">175</span>
+    <span class="phpdocumentor-element-found-in__line">187</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">setChannel</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$channel</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+                    <span class="phpdocumentor-signature__name">setChannel</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$channel</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$channel</span>
-                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a></span>
+                <span class="phpdocumentor-argument-list__argument__name">$channel</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpAmqpLib-Channel-AMQPChannel.html"><abbr title="\PhpAmqpLib\Channel\AMQPChannel">AMQPChannel</abbr></a></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2198,34 +2424,35 @@ list, suitable for putting into a content frame header.</p>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_setChannel_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setChannel_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><abbr title="\RuntimeException">RuntimeException</abbr></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
-                                                <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                                <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                             <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
+                                                                                                        
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">$this</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">$this</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2236,25 +2463,29 @@ list, suitable for putting into a content frame header.</p>
     <h4 class="phpdocumentor-element__name" id="method_setConsumerTag">
         setConsumerTag()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setConsumerTag" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">245</span>
+    <span class="phpdocumentor-element-found-in__line">257</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">setConsumerTag</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$consumerTag</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+                    <span class="phpdocumentor-signature__name">setConsumerTag</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$consumerTag</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$consumerTag</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$consumerTag</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2262,26 +2493,28 @@ list, suitable for putting into a content frame header.</p>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_setConsumerTag_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setConsumerTag_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                             <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
+                                                                                                        
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">$this</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">$this</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2292,46 +2525,50 @@ list, suitable for putting into a content frame header.</p>
     <h4 class="phpdocumentor-element__name" id="method_setDeliveryInfo">
         setDeliveryInfo()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setDeliveryInfo" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">194</span>
+    <span class="phpdocumentor-element-found-in__line">206</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">setDeliveryInfo</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$deliveryTag</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$redelivered</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$exchange</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$routingKey</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+                    <span class="phpdocumentor-signature__name">setDeliveryInfo</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$deliveryTag</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$redelivered</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$exchange</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$routingKey</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$deliveryTag</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
+                <span class="phpdocumentor-argument-list__argument__name">$deliveryTag</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$redelivered</span>
-                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
+                <span class="phpdocumentor-argument-list__argument__name">$redelivered</span>
+                : <span class="phpdocumentor-argument-list__argument__type">bool</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$exchange</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$exchange</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$routingKey</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$routingKey</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2339,26 +2576,28 @@ list, suitable for putting into a content frame header.</p>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_setDeliveryInfo_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setDeliveryInfo_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                             <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
+                                                                                                        
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">$this</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">$this</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2369,6 +2608,69 @@ list, suitable for putting into a content frame header.</p>
     <h4 class="phpdocumentor-element__name" id="method_setDeliveryTag">
         setDeliveryTag()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setDeliveryTag" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">359</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">setDeliveryTag</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int|string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$deliveryTag</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$deliveryTag</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int|string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_setDeliveryTag_tags">
+        Tags
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setDeliveryTag_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                            <span class="phpdocumentor-tag-link">2.12.0</span>
+                                                                                                        
+                                    </dd>
+                        </dl>
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">$this</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_setIsTruncated">
+        setIsTruncated()
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setIsTruncated" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
@@ -2380,70 +2682,17 @@ list, suitable for putting into a content frame header.</p>
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">setDeliveryTag</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int|string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$deliveryTag</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+                    <span class="phpdocumentor-signature__name">setIsTruncated</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$is_truncated</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$deliveryTag</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int|string</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-            </dl>
-
-    
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
-        Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
-    </h5>
-    <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                            <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
-                                    </dd>
-                        </dl>
-
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">$this</span>
-            &mdash;
-        
-    
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -public
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_setIsTruncated">
-        setIsTruncated()
-        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setIsTruncated" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">335</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">setIsTruncated</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$is_truncated</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span></code>
-
-    
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$is_truncated</span>
-                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
+                <span class="phpdocumentor-argument-list__argument__name">$is_truncated</span>
+                : <span class="phpdocumentor-argument-list__argument__type">bool</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2452,11 +2701,13 @@ list, suitable for putting into a content frame header.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2467,25 +2718,29 @@ list, suitable for putting into a content frame header.</p>
     <h4 class="phpdocumentor-element__name" id="method_setMessageCount">
         setMessageCount()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setMessageCount" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">267</span>
+    <span class="phpdocumentor-element-found-in__line">279</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">setMessageCount</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$messageCount</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+                    <span class="phpdocumentor-signature__name">setMessageCount</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$messageCount</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$messageCount</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
+                <span class="phpdocumentor-argument-list__argument__name">$messageCount</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2493,26 +2748,28 @@ list, suitable for putting into a content frame header.</p>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_setMessageCount_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setMessageCount_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">since</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">since</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                             <span class="phpdocumentor-tag-link">2.12.0</span>
-                                                                                
-                                             
+                                                                                                        
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">$this</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">$this</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2523,43 +2780,45 @@ list, suitable for putting into a content frame header.</p>
     <h4 class="phpdocumentor-element__name" id="method_assertUnacked">
         assertUnacked()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_assertUnacked" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">148</span>
+    <span class="phpdocumentor-element-found-in__line">160</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">assertUnacked</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">assertUnacked</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_assertUnacked_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_assertUnacked_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><abbr title="\LogicException">LogicException</abbr></span>
-                                                            
-                                                 <section class="phpdocumentor-description"><p>When response to broker was already sent.</p>
+                                                                                        <section class="phpdocumentor-description"><p>When response to broker was already sent.</p>
 </section>
 
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -2571,96 +2830,121 @@ list, suitable for putting into a content frame header.</p>
     <h4 class="phpdocumentor-element__name" id="method_onResponse">
         onResponse()
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_onResponse" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Message/AMQPMessage.php"><a href="files/phpamqplib-message-amqpmessage.html"><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">155</span>
+    <span class="phpdocumentor-element-found-in__line">167</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">onResponse</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">onResponse</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
-        <section class="phpdocumentor-description"></section>
-
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
             </section>
 
         
-    <script type="text/javascript">
-        function loadExternalCodeSnippets(line) {
-            Array.prototype.slice.call(document.querySelectorAll('pre[data-src]')).forEach((pre) => {
-                var src = pre.getAttribute('data-src').replace( /\\/g, '/');
-                var extension = (src.match(/\.(\w+)$/) || [, ''])[1];
-                var language = 'php';
-
-                var code = document.createElement('code');
-                code.className = 'language-' + language;
-
-                pre.textContent = '';
-
-                pre.setAttribute('data-line', line)
-                code.textContent = 'Loading…';
-
-                pre.appendChild(code);
-
-                var xhr = new XMLHttpRequest();
-
-                xhr.open('GET', src, true);
-
-                xhr.onreadystatechange = function () {
-                    if (xhr.readyState == 4) {
-
-                        if (xhr.status < 400 && xhr.responseText) {
-                            code.textContent = xhr.responseText;
-
-                            Prism.highlightElement(code);
-                        }
-                        else if (xhr.status >= 400) {
-                            code.textContent = '✖ Error ' + xhr.status + ' while fetching file: ' + xhr.statusText;
-                        }
-                        else {
-                            code.textContent = '✖ Error: File does not exist, is empty or trying to view from localhost';
-                        }
-                    }
-                };
-
-                xhr.send(null);
-            });
-        }
-
-        var modals = document.querySelectorAll("[data-modal]");
-
-        modals.forEach(function (trigger) {
-            trigger.addEventListener("click", function (event) {
-                //event.preventDefault();
-                const modal = document.getElementById(trigger.dataset.modal);
-                modal.classList.add("phpdocumentor-modal__open");
-                loadExternalCodeSnippets(trigger.dataset.line)
-                const exits = modal.querySelectorAll("[data-exit-button]");
-                exits.forEach(function (exit) {
-                    exit.addEventListener("click", function (event) {
-                        event.preventDefault();
-                        modal.classList.remove("phpdocumentor-modal__open");
-                    });
-                });
-            });
-        });
-    </script>
-
     </article>
-                <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
+                                </section>
+                <section class="phpdocumentor-on-this-page__sidebar">
+                                
+    <section class="phpdocumentor-on-this-page__content">
+        <strong class="phpdocumentor-on-this-page__title">On this page</strong>
+
+        <ul class="phpdocumentor-list -clean">
+            <li class="phpdocumentor-on-this-page-section__title">Table Of Contents</li>
+            <li>
+                <ul class="phpdocumentor-list -clean">
+                                        <li><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#toc-constants">Constants</a></li>
+                                                            <li><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#toc-properties">Properties</a></li>
+                                                            <li><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#toc-methods">Methods</a></li>
+                                    </ul>
+            </li>
+                            <li class="phpdocumentor-on-this-page-section__title">Constants</li>
+                <li>
+                    <ul class="phpdocumentor-list -clean">
+                                                    <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#constant_DELIVERY_MODE_NON_PERSISTENT">DELIVERY_MODE_NON_PERSISTENT</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#constant_DELIVERY_MODE_PERSISTENT">DELIVERY_MODE_PERSISTENT</a></li>
+                                            </ul>
+                </li>
+            
+                            <li class="phpdocumentor-on-this-page-section__title">Properties</li>
+                <li>
+                    <ul class="phpdocumentor-list -clean">
+                                                    <li class="-deprecated"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_body">$body</a></li>
+                                                    <li class="-deprecated"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_body_size">$body_size</a></li>
+                                                    <li class="-deprecated"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_content_encoding">$content_encoding</a></li>
+                                                    <li class="-deprecated"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_is_truncated">$is_truncated</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_properties">$properties</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_propertyDefinitions">$propertyDefinitions</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_serialized_properties">$serialized_properties</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_channel">$channel</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_consumerTag">$consumerTag</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_deliveryTag">$deliveryTag</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_exchange">$exchange</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_messageCount">$messageCount</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_redelivered">$redelivered</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_responded">$responded</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_routingKey">$routingKey</a></li>
+                                            </ul>
+                </li>
+            
+                        <li class="phpdocumentor-on-this-page-section__title">Methods</li>
+            <li>
+                <ul class="phpdocumentor-list -clean">
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method___construct">__construct()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_ack">ack()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_get">get()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_get_properties">get_properties()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getBody">getBody()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getBodySize">getBodySize()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getChannel">getChannel()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getConsumerTag">getConsumerTag()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getContentEncoding">getContentEncoding()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getDeliveryTag">getDeliveryTag()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getExchange">getExchange()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getMessageCount">getMessageCount()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_getRoutingKey">getRoutingKey()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_has">has()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_isRedelivered">isRedelivered()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_isTruncated">isTruncated()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_load_properties">load_properties()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_nack">nack()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_reject">reject()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_serialize_properties">serialize_properties()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_set">set()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setBody">setBody()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setBodySize">setBodySize()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setChannel">setChannel()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setConsumerTag">setConsumerTag()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setDeliveryInfo">setDeliveryInfo()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setDeliveryTag">setDeliveryTag()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setIsTruncated">setIsTruncated()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_setMessageCount">setMessageCount()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_assertUnacked">assertUnacked()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#method_onResponse">onResponse()</a></li>
+                                    </ul>
+            </li>
+                    </ul>
+    </section>
+
+                </section>
+                            </div>
+            <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
     <section class="phpdocumentor-search-results__dialog">
         <header class="phpdocumentor-search-results__header">
             <h2 class="phpdocumentor-search-results__title">Search results</h2>
@@ -2671,7 +2955,6 @@ list, suitable for putting into a content frame header.</p>
         </section>
     </section>
 </section>
-            </div>
         </div>
         <a href="classes/PhpAmqpLib-Message-AMQPMessage.html#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
 

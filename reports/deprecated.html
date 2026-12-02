@@ -7,11 +7,14 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base href="../">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png"/>
     <link rel="icon" href="images/favicon.ico"/>
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png"/>
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/base.css">
             <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
         <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="css/template.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0/css/all.min.css" integrity="sha256-ybRkN9dBjhcS2qrW1z+hfCxq+1aBdwyQM5wlQoQVt/0=" crossorigin="anonymous" />
@@ -20,6 +23,7 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-highlight/prism-line-highlight.css">
                 <script src="https://cdn.jsdelivr.net/npm/fuse.js@3.4.6"></script>
         <script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
+        <script src="js/template.js"></script>
         <script src="js/search.js"></script>
         <script defer src="js/searchIndex.js"></script>
     </head>
@@ -53,8 +57,8 @@
 <label class="phpdocumentor-sidebar__menu-icon" for="sidebar-button">
     Menu
 </label>
-<aside class="phpdocumentor-column -four phpdocumentor-sidebar">
-                    <section class="phpdocumentor-sidebar__category">
+<aside class="phpdocumentor-column -three phpdocumentor-sidebar">
+                    <section class="phpdocumentor-sidebar__category -namespaces">
             <h2 class="phpdocumentor-sidebar__category-header">Namespaces</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="namespaces/phpamqplib.html" class="">PhpAmqpLib</a>
@@ -91,7 +95,7 @@
             </ul>
 
                         </section>
-                <section class="phpdocumentor-sidebar__category">
+                <section class="phpdocumentor-sidebar__category -packages">
             <h2 class="phpdocumentor-sidebar__category-header">Packages</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="packages/PhpAmqpLib.html" class="">PhpAmqpLib</a>
@@ -99,202 +103,372 @@
 
                         </section>
             
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -reports">
         <h2 class="phpdocumentor-sidebar__category-header">Reports</h2>
                 <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/deprecated.html">Deprecated</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/errors.html">Errors</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/markers.html">Markers</a></h3>
     </section>
 
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -indices">
         <h2 class="phpdocumentor-sidebar__category-header">Indices</h2>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="indices/files.html">Files</a></h3>
     </section>
 </aside>
 
-            <div class="phpdocumentor-column -eight phpdocumentor-content">
-                    <ul class="phpdocumentor-breadcrumbs">
-        <li><a href="">Home</a></li>
-    </ul>
+            <div class="phpdocumentor-column -nine phpdocumentor-content">
+                                        <section>
+        <ul class="phpdocumentor-breadcrumbs">
+            <li><a href="">Home</a></li>
+        </ul>
 
-    <div class="phpdocumentor-row">
-        <h2 class="phpdocumentor-content__title">Deprecated</h2>
+        <div class="phpdocumentor-row">
+            <h2 class="phpdocumentor-content__title">Deprecated</h2>
 
-                <h3>Table of Contents</h3>
-        <table class="phpdocumentor-table_of_contents">
-                            <tr>
-                    <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Channel/AbstractChannel.php">PhpAmqpLib/Channel/AbstractChannel.php</a></td>
-                </tr>
-                            <tr>
-                    <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AbstractConnection.php">PhpAmqpLib/Connection/AbstractConnection.php</a></td>
-                </tr>
-                            <tr>
-                    <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AMQPLazyConnection.php">PhpAmqpLib/Connection/AMQPLazyConnection.php</a></td>
-                </tr>
-                            <tr>
-                    <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AMQPLazySocketConnection.php">PhpAmqpLib/Connection/AMQPLazySocketConnection.php</a></td>
-                </tr>
-                            <tr>
-                    <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AMQPLazySSLConnection.php">PhpAmqpLib/Connection/AMQPLazySSLConnection.php</a></td>
-                </tr>
-                            <tr>
-                    <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AMQPSocketConnection.php">PhpAmqpLib/Connection/AMQPSocketConnection.php</a></td>
-                </tr>
-                            <tr>
-                    <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AMQPSSLConnection.php">PhpAmqpLib/Connection/AMQPSSLConnection.php</a></td>
-                </tr>
-                            <tr>
-                    <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AMQPStreamConnection.php">PhpAmqpLib/Connection/AMQPStreamConnection.php</a></td>
-                </tr>
-                            <tr>
-                    <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Wire/AMQPWriter.php">PhpAmqpLib/Wire/AMQPWriter.php</a></td>
-                </tr>
-                    </table>
-        
-                    <a id="PhpAmqpLib/Channel/AbstractChannel.php"></a>
-            <h3><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></h3>
-            <table>
-                <tr>
-                    <th class="phpdocumentor-heading">Line</th>
-                    <th class="phpdocumentor-heading">Element</th>
-                    <th class="phpdocumentor-heading">Reason</th>
-                </tr>
-                                                            <tr>
-                            <td class="phpdocumentor-cell">29</td>
-                            <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#constant_PROTOCOL_080"><abbr title="\PhpAmqpLib\Channel\AbstractChannel::PROTOCOL_080">AbstractChannel::PROTOCOL_080</abbr></a></td>
-                            <td class="phpdocumentor-cell"></td>
-                        </tr>
-                                                                                <tr>
-                            <td class="phpdocumentor-cell">34</td>
-                            <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#constant_PROTOCOL_091"><abbr title="\PhpAmqpLib\Channel\AbstractChannel::PROTOCOL_091">AbstractChannel::PROTOCOL_091</abbr></a></td>
-                            <td class="phpdocumentor-cell"></td>
-                        </tr>
-                                                </table>
-                    <a id="PhpAmqpLib/Connection/AbstractConnection.php"></a>
-            <h3><abbr title="PhpAmqpLib/Connection/AbstractConnection.php">AbstractConnection.php</abbr></h3>
-            <table>
-                <tr>
-                    <th class="phpdocumentor-heading">Line</th>
-                    <th class="phpdocumentor-heading">Element</th>
-                    <th class="phpdocumentor-heading">Reason</th>
-                </tr>
-                                                            <tr>
-                            <td class="phpdocumentor-cell">962</td>
-                            <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AbstractConnection.html#method_getIO"><abbr title="\PhpAmqpLib\Connection\AbstractConnection::getIO()">AbstractConnection::getIO()</abbr></a></td>
-                            <td class="phpdocumentor-cell"></td>
-                        </tr>
-                                                                                <tr>
-                            <td class="phpdocumentor-cell">91</td>
-                            <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AbstractConnection.html#property_login_response"><abbr title="\PhpAmqpLib\Connection\AbstractConnection::$login_response">AbstractConnection::$login_response</abbr></a></td>
-                            <td class="phpdocumentor-cell"></td>
-                        </tr>
-                                                </table>
-                    <a id="PhpAmqpLib/Connection/AMQPLazyConnection.php"></a>
-            <h3><abbr title="PhpAmqpLib/Connection/AMQPLazyConnection.php">AMQPLazyConnection.php</abbr></h3>
-            <table>
-                <tr>
-                    <th class="phpdocumentor-heading">Line</th>
-                    <th class="phpdocumentor-heading">Element</th>
-                    <th class="phpdocumentor-heading">Reason</th>
-                </tr>
-                                                            <tr>
-                            <td class="phpdocumentor-cell">46</td>
-                            <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPLazyConnection.html#method_create_connection"><abbr title="\PhpAmqpLib\Connection\AMQPLazyConnection::create_connection()">AMQPLazyConnection::create_connection()</abbr></a></td>
-                            <td class="phpdocumentor-cell"><p>Use ConnectionFactory</p>
+                        <h3>Table of Contents</h3>
+            <table class="phpdocumentor-table_of_contents">
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Channel/AbstractChannel.php">PhpAmqpLib/Channel/AbstractChannel.php</a></td>
+                    </tr>
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AbstractConnection.php">PhpAmqpLib/Connection/AbstractConnection.php</a></td>
+                    </tr>
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AMQPConnectionConfig.php">PhpAmqpLib/Connection/AMQPConnectionConfig.php</a></td>
+                    </tr>
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AMQPLazyConnection.php">PhpAmqpLib/Connection/AMQPLazyConnection.php</a></td>
+                    </tr>
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AMQPLazySocketConnection.php">PhpAmqpLib/Connection/AMQPLazySocketConnection.php</a></td>
+                    </tr>
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AMQPLazySSLConnection.php">PhpAmqpLib/Connection/AMQPLazySSLConnection.php</a></td>
+                    </tr>
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AMQPSocketConnection.php">PhpAmqpLib/Connection/AMQPSocketConnection.php</a></td>
+                    </tr>
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AMQPSSLConnection.php">PhpAmqpLib/Connection/AMQPSSLConnection.php</a></td>
+                    </tr>
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Connection/AMQPStreamConnection.php">PhpAmqpLib/Connection/AMQPStreamConnection.php</a></td>
+                    </tr>
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Message/AMQPMessage.php">PhpAmqpLib/Message/AMQPMessage.php</a></td>
+                    </tr>
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Wire/AMQPAbstractCollection.php">PhpAmqpLib/Wire/AMQPAbstractCollection.php</a></td>
+                    </tr>
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Wire/AMQPWriter.php">PhpAmqpLib/Wire/AMQPWriter.php</a></td>
+                    </tr>
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Wire/IO/SocketIO.php">PhpAmqpLib/Wire/IO/SocketIO.php</a></td>
+                    </tr>
+                                    <tr>
+                        <td class="phpdocumentor-cell"><a href="reports/deprecated.html#PhpAmqpLib/Wire/IO/StreamIO.php">PhpAmqpLib/Wire/IO/StreamIO.php</a></td>
+                    </tr>
+                            </table>
+            
+                            <a id="PhpAmqpLib/Channel/AbstractChannel.php"></a>
+                <h3><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">128</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getProtocolVersion"><abbr title="\PhpAmqpLib\Channel\AbstractChannel::getProtocolVersion()">AbstractChannel::getProtocolVersion()</abbr></a></td>
+                                <td class="phpdocumentor-cell"></td>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">30</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#constant_PROTOCOL_080"><abbr title="\PhpAmqpLib\Channel\AbstractChannel::PROTOCOL_080">AbstractChannel::PROTOCOL_080</abbr></a></td>
+                                <td class="phpdocumentor-cell"></td>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">35</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#constant_PROTOCOL_091"><abbr title="\PhpAmqpLib\Channel\AbstractChannel::PROTOCOL_091">AbstractChannel::PROTOCOL_091</abbr></a></td>
+                                <td class="phpdocumentor-cell"></td>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">63</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_protocolVersion"><abbr title="\PhpAmqpLib\Channel\AbstractChannel::$protocolVersion">AbstractChannel::$protocolVersion</abbr></a></td>
+                                <td class="phpdocumentor-cell"></td>
+                            </tr>
+                                                            </table>
+                            <a id="PhpAmqpLib/Connection/AbstractConnection.php"></a>
+                <h3><abbr title="PhpAmqpLib/Connection/AbstractConnection.php">AbstractConnection.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">978</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AbstractConnection.html#method_getIO"><abbr title="\PhpAmqpLib\Connection\AbstractConnection::getIO()">AbstractConnection::getIO()</abbr></a></td>
+                                <td class="phpdocumentor-cell"></td>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">1186</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AbstractConnection.html#method_create_connection"><abbr title="\PhpAmqpLib\Connection\AbstractConnection::create_connection()">AbstractConnection::create_connection()</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Use AMQPConnectionFactory.</p>
 </td>
-                        </tr>
-                                                </table>
-                    <a id="PhpAmqpLib/Connection/AMQPLazySocketConnection.php"></a>
-            <h3><abbr title="PhpAmqpLib/Connection/AMQPLazySocketConnection.php">AMQPLazySocketConnection.php</abbr></h3>
-            <table>
-                <tr>
-                    <th class="phpdocumentor-heading">Line</th>
-                    <th class="phpdocumentor-heading">Element</th>
-                    <th class="phpdocumentor-heading">Reason</th>
-                </tr>
-                                                            <tr>
-                            <td class="phpdocumentor-cell">49</td>
-                            <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPLazySocketConnection.html#method_create_connection"><abbr title="\PhpAmqpLib\Connection\AMQPLazySocketConnection::create_connection()">AMQPLazySocketConnection::create_connection()</abbr></a></td>
-                            <td class="phpdocumentor-cell"><p>Use ConnectionFactory</p>
+                            </tr>
+                                                            </table>
+                            <a id="PhpAmqpLib/Connection/AMQPConnectionConfig.php"></a>
+                <h3><abbr title="PhpAmqpLib/Connection/AMQPConnectionConfig.php">AMQPConnectionConfig.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">358</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPConnectionConfig.html#method_getNetworkProtocol"><abbr title="\PhpAmqpLib\Connection\AMQPConnectionConfig::getNetworkProtocol()">AMQPConnectionConfig::getNetworkProtocol()</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Use getSslCryptoMethod()</p>
 </td>
-                        </tr>
-                                                </table>
-                    <a id="PhpAmqpLib/Connection/AMQPLazySSLConnection.php"></a>
-            <h3><abbr title="PhpAmqpLib/Connection/AMQPLazySSLConnection.php">AMQPLazySSLConnection.php</abbr></h3>
-            <table>
-                <tr>
-                    <th class="phpdocumentor-heading">Line</th>
-                    <th class="phpdocumentor-heading">Element</th>
-                    <th class="phpdocumentor-heading">Reason</th>
-                </tr>
-                                                            <tr>
-                            <td class="phpdocumentor-cell">46</td>
-                            <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPLazySSLConnection.html#method_create_connection"><abbr title="\PhpAmqpLib\Connection\AMQPLazySSLConnection::create_connection()">AMQPLazySSLConnection::create_connection()</abbr></a></td>
-                            <td class="phpdocumentor-cell"><p>Use ConnectionFactory</p>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">366</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPConnectionConfig.html#method_setNetworkProtocol"><abbr title="\PhpAmqpLib\Connection\AMQPConnectionConfig::setNetworkProtocol()">AMQPConnectionConfig::setNetworkProtocol()</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Use setIsSecure() and setSslCryptoMethod()</p>
 </td>
-                        </tr>
-                                                </table>
-                    <a id="PhpAmqpLib/Connection/AMQPSocketConnection.php"></a>
-            <h3><abbr title="PhpAmqpLib/Connection/AMQPSocketConnection.php">AMQPSocketConnection.php</abbr></h3>
-            <table>
-                <tr>
-                    <th class="phpdocumentor-heading">Line</th>
-                    <th class="phpdocumentor-heading">Element</th>
-                    <th class="phpdocumentor-heading">Reason</th>
-                </tr>
-                                                            <tr>
-                            <td class="phpdocumentor-cell">69</td>
-                            <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPSocketConnection.html#method_try_create_connection"><abbr title="\PhpAmqpLib\Connection\AMQPSocketConnection::try_create_connection()">AMQPSocketConnection::try_create_connection()</abbr></a></td>
-                            <td class="phpdocumentor-cell"><p>Use ConnectionFactory</p>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">431</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPConnectionConfig.html#method_getAMQPProtocol"><abbr title="\PhpAmqpLib\Connection\AMQPConnectionConfig::getAMQPProtocol()">AMQPConnectionConfig::getAMQPProtocol()</abbr></a></td>
+                                <td class="phpdocumentor-cell"></td>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">440</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPConnectionConfig.html#method_setAMQPProtocol"><abbr title="\PhpAmqpLib\Connection\AMQPConnectionConfig::setAMQPProtocol()">AMQPConnectionConfig::setAMQPProtocol()</abbr></a></td>
+                                <td class="phpdocumentor-cell"></td>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">77</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPConnectionConfig.html#property_networkProtocol"><abbr title="\PhpAmqpLib\Connection\AMQPConnectionConfig::$networkProtocol">AMQPConnectionConfig::$networkProtocol</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Use sslCryptoMethod</p>
 </td>
-                        </tr>
-                                                </table>
-                    <a id="PhpAmqpLib/Connection/AMQPSSLConnection.php"></a>
-            <h3><abbr title="PhpAmqpLib/Connection/AMQPSSLConnection.php">AMQPSSLConnection.php</abbr></h3>
-            <table>
-                <tr>
-                    <th class="phpdocumentor-heading">Line</th>
-                    <th class="phpdocumentor-heading">Element</th>
-                    <th class="phpdocumentor-heading">Reason</th>
-                </tr>
-                                                            <tr>
-                            <td class="phpdocumentor-cell">54</td>
-                            <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPSSLConnection.html#method_try_create_connection"><abbr title="\PhpAmqpLib\Connection\AMQPSSLConnection::try_create_connection()">AMQPSSLConnection::try_create_connection()</abbr></a></td>
-                            <td class="phpdocumentor-cell"><p>Use ConnectionFactory</p>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">92</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPConnectionConfig.html#property_amqpProtocol"><abbr title="\PhpAmqpLib\Connection\AMQPConnectionConfig::$amqpProtocol">AMQPConnectionConfig::$amqpProtocol</abbr></a></td>
+                                <td class="phpdocumentor-cell"></td>
+                            </tr>
+                                                            </table>
+                            <a id="PhpAmqpLib/Connection/AMQPLazyConnection.php"></a>
+                <h3><abbr title="PhpAmqpLib/Connection/AMQPLazyConnection.php">AMQPLazyConnection.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">8</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPLazyConnection.html"><abbr title="\PhpAmqpLib\Connection\AMQPLazyConnection">AMQPLazyConnection</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>AMQPStreamConnection can be lazy too. Use AMQPConnectionFactory with AMQPConnectionConfig::setIsLazy(true)</p>
 </td>
-                        </tr>
-                                                </table>
-                    <a id="PhpAmqpLib/Connection/AMQPStreamConnection.php"></a>
-            <h3><abbr title="PhpAmqpLib/Connection/AMQPStreamConnection.php">AMQPStreamConnection.php</abbr></h3>
-            <table>
-                <tr>
-                    <th class="phpdocumentor-heading">Line</th>
-                    <th class="phpdocumentor-heading">Element</th>
-                    <th class="phpdocumentor-heading">Reason</th>
-                </tr>
-                                                            <tr>
-                            <td class="phpdocumentor-cell">84</td>
-                            <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPStreamConnection.html#method_try_create_connection"><abbr title="\PhpAmqpLib\Connection\AMQPStreamConnection::try_create_connection()">AMQPStreamConnection::try_create_connection()</abbr></a></td>
-                            <td class="phpdocumentor-cell"><p>Use ConnectionFactory</p>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">25</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPLazyConnection.html#method_create_connection"><abbr title="\PhpAmqpLib\Connection\AMQPLazyConnection::create_connection()">AMQPLazyConnection::create_connection()</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Use ConnectionFactory</p>
 </td>
-                        </tr>
-                                                </table>
-                    <a id="PhpAmqpLib/Wire/AMQPWriter.php"></a>
-            <h3><abbr title="PhpAmqpLib/Wire/AMQPWriter.php">AMQPWriter.php</abbr></h3>
-            <table>
-                <tr>
-                    <th class="phpdocumentor-heading">Line</th>
-                    <th class="phpdocumentor-heading">Element</th>
-                    <th class="phpdocumentor-heading">Reason</th>
-                </tr>
-                                                            <tr>
-                            <td class="phpdocumentor-cell">66</td>
-                            <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html#method_write_bit"><abbr title="\PhpAmqpLib\Wire\AMQPWriter::write_bit()">AMQPWriter::write_bit()</abbr></a></td>
-                            <td class="phpdocumentor-cell"></td>
-                        </tr>
-                                                </table>
-            </div>
-                <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
+                            </tr>
+                                                            </table>
+                            <a id="PhpAmqpLib/Connection/AMQPLazySocketConnection.php"></a>
+                <h3><abbr title="PhpAmqpLib/Connection/AMQPLazySocketConnection.php">AMQPLazySocketConnection.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">8</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPLazySocketConnection.html"><abbr title="\PhpAmqpLib\Connection\AMQPLazySocketConnection">AMQPLazySocketConnection</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>AMQPSocketConnection can be lazy too. Use AMQPConnectionFactory with AMQPConnectionConfig::setIsLazy(true)</p>
+</td>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">25</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPLazySocketConnection.html#method_create_connection"><abbr title="\PhpAmqpLib\Connection\AMQPLazySocketConnection::create_connection()">AMQPLazySocketConnection::create_connection()</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Use ConnectionFactory</p>
+</td>
+                            </tr>
+                                                            </table>
+                            <a id="PhpAmqpLib/Connection/AMQPLazySSLConnection.php"></a>
+                <h3><abbr title="PhpAmqpLib/Connection/AMQPLazySSLConnection.php">AMQPLazySSLConnection.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">8</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPLazySSLConnection.html"><abbr title="\PhpAmqpLib\Connection\AMQPLazySSLConnection">AMQPLazySSLConnection</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>AMQPLazySSLConnection can be lazy too. Use AMQPConnectionFactory with AMQPConnectionConfig::setIsLazy(true)</p>
+</td>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">25</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPLazySSLConnection.html#method_create_connection"><abbr title="\PhpAmqpLib\Connection\AMQPLazySSLConnection::create_connection()">AMQPLazySSLConnection::create_connection()</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Use ConnectionFactory</p>
+</td>
+                            </tr>
+                                                            </table>
+                            <a id="PhpAmqpLib/Connection/AMQPSocketConnection.php"></a>
+                <h3><abbr title="PhpAmqpLib/Connection/AMQPSocketConnection.php">AMQPSocketConnection.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">70</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPSocketConnection.html#method_try_create_connection"><abbr title="\PhpAmqpLib\Connection\AMQPSocketConnection::try_create_connection()">AMQPSocketConnection::try_create_connection()</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Use AmqpConnectionFactory</p>
+</td>
+                            </tr>
+                                                            </table>
+                            <a id="PhpAmqpLib/Connection/AMQPSSLConnection.php"></a>
+                <h3><abbr title="PhpAmqpLib/Connection/AMQPSSLConnection.php">AMQPSSLConnection.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">8</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPSSLConnection.html"><abbr title="\PhpAmqpLib\Connection\AMQPSSLConnection">AMQPSSLConnection</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Use AMQPConnectionFactory with AMQPConnectionConfig::setIsSecure(true) and AMQPConnectionConfig::setSsl* methods.</p>
+</td>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">61</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPSSLConnection.html#method_try_create_connection"><abbr title="\PhpAmqpLib\Connection\AMQPSSLConnection::try_create_connection()">AMQPSSLConnection::try_create_connection()</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Use AmqpConnectionFactory</p>
+</td>
+                            </tr>
+                                                            </table>
+                            <a id="PhpAmqpLib/Connection/AMQPStreamConnection.php"></a>
+                <h3><abbr title="PhpAmqpLib/Connection/AMQPStreamConnection.php">AMQPStreamConnection.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">94</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Connection-AMQPStreamConnection.html#method_try_create_connection"><abbr title="\PhpAmqpLib\Connection\AMQPStreamConnection::try_create_connection()">AMQPStreamConnection::try_create_connection()</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Use AmqpConnectionFactory</p>
+</td>
+                            </tr>
+                                                            </table>
+                            <a id="PhpAmqpLib/Message/AMQPMessage.php"></a>
+                <h3><abbr title="PhpAmqpLib/Message/AMQPMessage.php">AMQPMessage.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">22</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_body"><abbr title="\PhpAmqpLib\Message\AMQPMessage::$body">AMQPMessage::$body</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Will be removed in version 4.0, use getBody() instead.</p>
+</td>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">28</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_body_size"><abbr title="\PhpAmqpLib\Message\AMQPMessage::$body_size">AMQPMessage::$body_size</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Will be removed in version 4.0, use getBodySize() instead.</p>
+</td>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">34</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_is_truncated"><abbr title="\PhpAmqpLib\Message\AMQPMessage::$is_truncated">AMQPMessage::$is_truncated</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Will be removed in version 4.0, use isTruncated() instead.</p>
+</td>
+                            </tr>
+                                                                                                <tr>
+                                <td class="phpdocumentor-cell">40</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html#property_content_encoding"><abbr title="\PhpAmqpLib\Message\AMQPMessage::$content_encoding">AMQPMessage::$content_encoding</abbr></a></td>
+                                <td class="phpdocumentor-cell"><p>Will be removed in version 4.0, use getContentEncoding() instead.</p>
+</td>
+                            </tr>
+                                                            </table>
+                            <a id="PhpAmqpLib/Wire/AMQPAbstractCollection.php"></a>
+                <h3><abbr title="PhpAmqpLib/Wire/AMQPAbstractCollection.php">AMQPAbstractCollection.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">382</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Wire-AMQPAbstractCollection.html#method_getProtocol"><abbr title="\PhpAmqpLib\Wire\AMQPAbstractCollection::getProtocol()">AMQPAbstractCollection::getProtocol()</abbr></a></td>
+                                <td class="phpdocumentor-cell"></td>
+                            </tr>
+                                                            </table>
+                            <a id="PhpAmqpLib/Wire/AMQPWriter.php"></a>
+                <h3><abbr title="PhpAmqpLib/Wire/AMQPWriter.php">AMQPWriter.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">66</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html#method_write_bit"><abbr title="\PhpAmqpLib\Wire\AMQPWriter::write_bit()">AMQPWriter::write_bit()</abbr></a></td>
+                                <td class="phpdocumentor-cell"></td>
+                            </tr>
+                                                            </table>
+                            <a id="PhpAmqpLib/Wire/IO/SocketIO.php"></a>
+                <h3><abbr title="PhpAmqpLib/Wire/IO/SocketIO.php">SocketIO.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">106</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Wire-IO-SocketIO.html#method_getSocket"><abbr title="\PhpAmqpLib\Wire\IO\SocketIO::getSocket()">SocketIO::getSocket()</abbr></a></td>
+                                <td class="phpdocumentor-cell"></td>
+                            </tr>
+                                                            </table>
+                            <a id="PhpAmqpLib/Wire/IO/StreamIO.php"></a>
+                <h3><abbr title="PhpAmqpLib/Wire/IO/StreamIO.php">StreamIO.php</abbr></h3>
+                <table>
+                    <tr>
+                        <th class="phpdocumentor-heading">Line</th>
+                        <th class="phpdocumentor-heading">Element</th>
+                        <th class="phpdocumentor-heading">Reason</th>
+                    </tr>
+                                                                        <tr>
+                                <td class="phpdocumentor-cell">356</td>
+                                <td class="phpdocumentor-cell"><a href="classes/PhpAmqpLib-Wire-IO-StreamIO.html#method_getSocket"><abbr title="\PhpAmqpLib\Wire\IO\StreamIO::getSocket()">StreamIO::getSocket()</abbr></a></td>
+                                <td class="phpdocumentor-cell"></td>
+                            </tr>
+                                                            </table>
+                    </div>
+    </section>
+                            </div>
+            <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
     <section class="phpdocumentor-search-results__dialog">
         <header class="phpdocumentor-search-results__header">
             <h2 class="phpdocumentor-search-results__title">Search results</h2>
@@ -305,7 +479,6 @@
         </section>
     </section>
 </section>
-            </div>
         </div>
         <a href="reports/deprecated.html#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
 

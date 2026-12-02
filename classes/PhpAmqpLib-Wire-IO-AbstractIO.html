@@ -6,11 +6,14 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base href="../">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png"/>
     <link rel="icon" href="images/favicon.ico"/>
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png"/>
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/base.css">
             <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
         <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="css/template.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0/css/all.min.css" integrity="sha256-ybRkN9dBjhcS2qrW1z+hfCxq+1aBdwyQM5wlQoQVt/0=" crossorigin="anonymous" />
@@ -19,6 +22,7 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-highlight/prism-line-highlight.css">
                 <script src="https://cdn.jsdelivr.net/npm/fuse.js@3.4.6"></script>
         <script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
+        <script src="js/template.js"></script>
         <script src="js/search.js"></script>
         <script defer src="js/searchIndex.js"></script>
     </head>
@@ -52,8 +56,8 @@
 <label class="phpdocumentor-sidebar__menu-icon" for="sidebar-button">
     Menu
 </label>
-<aside class="phpdocumentor-column -four phpdocumentor-sidebar">
-                    <section class="phpdocumentor-sidebar__category">
+<aside class="phpdocumentor-column -three phpdocumentor-sidebar">
+                    <section class="phpdocumentor-sidebar__category -namespaces">
             <h2 class="phpdocumentor-sidebar__category-header">Namespaces</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="namespaces/phpamqplib.html" class="">PhpAmqpLib</a>
@@ -90,7 +94,7 @@
             </ul>
 
                         </section>
-                <section class="phpdocumentor-sidebar__category">
+                <section class="phpdocumentor-sidebar__category -packages">
             <h2 class="phpdocumentor-sidebar__category-header">Packages</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="packages/PhpAmqpLib.html" class="">PhpAmqpLib</a>
@@ -98,21 +102,22 @@
 
                         </section>
             
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -reports">
         <h2 class="phpdocumentor-sidebar__category-header">Reports</h2>
                 <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/deprecated.html">Deprecated</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/errors.html">Errors</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/markers.html">Markers</a></h3>
     </section>
 
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -indices">
         <h2 class="phpdocumentor-sidebar__category-header">Indices</h2>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="indices/files.html">Files</a></h3>
     </section>
 </aside>
 
-            <div class="phpdocumentor-column -eight phpdocumentor-content">
-                    <ul class="phpdocumentor-breadcrumbs">
+            <div class="phpdocumentor-column -nine phpdocumentor-content">
+                                <section>
+                                        <ul class="phpdocumentor-breadcrumbs">
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/phpamqplib.html">PhpAmqpLib</a></li>
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/phpamqplib-wire.html">Wire</a></li>
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/phpamqplib-wire-io.html">IO</a></li>
@@ -133,247 +138,267 @@
     
     </h2>
 
+<div class="phpdocumentor-label-line">
+
+
+    <div class="phpdocumentor-label phpdocumentor-label--success"><span>Abstract</span><span>Yes</span></div>
+
+</div>
+
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">10</span>
+    <span class="phpdocumentor-element-found-in__line">12</span>
 
     </aside>
 
         
-    <section class="phpdocumentor-description"></section>
 
 
 
 
-
-
-
-
+    
+    
 <h3 id="toc">
     Table of Contents
-    <a href="#toc" class="headerlink"><i class="fas fa-link"></i></a>
+    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#toc" class="headerlink"><i class="fas fa-link"></i></a>
+
 </h3>
 
+
+
+
+
+
+
+<h4 id="toc-constants">
+    Constants
+    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#toc-constants" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
 <dl class="phpdocumentor-table-of-contents">
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#constant_BUFFER_SIZE">BUFFER_SIZE</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#constant_BUFFER_SIZE">BUFFER_SIZE</a>
     <span>
-        &nbsp;= 8192                            </span>
+        &nbsp;: mixed&nbsp;= 8192                            </span>
 </dt>
-<dd></dd>
 
-                    <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_canDispatchPcntlSignal">$canDispatchPcntlSignal</a>
+    </dl>
+
+
+<h4 id="toc-properties">
+    Properties
+    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#toc-properties" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
+<dl class="phpdocumentor-table-of-contents">
+            <dt class="phpdocumentor-table-of-contents__entry -property -protected">
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_canDispatchPcntlSignal">$canDispatchPcntlSignal</a>
     <span>
                         &nbsp;: bool            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_connection_timeout">$connection_timeout</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_config">$config</a>
+    <span>
+                        &nbsp;: null|<a href="classes/PhpAmqpLib-Connection-AMQPConnectionConfig.html"><abbr title="\PhpAmqpLib\Connection\AMQPConnectionConfig">AMQPConnectionConfig</abbr></a>            </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -protected">
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_connection_timeout">$connection_timeout</a>
     <span>
                         &nbsp;: int|float            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_heartbeat">$heartbeat</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_heartbeat">$heartbeat</a>
     <span>
                         &nbsp;: int            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_host">$host</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_host">$host</a>
     <span>
                         &nbsp;: string            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_initial_heartbeat">$initial_heartbeat</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_initial_heartbeat">$initial_heartbeat</a>
     <span>
                         &nbsp;: int            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_keepalive">$keepalive</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_keepalive">$keepalive</a>
     <span>
                         &nbsp;: bool            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_last_error">$last_error</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_last_error">$last_error</a>
     <span>
-                        &nbsp;: array&lt;string|int, mixed&gt;|null            </span>
+                        &nbsp;: <abbr title="\ErrorException">ErrorException</abbr>|null            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_last_read">$last_read</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_last_read">$last_read</a>
     <span>
                         &nbsp;: int|float            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_last_write">$last_write</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_last_write">$last_write</a>
     <span>
                         &nbsp;: int|float            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_port">$port</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_port">$port</a>
     <span>
                         &nbsp;: int            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_read_timeout">$read_timeout</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_read_timeout">$read_timeout</a>
     <span>
                         &nbsp;: float            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_write_timeout">$write_timeout</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_write_timeout">$write_timeout</a>
     <span>
                         &nbsp;: float            </span>
 </dt>
-<dd></dd>
 
-                <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_check_heartbeat">check_heartbeat()</a>
+    </dl>
+
+<h4 id="toc-methods">
+    Methods
+    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#toc-methods" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
+<dl class="phpdocumentor-table-of-contents">
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_afterTune">afterTune()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+<dd>Set connection params connection tune(negotiation).</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_check_heartbeat">check_heartbeat()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Heartbeat logic: check connection health here</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_close">close()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_close">close()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_connect">connect()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_connect">connect()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Set ups the connection.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_disableHeartbeat">disableHeartbeat()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_disableHeartbeat">disableHeartbeat()</a>
     <span>
                                 &nbsp;: $this    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_error_handler">error_handler()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_getLastActivity">getLastActivity()</a>
+    <span>
+                                &nbsp;: float|int    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_getReadTimeout">getReadTimeout()</a>
+    <span>
+                                &nbsp;: float    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_read">read()</a>
+    <span>
+                                &nbsp;: string    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_reenableHeartbeat">reenableHeartbeat()</a>
+    <span>
+                                &nbsp;: $this    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_select">select()</a>
+    <span>
+                                &nbsp;: int    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_write">write()</a>
+    <span>
+                                &nbsp;: mixed    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_checkBrokerHeartbeat">checkBrokerHeartbeat()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_do_select">do_select()</a>
+    <span>
+                                &nbsp;: int|bool    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_error_handler">error_handler()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Internal error handler to deal with stream and socket errors.</dd>
 
-            <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_getLastActivity">getLastActivity()</a>
-    <span>
-                                &nbsp;: float|int    </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_getReadTimeout">getReadTimeout()</a>
-    <span>
-                                &nbsp;: float    </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_read">read()</a>
-    <span>
-                                &nbsp;: string    </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_reenableHeartbeat">reenableHeartbeat()</a>
-    <span>
-                                &nbsp;: $this    </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_select">select()</a>
-    <span>
-                                &nbsp;: int    </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_write">write()</a>
-    <span>
-                                &nbsp;: mixed    </span>
-</dt>
-<dd></dd>
-
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_checkBrokerHeartbeat">checkBrokerHeartbeat()</a>
-    <span>
-                                &nbsp;: mixed    </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_do_select">do_select()</a>
-    <span>
-                                &nbsp;: int|bool    </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_isPcntlSignalEnabled">isPcntlSignalEnabled()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_isPcntlSignalEnabled">isPcntlSignalEnabled()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_restoreErrorHandler">restoreErrorHandler()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_restoreErrorHandler">restoreErrorHandler()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_setErrorHandler">setErrorHandler()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_setErrorHandler">setErrorHandler()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 <dd>Begin tracking errors and set the error handler</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_throwOnError">throwOnError()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_throwOnError">throwOnError()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_write_heartbeat">write_heartbeat()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_write_heartbeat">write_heartbeat()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
 <dd>Sends a heartbeat message</dd>
 
-        </dl>
+    </dl>
 
 
 
@@ -382,20 +407,23 @@
         <h3 class="phpdocumentor-elements__header" id="constants">
             Constants
             <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#constants" class="headerlink"><i class="fas fa-link"></i></a>
+
         </h3>
                     <article class="phpdocumentor-element -constant -public ">
     <h4 class="phpdocumentor-element__name" id="constant_BUFFER_SIZE">
         BUFFER_SIZE
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#constant_BUFFER_SIZE" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
 
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">12</span>
+    <span class="phpdocumentor-element-found-in__line">14</span>
 
     </aside>
 
+    
     
     <code class="phpdocumentor-signature phpdocumentor-code ">
     <span class="phpdocumentor-signature__visibility">public</span>
@@ -405,13 +433,12 @@
 </code>
 
 
-        <section class="phpdocumentor-description"></section>
-
-        <section class="phpdocumentor-description"></section>
-
+    
+    
     
 
-</article>
+        
+    </article>
             </section>
 
         
@@ -419,31 +446,34 @@
         <h3 class="phpdocumentor-elements__header" id="properties">
             Properties
             <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#properties" class="headerlink"><i class="fas fa-link"></i></a>
+
         </h3>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_canDispatchPcntlSignal">
         $canDispatchPcntlSignal
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_canDispatchPcntlSignal" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">48</span>
+    <span class="phpdocumentor-element-found-in__line">53</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">bool</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">bool</span>
     <span class="phpdocumentor-signature__name">$canDispatchPcntlSignal</span>
      = <span class="phpdocumentor-signature__default-value">false</span></code>
 
@@ -451,31 +481,73 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
-    <h4 class="phpdocumentor-element__name" id="property_connection_timeout">
-        $connection_timeout
-        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_connection_timeout" class="headerlink"><i class="fas fa-link"></i></a>
+    <h4 class="phpdocumentor-element__name" id="property_config">
+        $config
+        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_config" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">21</span>
+    <span class="phpdocumentor-element-found-in__line">17</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">int|float</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">null|<a href="classes/PhpAmqpLib-Connection-AMQPConnectionConfig.html"><abbr title="\PhpAmqpLib\Connection\AMQPConnectionConfig">AMQPConnectionConfig</abbr></a></span>
+    <span class="phpdocumentor-signature__name">$config</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_connection_timeout">
+        $connection_timeout
+        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_connection_timeout" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">26</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">int|float</span>
     <span class="phpdocumentor-signature__name">$connection_timeout</span>
     </code>
 
@@ -483,31 +555,36 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_heartbeat">
         $heartbeat
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_heartbeat" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">30</span>
+    <span class="phpdocumentor-element-found-in__line">35</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">int</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">int</span>
     <span class="phpdocumentor-signature__name">$heartbeat</span>
     </code>
 
@@ -515,31 +592,36 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_host">
         $host
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_host" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">15</span>
+    <span class="phpdocumentor-element-found-in__line">20</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">string</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">string</span>
     <span class="phpdocumentor-signature__name">$host</span>
     </code>
 
@@ -547,31 +629,36 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_initial_heartbeat">
         $initial_heartbeat
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_initial_heartbeat" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">33</span>
+    <span class="phpdocumentor-element-found-in__line">38</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">int</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">int</span>
     <span class="phpdocumentor-signature__name">$initial_heartbeat</span>
     </code>
 
@@ -579,31 +666,36 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_keepalive">
         $keepalive
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_keepalive" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">36</span>
+    <span class="phpdocumentor-element-found-in__line">41</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">bool</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">bool</span>
     <span class="phpdocumentor-signature__name">$keepalive</span>
     </code>
 
@@ -611,31 +703,36 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_last_error">
         $last_error
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_last_error" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">45</span>
+    <span class="phpdocumentor-element-found-in__line">50</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">array&lt;string|int, mixed&gt;|null</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type"><abbr title="\ErrorException">ErrorException</abbr>|null</span>
     <span class="phpdocumentor-signature__name">$last_error</span>
     </code>
 
@@ -643,31 +740,36 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_last_read">
         $last_read
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_last_read" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">39</span>
+    <span class="phpdocumentor-element-found-in__line">44</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">int|float</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">int|float</span>
     <span class="phpdocumentor-signature__name">$last_read</span>
     </code>
 
@@ -675,31 +777,36 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_last_write">
         $last_write
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_last_write" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">42</span>
+    <span class="phpdocumentor-element-found-in__line">47</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">int|float</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">int|float</span>
     <span class="phpdocumentor-signature__name">$last_write</span>
     </code>
 
@@ -707,31 +814,36 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_port">
         $port
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_port" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">18</span>
+    <span class="phpdocumentor-element-found-in__line">23</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">int</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">int</span>
     <span class="phpdocumentor-signature__name">$port</span>
     </code>
 
@@ -739,31 +851,36 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_read_timeout">
         $read_timeout
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_read_timeout" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">24</span>
+    <span class="phpdocumentor-element-found-in__line">29</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">float</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">float</span>
     <span class="phpdocumentor-signature__name">$read_timeout</span>
     </code>
 
@@ -771,37 +888,45 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_write_timeout">
         $write_timeout
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_write_timeout" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">27</span>
+    <span class="phpdocumentor-element-found-in__line">32</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">float</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">float</span>
     <span class="phpdocumentor-signature__name">$write_timeout</span>
     </code>
 
     
     
     
+
+        
+        
 
 </article>
             </section>
@@ -810,7 +935,53 @@
         <h3 class="phpdocumentor-elements__header" id="methods">
             Methods
             <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#methods" class="headerlink"><i class="fas fa-link"></i></a>
+
         </h3>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_afterTune">
+        afterTune()
+        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_afterTune" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">133</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Set connection params connection tune(negotiation).</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">afterTune</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$heartbeat</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$heartbeat</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+    
+</article>
                     <article
         class="phpdocumentor-element
             -method
@@ -820,11 +991,12 @@
     <h4 class="phpdocumentor-element__name" id="method_check_heartbeat">
         check_heartbeat()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_check_heartbeat" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">128</span>
+    <span class="phpdocumentor-element-found-in__line">144</span>
 
     </aside>
 
@@ -832,30 +1004,31 @@
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">check_heartbeat</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+                    <span class="phpdocumentor-signature__name">check_heartbeat</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_check_heartbeat_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_check_heartbeat_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPRuntimeException.html"><abbr title="\PhpAmqpLib\Exception\AMQPRuntimeException">AMQPRuntimeException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">void</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -867,27 +1040,29 @@
     <h4 class="phpdocumentor-element__name" id="method_close">
         close()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_close" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">73</span>
+    <span class="phpdocumentor-element-found-in__line">78</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-    <span class="phpdocumentor-signature__abstract">abstract</span>            <span class="phpdocumentor-signature__name">close</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+    <span class="phpdocumentor-signature__abstract">abstract</span>                <span class="phpdocumentor-signature__name">close</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">void</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -899,11 +1074,12 @@
     <h4 class="phpdocumentor-element__name" id="method_connect">
         connect()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_connect" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">121</span>
+    <span class="phpdocumentor-element-found-in__line">127</span>
 
     </aside>
 
@@ -911,38 +1087,35 @@
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-    <span class="phpdocumentor-signature__abstract">abstract</span>            <span class="phpdocumentor-signature__name">connect</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+    <span class="phpdocumentor-signature__abstract">abstract</span>                <span class="phpdocumentor-signature__name">connect</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_connect_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_connect_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPIOException.html"><abbr title="\PhpAmqpLib\Exception\AMQPIOException">AMQPIOException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPRuntimeException.html"><abbr title="\PhpAmqpLib\Exception\AMQPRuntimeException">AMQPRuntimeException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">void</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -954,99 +1127,34 @@
     <h4 class="phpdocumentor-element__name" id="method_disableHeartbeat">
         disableHeartbeat()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_disableHeartbeat" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">174</span>
+    <span class="phpdocumentor-element-found-in__line">190</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">disableHeartbeat</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+                    <span class="phpdocumentor-signature__name">disableHeartbeat</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">$this</span>
-            &mdash;
         
     
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -public
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_error_handler">
-        error_handler()
-        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_error_handler" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">241</span>
-
-    </aside>
-
-        <p class="phpdocumentor-summary">Internal error handler to deal with stream and socket errors.</p>
-
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">error_handler</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$errno</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$errstr</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$errfile</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$errline</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$errcontext</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
-
-    
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$errno</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$errstr</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$errfile</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$errline</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$errcontext</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-            </dl>
-
-    
-
+            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">void</span>
-            &mdash;
-        
-    
+        <span class="phpdocumentor-signature__response_type">$this</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1057,28 +1165,34 @@
     <h4 class="phpdocumentor-element__name" id="method_getLastActivity">
         getLastActivity()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_getLastActivity" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">161</span>
+    <span class="phpdocumentor-element-found-in__line">177</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getLastActivity</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float|int</span></code>
+                    <span class="phpdocumentor-signature__name">getLastActivity</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float|int</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">float|int</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">float|int</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1089,29 +1203,34 @@
     <h4 class="phpdocumentor-element__name" id="method_getReadTimeout">
         getReadTimeout()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_getReadTimeout" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">166</span>
+    <span class="phpdocumentor-element-found-in__line">182</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getReadTimeout</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
+                    <span class="phpdocumentor-signature__name">getReadTimeout</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
 
-        <section class="phpdocumentor-description"></section>
-
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">float</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">float</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1122,25 +1241,29 @@
     <h4 class="phpdocumentor-element__name" id="method_read">
         read()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_read" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">59</span>
+    <span class="phpdocumentor-element-found-in__line">64</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-    <span class="phpdocumentor-signature__abstract">abstract</span>            <span class="phpdocumentor-signature__name">read</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$len</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+    <span class="phpdocumentor-signature__abstract">abstract</span>                <span class="phpdocumentor-signature__name">read</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$len</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$len</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
+                <span class="phpdocumentor-argument-list__argument__name">$len</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -1148,58 +1271,44 @@
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_read_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_read_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPIOException.html"><abbr title="\PhpAmqpLib\Exception\AMQPIOException">AMQPIOException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPRuntimeException.html"><abbr title="\PhpAmqpLib\Exception\AMQPRuntimeException">AMQPRuntimeException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPSocketException.html"><abbr title="\PhpAmqpLib\Exception\AMQPSocketException">AMQPSocketException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPTimeoutException.html"><abbr title="\PhpAmqpLib\Exception\AMQPTimeoutException">AMQPTimeoutException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPConnectionClosedException.html"><abbr title="\PhpAmqpLib\Exception\AMQPConnectionClosedException">AMQPConnectionClosedException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1210,28 +1319,34 @@
     <h4 class="phpdocumentor-element__name" id="method_reenableHeartbeat">
         reenableHeartbeat()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_reenableHeartbeat" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">184</span>
+    <span class="phpdocumentor-element-found-in__line">201</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">reenableHeartbeat</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+                    <span class="phpdocumentor-signature__name">reenableHeartbeat</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">$this</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">$this</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1242,67 +1357,73 @@
     <h4 class="phpdocumentor-element__name" id="method_select">
         select()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_select" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">82</span>
+    <span class="phpdocumentor-element-found-in__line">88</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">select</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$sec</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$usec</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
+                    <span class="phpdocumentor-signature__name">select</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$sec</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$usec</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">0</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$sec</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int|null</span>
+                <span class="phpdocumentor-argument-list__argument__name">$sec</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int|null</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$usec</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
-                            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$usec</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">0</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_select_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_select_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPIOException.html"><abbr title="\PhpAmqpLib\Exception\AMQPIOException">AMQPIOException</abbr></a></span>
-                                                            
-                                             
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPIOWaitException.html"><abbr title="\PhpAmqpLib\Exception\AMQPIOWaitException">AMQPIOWaitException</abbr></a></span>
+                                                                                    
                                     </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPRuntimeException.html"><abbr title="\PhpAmqpLib\Exception\AMQPRuntimeException">AMQPRuntimeException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
+                                    </dd>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPConnectionClosedException.html"><abbr title="\PhpAmqpLib\Exception\AMQPConnectionClosedException">AMQPConnectionClosedException</abbr></a></span>
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1313,25 +1434,29 @@
     <h4 class="phpdocumentor-element__name" id="method_write">
         write()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_write" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">68</span>
+    <span class="phpdocumentor-element-found-in__line">73</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-    <span class="phpdocumentor-signature__abstract">abstract</span>            <span class="phpdocumentor-signature__name">write</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$data</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+    <span class="phpdocumentor-signature__abstract">abstract</span>                <span class="phpdocumentor-signature__name">write</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$data</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$data</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$data</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -1339,49 +1464,35 @@
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_write_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_write_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPIOException.html"><abbr title="\PhpAmqpLib\Exception\AMQPIOException">AMQPIOException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPSocketException.html"><abbr title="\PhpAmqpLib\Exception\AMQPSocketException">AMQPSocketException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPConnectionClosedException.html"><abbr title="\PhpAmqpLib\Exception\AMQPConnectionClosedException">AMQPConnectionClosedException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPTimeoutException.html"><abbr title="\PhpAmqpLib\Exception\AMQPTimeoutException">AMQPTimeoutException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -1393,41 +1504,43 @@
     <h4 class="phpdocumentor-element__name" id="method_checkBrokerHeartbeat">
         checkBrokerHeartbeat()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_checkBrokerHeartbeat" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">146</span>
+    <span class="phpdocumentor-element-found-in__line">162</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">checkBrokerHeartbeat</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">checkBrokerHeartbeat</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_checkBrokerHeartbeat_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_checkBrokerHeartbeat_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPHeartbeatMissedException.html"><abbr title="\PhpAmqpLib\Exception\AMQPHeartbeatMissedException">AMQPHeartbeatMissedException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -1439,32 +1552,36 @@
     <h4 class="phpdocumentor-element__name" id="method_do_select">
         do_select()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_do_select" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">113</span>
+    <span class="phpdocumentor-element-found-in__line">119</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-    <span class="phpdocumentor-signature__abstract">abstract</span>            <span class="phpdocumentor-signature__name">do_select</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$sec</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$usec</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|bool</span></code>
+    <span class="phpdocumentor-signature__abstract">abstract</span>                <span class="phpdocumentor-signature__name">do_select</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$sec</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$usec</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|bool</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$sec</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int|null</span>
+                <span class="phpdocumentor-argument-list__argument__name">$sec</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int|null</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$usec</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
+                <span class="phpdocumentor-argument-list__argument__name">$usec</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -1472,25 +1589,93 @@
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_do_select_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_do_select_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPConnectionClosedException.html"><abbr title="\PhpAmqpLib\Exception\AMQPConnectionClosedException">AMQPConnectionClosedException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int|bool</span>
-            &mdash;
         
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int|bool</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -protected
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_error_handler">
+        error_handler()
+        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_error_handler" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">276</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Internal error handler to deal with stream and socket errors.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">protected</span>
+                    <span class="phpdocumentor-signature__name">error_handler</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$errno</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$errstr</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$errfile</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$errline</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$errno</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$errstr</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$errfile</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$errline</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
     
 </article>
                     <article
@@ -1502,28 +1687,34 @@
     <h4 class="phpdocumentor-element__name" id="method_isPcntlSignalEnabled">
         isPcntlSignalEnabled()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_isPcntlSignalEnabled" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">251</span>
+    <span class="phpdocumentor-element-found-in__line">283</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">isPcntlSignalEnabled</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+                    <span class="phpdocumentor-signature__name">isPcntlSignalEnabled</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">bool</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1534,28 +1725,29 @@
     <h4 class="phpdocumentor-element__name" id="method_restoreErrorHandler">
         restoreErrorHandler()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_restoreErrorHandler" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">226</span>
+    <span class="phpdocumentor-element-found-in__line">262</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">restoreErrorHandler</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+                    <span class="phpdocumentor-signature__name">restoreErrorHandler</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-        <section class="phpdocumentor-description"></section>
-
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">void</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -1567,11 +1759,12 @@
     <h4 class="phpdocumentor-element__name" id="method_setErrorHandler">
         setErrorHandler()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_setErrorHandler" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">207</span>
+    <span class="phpdocumentor-element-found-in__line">230</span>
 
     </aside>
 
@@ -1579,16 +1772,35 @@
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">setErrorHandler</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+                    <span class="phpdocumentor-signature__name">setErrorHandler</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+        <section class="phpdocumentor-description"><p>Deprecations (E_DEPRECATED, E_USER_DEPRECATED) are forwarded to the
+previously installed handler (or PHP's standard handler) so that
+unrelated deprecations don't fail the I/O call.</p>
+</section>
 
     
     
-    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_setErrorHandler_tags">
+        Tags
+        <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_setErrorHandler_tags" class="headerlink"><i class="fas fa-link"></i></a>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">void</span>
-            &mdash;
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">see</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                                    <span class="phpdocumentor-tag-link"><a href="https://github.com/php-amqplib/php-amqplib/issues/1243">https://github.com/php-amqplib/php-amqplib/issues/1243</a></span>
+                                                                
+                                    </dd>
+                        </dl>
+
         
+    
     
 </article>
                     <article
@@ -1600,28 +1812,29 @@
     <h4 class="phpdocumentor-element__name" id="method_throwOnError">
         throwOnError()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_throwOnError" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">213</span>
+    <span class="phpdocumentor-element-found-in__line">253</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">throwOnError</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+                    <span class="phpdocumentor-signature__name">throwOnError</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-        <section class="phpdocumentor-description"></section>
-
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">void</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -1633,11 +1846,12 @@
     <h4 class="phpdocumentor-element__name" id="method_write_heartbeat">
         write_heartbeat()
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_write_heartbeat" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/IO/AbstractIO.php"><a href="files/phpamqplib-wire-io-abstractio.html"><abbr title="PhpAmqpLib/Wire/IO/AbstractIO.php">AbstractIO.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">194</span>
+    <span class="phpdocumentor-element-found-in__line">211</span>
 
     </aside>
 
@@ -1645,84 +1859,94 @@
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">write_heartbeat</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">write_heartbeat</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
             </section>
 
         
-    <script type="text/javascript">
-        function loadExternalCodeSnippets(line) {
-            Array.prototype.slice.call(document.querySelectorAll('pre[data-src]')).forEach((pre) => {
-                var src = pre.getAttribute('data-src').replace( /\\/g, '/');
-                var extension = (src.match(/\.(\w+)$/) || [, ''])[1];
-                var language = 'php';
-
-                var code = document.createElement('code');
-                code.className = 'language-' + language;
-
-                pre.textContent = '';
-
-                pre.setAttribute('data-line', line)
-                code.textContent = 'Loading…';
-
-                pre.appendChild(code);
-
-                var xhr = new XMLHttpRequest();
-
-                xhr.open('GET', src, true);
-
-                xhr.onreadystatechange = function () {
-                    if (xhr.readyState == 4) {
-
-                        if (xhr.status < 400 && xhr.responseText) {
-                            code.textContent = xhr.responseText;
-
-                            Prism.highlightElement(code);
-                        }
-                        else if (xhr.status >= 400) {
-                            code.textContent = '✖ Error ' + xhr.status + ' while fetching file: ' + xhr.statusText;
-                        }
-                        else {
-                            code.textContent = '✖ Error: File does not exist, is empty or trying to view from localhost';
-                        }
-                    }
-                };
-
-                xhr.send(null);
-            });
-        }
-
-        var modals = document.querySelectorAll("[data-modal]");
-
-        modals.forEach(function (trigger) {
-            trigger.addEventListener("click", function (event) {
-                //event.preventDefault();
-                const modal = document.getElementById(trigger.dataset.modal);
-                modal.classList.add("phpdocumentor-modal__open");
-                loadExternalCodeSnippets(trigger.dataset.line)
-                const exits = modal.querySelectorAll("[data-exit-button]");
-                exits.forEach(function (exit) {
-                    exit.addEventListener("click", function (event) {
-                        event.preventDefault();
-                        modal.classList.remove("phpdocumentor-modal__open");
-                    });
-                });
-            });
-        });
-    </script>
-
     </article>
-                <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
+                                </section>
+                <section class="phpdocumentor-on-this-page__sidebar">
+                                
+    <section class="phpdocumentor-on-this-page__content">
+        <strong class="phpdocumentor-on-this-page__title">On this page</strong>
+
+        <ul class="phpdocumentor-list -clean">
+            <li class="phpdocumentor-on-this-page-section__title">Table Of Contents</li>
+            <li>
+                <ul class="phpdocumentor-list -clean">
+                                        <li><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#toc-constants">Constants</a></li>
+                                                            <li><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#toc-properties">Properties</a></li>
+                                                            <li><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#toc-methods">Methods</a></li>
+                                    </ul>
+            </li>
+                            <li class="phpdocumentor-on-this-page-section__title">Constants</li>
+                <li>
+                    <ul class="phpdocumentor-list -clean">
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#constant_BUFFER_SIZE">BUFFER_SIZE</a></li>
+                                            </ul>
+                </li>
+            
+                            <li class="phpdocumentor-on-this-page-section__title">Properties</li>
+                <li>
+                    <ul class="phpdocumentor-list -clean">
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_canDispatchPcntlSignal">$canDispatchPcntlSignal</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_config">$config</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_connection_timeout">$connection_timeout</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_heartbeat">$heartbeat</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_host">$host</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_initial_heartbeat">$initial_heartbeat</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_keepalive">$keepalive</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_last_error">$last_error</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_last_read">$last_read</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_last_write">$last_write</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_port">$port</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_read_timeout">$read_timeout</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#property_write_timeout">$write_timeout</a></li>
+                                            </ul>
+                </li>
+            
+                        <li class="phpdocumentor-on-this-page-section__title">Methods</li>
+            <li>
+                <ul class="phpdocumentor-list -clean">
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_afterTune">afterTune()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_check_heartbeat">check_heartbeat()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_close">close()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_connect">connect()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_disableHeartbeat">disableHeartbeat()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_getLastActivity">getLastActivity()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_getReadTimeout">getReadTimeout()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_read">read()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_reenableHeartbeat">reenableHeartbeat()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_select">select()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_write">write()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_checkBrokerHeartbeat">checkBrokerHeartbeat()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_do_select">do_select()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_error_handler">error_handler()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_isPcntlSignalEnabled">isPcntlSignalEnabled()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_restoreErrorHandler">restoreErrorHandler()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_setErrorHandler">setErrorHandler()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_throwOnError">throwOnError()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#method_write_heartbeat">write_heartbeat()</a></li>
+                                    </ul>
+            </li>
+                    </ul>
+    </section>
+
+                </section>
+                            </div>
+            <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
     <section class="phpdocumentor-search-results__dialog">
         <header class="phpdocumentor-search-results__header">
             <h2 class="phpdocumentor-search-results__title">Search results</h2>
@@ -1733,7 +1957,6 @@
         </section>
     </section>
 </section>
-            </div>
         </div>
         <a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
 

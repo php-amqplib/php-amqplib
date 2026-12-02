@@ -6,11 +6,14 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base href="../">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png"/>
     <link rel="icon" href="images/favicon.ico"/>
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png"/>
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/base.css">
             <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
         <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="css/template.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0/css/all.min.css" integrity="sha256-ybRkN9dBjhcS2qrW1z+hfCxq+1aBdwyQM5wlQoQVt/0=" crossorigin="anonymous" />
@@ -19,6 +22,7 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-highlight/prism-line-highlight.css">
                 <script src="https://cdn.jsdelivr.net/npm/fuse.js@3.4.6"></script>
         <script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
+        <script src="js/template.js"></script>
         <script src="js/search.js"></script>
         <script defer src="js/searchIndex.js"></script>
     </head>
@@ -52,8 +56,8 @@
 <label class="phpdocumentor-sidebar__menu-icon" for="sidebar-button">
     Menu
 </label>
-<aside class="phpdocumentor-column -four phpdocumentor-sidebar">
-                    <section class="phpdocumentor-sidebar__category">
+<aside class="phpdocumentor-column -three phpdocumentor-sidebar">
+                    <section class="phpdocumentor-sidebar__category -namespaces">
             <h2 class="phpdocumentor-sidebar__category-header">Namespaces</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="namespaces/phpamqplib.html" class="">PhpAmqpLib</a>
@@ -90,7 +94,7 @@
             </ul>
 
                         </section>
-                <section class="phpdocumentor-sidebar__category">
+                <section class="phpdocumentor-sidebar__category -packages">
             <h2 class="phpdocumentor-sidebar__category-header">Packages</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="packages/PhpAmqpLib.html" class="">PhpAmqpLib</a>
@@ -98,21 +102,22 @@
 
                         </section>
             
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -reports">
         <h2 class="phpdocumentor-sidebar__category-header">Reports</h2>
                 <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/deprecated.html">Deprecated</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/errors.html">Errors</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/markers.html">Markers</a></h3>
     </section>
 
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -indices">
         <h2 class="phpdocumentor-sidebar__category-header">Indices</h2>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="indices/files.html">Files</a></h3>
     </section>
 </aside>
 
-            <div class="phpdocumentor-column -eight phpdocumentor-content">
-                    <ul class="phpdocumentor-breadcrumbs">
+            <div class="phpdocumentor-column -nine phpdocumentor-content">
+                                <section>
+                                        <ul class="phpdocumentor-breadcrumbs">
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/phpamqplib.html">PhpAmqpLib</a></li>
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/phpamqplib-wire.html">Wire</a></li>
     </ul>
@@ -122,7 +127,7 @@
     AMQPReader
 
         <span class="phpdocumentor-element__extends">
-        extends <a href="classes/PhpAmqpLib-Wire-AbstractClient.html"><abbr title="\PhpAmqpLib\Wire\AbstractClient">AbstractClient</abbr></a>
+        extends <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html"><abbr title="\PhpAmqpLib\Wire\AMQPByteStream">AMQPByteStream</abbr></a>
     </span>
     
             <div class="phpdocumentor-element__package">
@@ -135,229 +140,198 @@
     
     </h2>
 
+<div class="phpdocumentor-label-line">
+
+
+    <div class="phpdocumentor-label phpdocumentor-label--success"><span>Abstract</span><span>Yes</span></div>
+
+</div>
+
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">19</span>
+    <span class="phpdocumentor-element-found-in__line">10</span>
 
     </aside>
 
-            <p class="phpdocumentor-summary">This class can read from a string or from a stream</p>
-
-    <section class="phpdocumentor-description"><p>TODO : split this class: AMQPStreamReader and a AMQPBufferReader</p>
-</section>
+        
 
 
 
 
-
-
-
-
+    
+    
 <h3 id="toc">
     Table of Contents
-    <a href="#toc" class="headerlink"><i class="fas fa-link"></i></a>
+    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#toc" class="headerlink"><i class="fas fa-link"></i></a>
+
 </h3>
 
+
+
+
+
+
+
+<h4 id="toc-constants">
+    Constants
+    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#toc-constants" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
 <dl class="phpdocumentor-table-of-contents">
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_BIT">BIT</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_BIT">BIT</a>
     <span>
-        &nbsp;= 1                            </span>
+        &nbsp;: mixed&nbsp;= 1                            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_LONG">LONG</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_LONG">LONG</a>
     <span>
-        &nbsp;= 4                            </span>
+        &nbsp;: mixed&nbsp;= 4                            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_LONGLONG">LONGLONG</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_LONGLONG">LONGLONG</a>
     <span>
-        &nbsp;= 8                            </span>
+        &nbsp;: mixed&nbsp;= 8                            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_OCTET">OCTET</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_OCTET">OCTET</a>
     <span>
-        &nbsp;= 1                            </span>
+        &nbsp;: mixed&nbsp;= 1                            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#constant_PLATFORM_64BIT">PLATFORM_64BIT</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_READ_PHP_INT">READ_PHP_INT</a>
     <span>
-        &nbsp;= PHP_INT_SIZE === 8                            </span>
+        &nbsp;: mixed&nbsp;= 4                            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_READ_PHP_INT">READ_PHP_INT</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_SHORT">SHORT</a>
     <span>
-        &nbsp;= 4                            </span>
+        &nbsp;: mixed&nbsp;= 2                            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_SHORT">SHORT</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_SHORTSTR">SHORTSTR</a>
     <span>
-        &nbsp;= 2                            </span>
+        &nbsp;: mixed&nbsp;= 1                            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_SHORTSTR">SHORTSTR</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_SIGNED_LONG">SIGNED_LONG</a>
     <span>
-        &nbsp;= 1                            </span>
+        &nbsp;: mixed&nbsp;= 4                            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_SIGNED_LONG">SIGNED_LONG</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_TIMESTAMP">TIMESTAMP</a>
     <span>
-        &nbsp;= 4                            </span>
+        &nbsp;: mixed&nbsp;= 8                            </span>
 </dt>
-<dd></dd>
 
-            <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_TIMESTAMP">TIMESTAMP</a>
+            <dt class="phpdocumentor-table-of-contents__entry -constant -protected">
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_PLATFORM_64BIT">PLATFORM_64BIT</a>
     <span>
-        &nbsp;= 8                            </span>
+        &nbsp;: bool&nbsp;= PHP_INT_SIZE === 8                            </span>
 </dt>
-<dd></dd>
 
-                    <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#property_bigIntegers">$bigIntegers</a>
+    </dl>
+
+
+<h4 id="toc-properties">
+    Properties
+    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#toc-properties" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
+<dl class="phpdocumentor-table-of-contents">
+            <dt class="phpdocumentor-table-of-contents__entry -property -protected">
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#property_bigIntegers">$bigIntegers</a>
     <span>
                         &nbsp;: array&lt;string|int, array&lt;string|int, <a href="classes/PhpAmqpLib-Helper-BigInteger.html"><abbr title="\PhpAmqpLib\Helper\BigInteger">BigInteger</abbr></a>&gt;&gt;            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_bitcount">$bitcount</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_bitcount">$bitcount</a>
     <span>
                         &nbsp;: int            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_bits">$bits</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_bits">$bits</a>
     <span>
                         &nbsp;: int            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_io">$io</a>
-    <span>
-                        &nbsp;: null|<a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html"><abbr title="\PhpAmqpLib\Wire\IO\AbstractIO">AbstractIO</abbr></a>            </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#property_isLittleEndian">$isLittleEndian</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#property_isLittleEndian">$isLittleEndian</a>
     <span>
                         &nbsp;: bool            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_offset">$offset</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_offset">$offset</a>
     <span>
                         &nbsp;: int            </span>
 </dt>
-<dd></dd>
 
-            <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_str">$str</a>
-    <span>
-                        &nbsp;: string            </span>
-</dt>
-<dd></dd>
+    </dl>
 
-            <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_str_length">$str_length</a>
-    <span>
-                        &nbsp;: int            </span>
-</dt>
-<dd></dd>
+<h4 id="toc-methods">
+    Methods
+    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#toc-methods" class="headerlink"><i class="fas fa-link"></i></a>
 
-            <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_timeout">$timeout</a>
+</h4>
+<dl class="phpdocumentor-table-of-contents">
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_close">close()</a>
     <span>
-                        &nbsp;: int|float|null            </span>
+                                &nbsp;: void    </span>
 </dt>
-<dd></dd>
-
-                <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method___construct">__construct()</a>
-    <span>
-                                &nbsp;: mixed    </span>
-</dt>
-<dd></dd>
+<dd>Close the byte stream.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_close">close()</a>
-    <span>
-                                &nbsp;: mixed    </span>
-</dt>
-<dd>Closes the stream</dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_getTimeout">getTimeout()</a>
-    <span>
-                                &nbsp;: int|float|null    </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read">read()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read">read()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_array">read_array()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_array">read_array()</a>
     <span>
                                 &nbsp;: array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPArray.html"><abbr title="\PhpAmqpLib\Wire\AMQPArray">AMQPArray</abbr></a>    </span>
 </dt>
 <dd>Reads the array in the next value.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_array_object">read_array_object()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_array_object">read_array_object()</a>
     <span>
                                 &nbsp;: array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPArray.html"><abbr title="\PhpAmqpLib\Wire\AMQPArray">AMQPArray</abbr></a>    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_bit">read_bit()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_bit">read_bit()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_double">read_double()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_double">read_double()</a>
     <span>
                                 &nbsp;: float    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_float">read_float()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_float">read_float()</a>
     <span>
                                 &nbsp;: float    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_long">read_long()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_long">read_long()</a>
     <span>
                                 &nbsp;: int|string    </span>
 </dt>
@@ -365,14 +339,14 @@
 so we return it as a string</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_longlong">read_longlong()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_longlong">read_longlong()</a>
     <span>
                                 &nbsp;: int|string    </span>
 </dt>
 <dd>Even on 64 bit systems PHP integers are signed.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_longstr">read_longstr()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_longstr">read_longstr()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
@@ -381,28 +355,26 @@ isn&#039;t specified in the AMQP spec, so just return it as
 a plain PHP string.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_octet">read_octet()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_octet">read_octet()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_php_int">read_php_int()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_php_int">read_php_int()</a>
     <span>
                                 &nbsp;: int|string    </span>
 </dt>
 <dd>Reads 32 bit integer in big-endian byte order.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_short">read_short()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_short">read_short()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_shortstr">read_shortstr()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_shortstr">read_shortstr()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
@@ -410,28 +382,25 @@ a plain PHP string.</dd>
 255 bytes.  Return it decoded as a PHP unicode object.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_signed_longlong">read_signed_longlong()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_signed_longlong">read_signed_longlong()</a>
     <span>
                                 &nbsp;: int|string    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_signed_octet">read_signed_octet()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_signed_octet">read_signed_octet()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_signed_short">read_signed_short()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_signed_short">read_signed_short()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_table">read_table()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_table">read_table()</a>
     <span>
                                 &nbsp;: array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPTable.html"><abbr title="\PhpAmqpLib\Wire\AMQPTable">AMQPTable</abbr></a>    </span>
 </dt>
@@ -439,14 +408,13 @@ a plain PHP string.</dd>
 values are (type,value) tuples.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_table_object">read_table_object()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_table_object">read_table_object()</a>
     <span>
                                 &nbsp;: array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPTable.html"><abbr title="\PhpAmqpLib\Wire\AMQPTable">AMQPTable</abbr></a>    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_timestamp">read_timestamp()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_timestamp">read_timestamp()</a>
     <span>
                                 &nbsp;: int|string    </span>
 </dt>
@@ -454,104 +422,80 @@ values are (type,value) tuples.</dd>
 seconds since the Unix epoch in 1-second resolution.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_value">read_value()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_value">read_value()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
 <dd>Reads the next value as the provided field type.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_reuse">reuse()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_readFrameHeader">readFrameHeader()</a>
     <span>
-                                &nbsp;: mixed    </span>
+                                &nbsp;: array{type: int, channel: int, size: int}    </span>
 </dt>
-<dd>Resets the object from the injected param</dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_setTimeout">setTimeout()</a>
-    <span>
-                                &nbsp;: mixed    </span>
-</dt>
-<dd>Sets the timeout (second)</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#method_convertByteOrder">convertByteOrder()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_convertByteOrder">convertByteOrder()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#method_correctEndianness">correctEndianness()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_correctEndianness">correctEndianness()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
 <dd>Converts byte-string between native and network byte order, in both directions</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#method_getBigInteger">getBigInteger()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_getBigInteger">getBigInteger()</a>
     <span>
                                 &nbsp;: <a href="classes/PhpAmqpLib-Helper-BigInteger.html"><abbr title="\PhpAmqpLib\Helper\BigInteger">BigInteger</abbr></a>    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#method_getLongMSB">getLongMSB()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_getLongMSB">getLongMSB()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#method_getMSB">getMSB()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_getMSB">getMSB()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#method_isLittleEndian">isLittleEndian()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_isLittleEndian">isLittleEndian()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_rawread">rawread()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_rawread">rawread()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_tell">tell()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_resetCounters">resetCounters()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_tell">tell()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_wait">wait()</a>
-    <span>
-                                &nbsp;: mixed    </span>
-</dt>
-<dd>Waits until some data is retrieved from the socket.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -private">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_readSignedLong">readSignedLong()</a>
+    <a class="" href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_readSignedLong">readSignedLong()</a>
     <span>
                                 &nbsp;: int    </span>
 </dt>
-<dd></dd>
 
-            <dt class="phpdocumentor-table-of-contents__entry -method -private">
-    <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_resetCounters">resetCounters()</a>
-    <span>
-                                &nbsp;: mixed    </span>
-</dt>
-<dd></dd>
-
-        </dl>
+    </dl>
 
 
 
@@ -560,20 +504,23 @@ seconds since the Unix epoch in 1-second resolution.</dd>
         <h3 class="phpdocumentor-elements__header" id="constants">
             Constants
             <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constants" class="headerlink"><i class="fas fa-link"></i></a>
+
         </h3>
                     <article class="phpdocumentor-element -constant -public ">
     <h4 class="phpdocumentor-element__name" id="constant_BIT">
         BIT
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_BIT" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_BIT" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
 
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">21</span>
+    <span class="phpdocumentor-element-found-in__line">9</span>
 
     </aside>
 
+    
     
     <code class="phpdocumentor-signature phpdocumentor-code ">
     <span class="phpdocumentor-signature__visibility">public</span>
@@ -583,26 +530,27 @@ seconds since the Unix epoch in 1-second resolution.</dd>
 </code>
 
 
-        <section class="phpdocumentor-description"></section>
-
-        <section class="phpdocumentor-description"></section>
-
+    
+    
     
 
-</article>
+        
+    </article>
                     <article class="phpdocumentor-element -constant -public ">
     <h4 class="phpdocumentor-element__name" id="constant_LONG">
         LONG
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_LONG" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_LONG" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
 
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">25</span>
+    <span class="phpdocumentor-element-found-in__line">13</span>
 
     </aside>
 
+    
     
     <code class="phpdocumentor-signature phpdocumentor-code ">
     <span class="phpdocumentor-signature__visibility">public</span>
@@ -612,26 +560,27 @@ seconds since the Unix epoch in 1-second resolution.</dd>
 </code>
 
 
-        <section class="phpdocumentor-description"></section>
-
-        <section class="phpdocumentor-description"></section>
-
+    
+    
     
 
-</article>
+        
+    </article>
                     <article class="phpdocumentor-element -constant -public ">
     <h4 class="phpdocumentor-element__name" id="constant_LONGLONG">
         LONGLONG
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_LONGLONG" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_LONGLONG" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
 
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">28</span>
+    <span class="phpdocumentor-element-found-in__line">16</span>
 
     </aside>
 
+    
     
     <code class="phpdocumentor-signature phpdocumentor-code ">
     <span class="phpdocumentor-signature__visibility">public</span>
@@ -641,26 +590,27 @@ seconds since the Unix epoch in 1-second resolution.</dd>
 </code>
 
 
-        <section class="phpdocumentor-description"></section>
-
-        <section class="phpdocumentor-description"></section>
-
+    
+    
     
 
-</article>
+        
+    </article>
                     <article class="phpdocumentor-element -constant -public ">
     <h4 class="phpdocumentor-element__name" id="constant_OCTET">
         OCTET
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_OCTET" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_OCTET" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
 
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">22</span>
+    <span class="phpdocumentor-element-found-in__line">10</span>
 
     </aside>
 
+    
     
     <code class="phpdocumentor-signature phpdocumentor-code ">
     <span class="phpdocumentor-signature__visibility">public</span>
@@ -670,29 +620,180 @@ seconds since the Unix epoch in 1-second resolution.</dd>
 </code>
 
 
-        <section class="phpdocumentor-description"></section>
-
-        <section class="phpdocumentor-description"></section>
-
+    
+    
     
 
-</article>
+        
+    </article>
                     <article class="phpdocumentor-element -constant -public ">
-    <h4 class="phpdocumentor-element__name" id="constant_PLATFORM_64BIT">
-        PLATFORM_64BIT
-        <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#constant_PLATFORM_64BIT" class="headerlink"><i class="fas fa-link"></i></a>
+    <h4 class="phpdocumentor-element__name" id="constant_READ_PHP_INT">
+        READ_PHP_INT
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_READ_PHP_INT" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
 
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AbstractClient.php"><a href="files/phpamqplib-wire-abstractclient.html"><abbr title="PhpAmqpLib/Wire/AbstractClient.php">AbstractClient.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">10</span>
+    <span class="phpdocumentor-element-found-in__line">15</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-signature phpdocumentor-code ">
     <span class="phpdocumentor-signature__visibility">public</span>
+        <span class="phpdocumentor-signature__type">mixed</span>
+    <span class="phpdocumentor-signature__name">READ_PHP_INT</span>
+    = <span class="phpdocumentor-signature__default-value">4</span>
+</code>
+
+
+    
+    
+    
+
+        
+    </article>
+                    <article class="phpdocumentor-element -constant -public ">
+    <h4 class="phpdocumentor-element__name" id="constant_SHORT">
+        SHORT
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_SHORT" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">12</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-signature phpdocumentor-code ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+        <span class="phpdocumentor-signature__type">mixed</span>
+    <span class="phpdocumentor-signature__name">SHORT</span>
+    = <span class="phpdocumentor-signature__default-value">2</span>
+</code>
+
+
+    
+    
+    
+
+        
+    </article>
+                    <article class="phpdocumentor-element -constant -public ">
+    <h4 class="phpdocumentor-element__name" id="constant_SHORTSTR">
+        SHORTSTR
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_SHORTSTR" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">11</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-signature phpdocumentor-code ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+        <span class="phpdocumentor-signature__type">mixed</span>
+    <span class="phpdocumentor-signature__name">SHORTSTR</span>
+    = <span class="phpdocumentor-signature__default-value">1</span>
+</code>
+
+
+    
+    
+    
+
+        
+    </article>
+                    <article class="phpdocumentor-element -constant -public ">
+    <h4 class="phpdocumentor-element__name" id="constant_SIGNED_LONG">
+        SIGNED_LONG
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_SIGNED_LONG" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">14</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-signature phpdocumentor-code ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+        <span class="phpdocumentor-signature__type">mixed</span>
+    <span class="phpdocumentor-signature__name">SIGNED_LONG</span>
+    = <span class="phpdocumentor-signature__default-value">4</span>
+</code>
+
+
+    
+    
+    
+
+        
+    </article>
+                    <article class="phpdocumentor-element -constant -public ">
+    <h4 class="phpdocumentor-element__name" id="constant_TIMESTAMP">
+        TIMESTAMP
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_TIMESTAMP" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">17</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-signature phpdocumentor-code ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+        <span class="phpdocumentor-signature__type">mixed</span>
+    <span class="phpdocumentor-signature__name">TIMESTAMP</span>
+    = <span class="phpdocumentor-signature__default-value">8</span>
+</code>
+
+
+    
+    
+    
+
+        
+    </article>
+                    <article class="phpdocumentor-element -constant -protected ">
+    <h4 class="phpdocumentor-element__name" id="constant_PLATFORM_64BIT">
+        PLATFORM_64BIT
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_PLATFORM_64BIT" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">20</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-signature phpdocumentor-code ">
+    <span class="phpdocumentor-signature__visibility">protected</span>
         <span class="phpdocumentor-signature__type">bool</span>
     <span class="phpdocumentor-signature__name">PLATFORM_64BIT</span>
     = <span class="phpdocumentor-signature__default-value">PHP_INT_SIZE === 8</span>
@@ -703,152 +804,8 @@ seconds since the Unix epoch in 1-second resolution.</dd>
     
     
 
-</article>
-                    <article class="phpdocumentor-element -constant -public ">
-    <h4 class="phpdocumentor-element__name" id="constant_READ_PHP_INT">
-        READ_PHP_INT
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_READ_PHP_INT" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">27</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-signature phpdocumentor-code ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-        <span class="phpdocumentor-signature__type">mixed</span>
-    <span class="phpdocumentor-signature__name">READ_PHP_INT</span>
-    = <span class="phpdocumentor-signature__default-value">4</span>
-</code>
-
-
-        <section class="phpdocumentor-description"></section>
-
-        <section class="phpdocumentor-description"></section>
-
-    
-
-</article>
-                    <article class="phpdocumentor-element -constant -public ">
-    <h4 class="phpdocumentor-element__name" id="constant_SHORT">
-        SHORT
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_SHORT" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">24</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-signature phpdocumentor-code ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-        <span class="phpdocumentor-signature__type">mixed</span>
-    <span class="phpdocumentor-signature__name">SHORT</span>
-    = <span class="phpdocumentor-signature__default-value">2</span>
-</code>
-
-
-        <section class="phpdocumentor-description"></section>
-
-        <section class="phpdocumentor-description"></section>
-
-    
-
-</article>
-                    <article class="phpdocumentor-element -constant -public ">
-    <h4 class="phpdocumentor-element__name" id="constant_SHORTSTR">
-        SHORTSTR
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_SHORTSTR" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">23</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-signature phpdocumentor-code ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-        <span class="phpdocumentor-signature__type">mixed</span>
-    <span class="phpdocumentor-signature__name">SHORTSTR</span>
-    = <span class="phpdocumentor-signature__default-value">1</span>
-</code>
-
-
-        <section class="phpdocumentor-description"></section>
-
-        <section class="phpdocumentor-description"></section>
-
-    
-
-</article>
-                    <article class="phpdocumentor-element -constant -public ">
-    <h4 class="phpdocumentor-element__name" id="constant_SIGNED_LONG">
-        SIGNED_LONG
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_SIGNED_LONG" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">26</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-signature phpdocumentor-code ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-        <span class="phpdocumentor-signature__type">mixed</span>
-    <span class="phpdocumentor-signature__name">SIGNED_LONG</span>
-    = <span class="phpdocumentor-signature__default-value">4</span>
-</code>
-
-
-        <section class="phpdocumentor-description"></section>
-
-        <section class="phpdocumentor-description"></section>
-
-    
-
-</article>
-                    <article class="phpdocumentor-element -constant -public ">
-    <h4 class="phpdocumentor-element__name" id="constant_TIMESTAMP">
-        TIMESTAMP
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#constant_TIMESTAMP" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">29</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-signature phpdocumentor-code ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-        <span class="phpdocumentor-signature__type">mixed</span>
-    <span class="phpdocumentor-signature__name">TIMESTAMP</span>
-    = <span class="phpdocumentor-signature__default-value">8</span>
-</code>
-
-
-        <section class="phpdocumentor-description"></section>
-
-        <section class="phpdocumentor-description"></section>
-
-    
-
-</article>
+        
+    </article>
             </section>
 
         
@@ -856,31 +813,34 @@ seconds since the Unix epoch in 1-second resolution.</dd>
         <h3 class="phpdocumentor-elements__header" id="properties">
             Properties
             <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#properties" class="headerlink"><i class="fas fa-link"></i></a>
+
         </h3>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-            -static                                            "
+            -static                                                        "
 >
     <h4 class="phpdocumentor-element__name" id="property_bigIntegers">
         $bigIntegers
-        <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#property_bigIntegers" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#property_bigIntegers" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AbstractClient.php"><a href="files/phpamqplib-wire-abstractclient.html"><abbr title="PhpAmqpLib/Wire/AbstractClient.php">AbstractClient.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">13</span>
+    <span class="phpdocumentor-element-found-in__line">23</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-    <span class="phpdocumentor-signature__static">static</span>    <span class="phpdocumentor-signature__type">array&lt;string|int, array&lt;string|int, <a href="classes/PhpAmqpLib-Helper-BigInteger.html"><abbr title="\PhpAmqpLib\Helper\BigInteger">BigInteger</abbr></a>&gt;&gt;</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+        <span class="phpdocumentor-signature__static">static</span>    <span class="phpdocumentor-signature__type">array&lt;string|int, array&lt;string|int, <a href="classes/PhpAmqpLib-Helper-BigInteger.html"><abbr title="\PhpAmqpLib\Helper\BigInteger">BigInteger</abbr></a>&gt;&gt;</span>
     <span class="phpdocumentor-signature__name">$bigIntegers</span>
      = <span class="phpdocumentor-signature__default-value">array()</span></code>
 
@@ -888,31 +848,36 @@ seconds since the Unix epoch in 1-second resolution.</dd>
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_bitcount">
         $bitcount
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_bitcount" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">41</span>
+    <span class="phpdocumentor-element-found-in__line">16</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">int</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">int</span>
     <span class="phpdocumentor-signature__name">$bitcount</span>
      = <span class="phpdocumentor-signature__default-value">0</span></code>
 
@@ -920,31 +885,36 @@ seconds since the Unix epoch in 1-second resolution.</dd>
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_bits">
         $bits
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_bits" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">47</span>
+    <span class="phpdocumentor-element-found-in__line">19</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">int</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">int</span>
     <span class="phpdocumentor-signature__name">$bits</span>
      = <span class="phpdocumentor-signature__default-value">0</span></code>
 
@@ -952,37 +922,8 @@ seconds since the Unix epoch in 1-second resolution.</dd>
     
     
 
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_io">
-        $io
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_io" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">50</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">null|<a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html"><abbr title="\PhpAmqpLib\Wire\IO\AbstractIO">AbstractIO</abbr></a></span>
-    <span class="phpdocumentor-signature__name">$io</span>
-    </code>
-
-    
-    
-    
+        
+        
 
 </article>
                     <article
@@ -990,25 +931,27 @@ seconds since the Unix epoch in 1-second resolution.</dd>
             phpdocumentor-element
             -property
             -protected
-            -static                                            "
+            -static                                                        "
 >
     <h4 class="phpdocumentor-element__name" id="property_isLittleEndian">
         $isLittleEndian
-        <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#property_isLittleEndian" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#property_isLittleEndian" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AbstractClient.php"><a href="files/phpamqplib-wire-abstractclient.html"><abbr title="PhpAmqpLib/Wire/AbstractClient.php">AbstractClient.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">18</span>
+    <span class="phpdocumentor-element-found-in__line">28</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-    <span class="phpdocumentor-signature__static">static</span>    <span class="phpdocumentor-signature__type">bool</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+        <span class="phpdocumentor-signature__static">static</span>    <span class="phpdocumentor-signature__type">bool</span>
     <span class="phpdocumentor-signature__name">$isLittleEndian</span>
     </code>
 
@@ -1016,31 +959,36 @@ seconds since the Unix epoch in 1-second resolution.</dd>
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_offset">
         $offset
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_offset" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">38</span>
+    <span class="phpdocumentor-element-found-in__line">13</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">int</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">int</span>
     <span class="phpdocumentor-signature__name">$offset</span>
      = <span class="phpdocumentor-signature__default-value">0</span></code>
 
@@ -1048,101 +996,8 @@ seconds since the Unix epoch in 1-second resolution.</dd>
     
     
 
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_str">
-        $str
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_str" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">32</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">string</span>
-    <span class="phpdocumentor-signature__name">$str</span>
-     = <span class="phpdocumentor-signature__default-value">&#039;&#039;</span></code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_str_length">
-        $str_length
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_str_length" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">35</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">int</span>
-    <span class="phpdocumentor-signature__name">$str_length</span>
-     = <span class="phpdocumentor-signature__default-value">0</span></code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_timeout">
-        $timeout
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_timeout" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">44</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">int|float|null</span>
-    <span class="phpdocumentor-signature__name">$timeout</span>
-    </code>
-
-    
-    
-    
+        
+        
 
 </article>
             </section>
@@ -1151,126 +1006,41 @@ seconds since the Unix epoch in 1-second resolution.</dd>
         <h3 class="phpdocumentor-elements__header" id="methods">
             Methods
             <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#methods" class="headerlink"><i class="fas fa-link"></i></a>
+
         </h3>
                     <article
         class="phpdocumentor-element
             -method
             -public
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method___construct">
-        __construct()
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method___construct" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">57</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$str</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html"><abbr title="\PhpAmqpLib\Wire\IO\AbstractIO">AbstractIO</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$io</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int|float&nbsp;</span><span class="phpdocumentor-signature__argument__name">$timeout</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
-
-    
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$str</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string|null</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$io</span>
-                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-IO-AbstractIO.html"><abbr title="\PhpAmqpLib\Wire\IO\AbstractIO">AbstractIO</abbr></a></span>
-                 = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$timeout</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int|float</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-            </dl>
-
-    
-
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
-        
-    
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -public
-                                                        "
+                        -abstract                                "
 >
     <h4 class="phpdocumentor-element__name" id="method_close">
         close()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_close" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">88</span>
+    <span class="phpdocumentor-element-found-in__line">24</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Closes the stream</p>
+        <p class="phpdocumentor-summary">Close the byte stream.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">close</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+    <span class="phpdocumentor-signature__abstract">abstract</span>                <span class="phpdocumentor-signature__name">close</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
     
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -public
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_getTimeout">
-        getTimeout()
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_getTimeout" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">591</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getTimeout</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|float|null</span></code>
-
-    
-    
-    
-
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int|float|null</span>
-            &mdash;
-        
     
 </article>
                     <article
@@ -1282,25 +1052,29 @@ seconds since the Unix epoch in 1-second resolution.</dd>
     <h4 class="phpdocumentor-element__name" id="method_read">
         read()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">99</span>
+    <span class="phpdocumentor-element-found-in__line">32</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$n</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+                    <span class="phpdocumentor-signature__name">read</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$n</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$n</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
+                <span class="phpdocumentor-argument-list__argument__name">$n</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -1309,11 +1083,13 @@ seconds since the Unix epoch in 1-second resolution.</dd>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1324,11 +1100,12 @@ seconds since the Unix epoch in 1-second resolution.</dd>
     <h4 class="phpdocumentor-element__name" id="method_read_array">
         read_array()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_array" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">462</span>
+    <span class="phpdocumentor-element-found-in__line">313</span>
 
     </aside>
 
@@ -1336,15 +1113,18 @@ seconds since the Unix epoch in 1-second resolution.</dd>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_array</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$returnObject</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPArray.html"><abbr title="\PhpAmqpLib\Wire\AMQPArray">AMQPArray</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">read_array</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$returnObject</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPArray.html"><abbr title="\PhpAmqpLib\Wire\AMQPArray">AMQPArray</abbr></a></span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$returnObject</span>
-                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$returnObject</span>
+                : <span class="phpdocumentor-argument-list__argument__type">bool</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">false</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>Whether to return AMQPArray instance instead of plain array</p>
 </section>
@@ -1354,11 +1134,13 @@ seconds since the Unix epoch in 1-second resolution.</dd>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPArray.html"><abbr title="\PhpAmqpLib\Wire\AMQPArray">AMQPArray</abbr></a></span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPArray.html"><abbr title="\PhpAmqpLib\Wire\AMQPArray">AMQPArray</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1369,28 +1151,34 @@ seconds since the Unix epoch in 1-second resolution.</dd>
     <h4 class="phpdocumentor-element__name" id="method_read_array_object">
         read_array_object()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_array_object" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">485</span>
+    <span class="phpdocumentor-element-found-in__line">336</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_array_object</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPArray.html"><abbr title="\PhpAmqpLib\Wire\AMQPArray">AMQPArray</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">read_array_object</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPArray.html"><abbr title="\PhpAmqpLib\Wire\AMQPArray">AMQPArray</abbr></a></span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPArray.html"><abbr title="\PhpAmqpLib\Wire\AMQPArray">AMQPArray</abbr></a></span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPArray.html"><abbr title="\PhpAmqpLib\Wire\AMQPArray">AMQPArray</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1401,28 +1189,34 @@ seconds since the Unix epoch in 1-second resolution.</dd>
     <h4 class="phpdocumentor-element__name" id="method_read_bit">
         read_bit()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_bit" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">188</span>
+    <span class="phpdocumentor-element-found-in__line">39</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_bit</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+                    <span class="phpdocumentor-signature__name">read_bit</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">bool</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1433,28 +1227,34 @@ seconds since the Unix epoch in 1-second resolution.</dd>
     <h4 class="phpdocumentor-element__name" id="method_read_double">
         read_double()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_double" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">370</span>
+    <span class="phpdocumentor-element-found-in__line">221</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_double</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
+                    <span class="phpdocumentor-signature__name">read_double</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">float</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">float</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1465,28 +1265,34 @@ seconds since the Unix epoch in 1-second resolution.</dd>
     <h4 class="phpdocumentor-element__name" id="method_read_float">
         read_float()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_float" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">359</span>
+    <span class="phpdocumentor-element-found-in__line">210</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_float</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
+                    <span class="phpdocumentor-signature__name">read_float</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">float</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">float</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">float</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1497,11 +1303,12 @@ seconds since the Unix epoch in 1-second resolution.</dd>
     <h4 class="phpdocumentor-element__name" id="method_read_long">
         read_long()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_long" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">275</span>
+    <span class="phpdocumentor-element-found-in__line">126</span>
 
     </aside>
 
@@ -1510,17 +1317,22 @@ so we return it as a string</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_long</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|string</span></code>
+                    <span class="phpdocumentor-signature__name">read_long</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int|string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int|string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1531,11 +1343,12 @@ so we return it as a string</p>
     <h4 class="phpdocumentor-element__name" id="method_read_longlong">
         read_longlong()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_longlong" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">303</span>
+    <span class="phpdocumentor-element-found-in__line">154</span>
 
     </aside>
 
@@ -1543,19 +1356,24 @@ so we return it as a string</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_longlong</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|string</span></code>
+                    <span class="phpdocumentor-signature__name">read_longlong</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
         <section class="phpdocumentor-description"><p>Since we need an unsigned value here we return it as a string.</p>
 </section>
 
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int|string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int|string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1566,11 +1384,12 @@ so we return it as a string</p>
     <h4 class="phpdocumentor-element__name" id="method_read_longstr">
         read_longstr()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_longstr" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">397</span>
+    <span class="phpdocumentor-element-found-in__line">248</span>
 
     </aside>
 
@@ -1580,17 +1399,22 @@ a plain PHP string.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_longstr</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+                    <span class="phpdocumentor-signature__name">read_longstr</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1601,28 +1425,34 @@ a plain PHP string.</p>
     <h4 class="phpdocumentor-element__name" id="method_read_octet">
         read_octet()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_octet" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">205</span>
+    <span class="phpdocumentor-element-found-in__line">56</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_octet</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
+                    <span class="phpdocumentor-signature__name">read_octet</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1633,11 +1463,12 @@ a plain PHP string.</p>
     <h4 class="phpdocumentor-element__name" id="method_read_php_int">
         read_php_int()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_php_int" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">258</span>
+    <span class="phpdocumentor-element-found-in__line">109</span>
 
     </aside>
 
@@ -1645,8 +1476,11 @@ a plain PHP string.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_php_int</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|string</span></code>
+                    <span class="phpdocumentor-signature__name">read_php_int</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
         <section class="phpdocumentor-description"><p>On 64 bit systems it will return always unsigned int
 value in 0..2^32 range.</p>
 <p>On 32 bit systems it will return signed int value in
@@ -1657,11 +1491,13 @@ value in 0..2^32 range.</p>
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int|string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int|string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1672,28 +1508,34 @@ value in 0..2^32 range.</p>
     <h4 class="phpdocumentor-element__name" id="method_read_short">
         read_short()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_short" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">227</span>
+    <span class="phpdocumentor-element-found-in__line">78</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_short</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
+                    <span class="phpdocumentor-signature__name">read_short</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1704,11 +1546,12 @@ value in 0..2^32 range.</p>
     <h4 class="phpdocumentor-element__name" id="method_read_shortstr">
         read_shortstr()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_shortstr" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">383</span>
+    <span class="phpdocumentor-element-found-in__line">234</span>
 
     </aside>
 
@@ -1717,17 +1560,22 @@ value in 0..2^32 range.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_shortstr</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+                    <span class="phpdocumentor-signature__name">read_shortstr</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1738,28 +1586,34 @@ value in 0..2^32 range.</p>
     <h4 class="phpdocumentor-element__name" id="method_read_signed_longlong">
         read_signed_longlong()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_signed_longlong" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">330</span>
+    <span class="phpdocumentor-element-found-in__line">181</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_signed_longlong</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|string</span></code>
+                    <span class="phpdocumentor-signature__name">read_signed_longlong</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int|string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int|string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1770,28 +1624,34 @@ value in 0..2^32 range.</p>
     <h4 class="phpdocumentor-element__name" id="method_read_signed_octet">
         read_signed_octet()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_signed_octet" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">216</span>
+    <span class="phpdocumentor-element-found-in__line">67</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_signed_octet</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
+                    <span class="phpdocumentor-signature__name">read_signed_octet</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1802,28 +1662,34 @@ value in 0..2^32 range.</p>
     <h4 class="phpdocumentor-element__name" id="method_read_signed_short">
         read_signed_short()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_signed_short" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">238</span>
+    <span class="phpdocumentor-element-found-in__line">89</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_signed_short</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
+                    <span class="phpdocumentor-signature__name">read_signed_short</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1834,11 +1700,12 @@ value in 0..2^32 range.</p>
     <h4 class="phpdocumentor-element__name" id="method_read_table">
         read_table()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_table" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">426</span>
+    <span class="phpdocumentor-element-found-in__line">277</span>
 
     </aside>
 
@@ -1847,15 +1714,18 @@ values are (type,value) tuples.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_table</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$returnObject</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPTable.html"><abbr title="\PhpAmqpLib\Wire\AMQPTable">AMQPTable</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">read_table</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$returnObject</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPTable.html"><abbr title="\PhpAmqpLib\Wire\AMQPTable">AMQPTable</abbr></a></span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$returnObject</span>
-                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$returnObject</span>
+                : <span class="phpdocumentor-argument-list__argument__type">bool</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">false</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>Whether to return AMQPArray instance instead of plain array</p>
 </section>
@@ -1865,11 +1735,13 @@ values are (type,value) tuples.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPTable.html"><abbr title="\PhpAmqpLib\Wire\AMQPTable">AMQPTable</abbr></a></span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPTable.html"><abbr title="\PhpAmqpLib\Wire\AMQPTable">AMQPTable</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1880,28 +1752,34 @@ values are (type,value) tuples.</p>
     <h4 class="phpdocumentor-element__name" id="method_read_table_object">
         read_table_object()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_table_object" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">451</span>
+    <span class="phpdocumentor-element-found-in__line">302</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_table_object</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPTable.html"><abbr title="\PhpAmqpLib\Wire\AMQPTable">AMQPTable</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">read_table_object</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPTable.html"><abbr title="\PhpAmqpLib\Wire\AMQPTable">AMQPTable</abbr></a></span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPTable.html"><abbr title="\PhpAmqpLib\Wire\AMQPTable">AMQPTable</abbr></a></span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|<a href="classes/PhpAmqpLib-Wire-AMQPTable.html"><abbr title="\PhpAmqpLib\Wire\AMQPTable">AMQPTable</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1912,11 +1790,12 @@ values are (type,value) tuples.</p>
     <h4 class="phpdocumentor-element__name" id="method_read_timestamp">
         read_timestamp()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_timestamp" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">414</span>
+    <span class="phpdocumentor-element-found-in__line">265</span>
 
     </aside>
 
@@ -1925,17 +1804,22 @@ seconds since the Unix epoch in 1-second resolution.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_timestamp</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|string</span></code>
+                    <span class="phpdocumentor-signature__name">read_timestamp</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int|string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int|string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1946,11 +1830,12 @@ seconds since the Unix epoch in 1-second resolution.</p>
     <h4 class="phpdocumentor-element__name" id="method_read_value">
         read_value()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_value" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">498</span>
+    <span class="phpdocumentor-element-found-in__line">357</span>
 
     </aside>
 
@@ -1958,14 +1843,17 @@ seconds since the Unix epoch in 1-second resolution.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">read_value</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$fieldType</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$collectionsAsObjects</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">read_value</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$fieldType</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$collectionsAsObjects</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$fieldType</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
+                <span class="phpdocumentor-argument-list__argument__name">$fieldType</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>One of AMQPAbstractCollection::T_* constants</p>
@@ -1973,9 +1861,9 @@ seconds since the Unix epoch in 1-second resolution.</p>
 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$collectionsAsObjects</span>
-                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$collectionsAsObjects</span>
+                : <span class="phpdocumentor-argument-list__argument__type">bool</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">false</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>Description</p>
 </section>
@@ -1984,25 +1872,23 @@ seconds since the Unix epoch in 1-second resolution.</p>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_read_value_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_value_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPDataReadException.html"><abbr title="\PhpAmqpLib\Exception\AMQPDataReadException">AMQPDataReadException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -2011,90 +1897,37 @@ seconds since the Unix epoch in 1-second resolution.</p>
             -public
                                                         "
 >
-    <h4 class="phpdocumentor-element__name" id="method_reuse">
-        reuse()
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_reuse" class="headerlink"><i class="fas fa-link"></i></a>
+    <h4 class="phpdocumentor-element__name" id="method_readFrameHeader">
+        readFrameHeader()
+        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_readFrameHeader" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">77</span>
+    <span class="phpdocumentor-element-found-in__line">344</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Resets the object from the injected param</p>
-
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">reuse</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$str</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">readFrameHeader</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array{type: int, channel: int, size: int}</span></code>
 
-        <section class="phpdocumentor-description"><p>Used to not need to create a new AMQPReader instance every time.
-when we can just pass a string and reset the object state.
-NOTE: since we are working with strings we don't need to pass an AbstractIO
-or a timeout.</p>
-</section>
-
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$str</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-            </dl>
-
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
     
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -public
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_setTimeout">
-        setTimeout()
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_setTimeout" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">583</span>
-
-    </aside>
-
-        <p class="phpdocumentor-summary">Sets the timeout (second)</p>
-
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">setTimeout</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int|float|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$timeout</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
-
-    
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$timeout</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int|float|null</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-            </dl>
-
-    
-
+            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
-        
-    
+        <span class="phpdocumentor-signature__response_type">array{type: int, channel: int, size: int}</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2104,26 +1937,30 @@ or a timeout.</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_convertByteOrder">
         convertByteOrder()
-        <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#method_convertByteOrder" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_convertByteOrder" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AbstractClient.php"><a href="files/phpamqplib-wire-abstractclient.html"><abbr title="PhpAmqpLib/Wire/AbstractClient.php">AbstractClient.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">35</span>
+    <span class="phpdocumentor-element-found-in__line">45</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">convertByteOrder</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$bytes</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+                    <span class="phpdocumentor-signature__name">convertByteOrder</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$bytes</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$bytes</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$bytes</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2132,11 +1969,13 @@ or a timeout.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2146,12 +1985,13 @@ or a timeout.</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_correctEndianness">
         correctEndianness()
-        <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#method_correctEndianness" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_correctEndianness" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AbstractClient.php"><a href="files/phpamqplib-wire-abstractclient.html"><abbr title="PhpAmqpLib/Wire/AbstractClient.php">AbstractClient.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">26</span>
+    <span class="phpdocumentor-element-found-in__line">36</span>
 
     </aside>
 
@@ -2159,14 +1999,17 @@ or a timeout.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">correctEndianness</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$bytes</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+                    <span class="phpdocumentor-signature__name">correctEndianness</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$bytes</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$bytes</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$bytes</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2175,11 +2018,13 @@ or a timeout.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2189,34 +2034,38 @@ or a timeout.</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_getBigInteger">
         getBigInteger()
-        <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#method_getBigInteger" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_getBigInteger" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AbstractClient.php"><a href="files/phpamqplib-wire-abstractclient.html"><abbr title="PhpAmqpLib/Wire/AbstractClient.php">AbstractClient.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">76</span>
+    <span class="phpdocumentor-element-found-in__line">86</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-            <span class="phpdocumentor-signature__static">static</span>    <span class="phpdocumentor-signature__name">getBigInteger</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$value</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$base</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">10</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Helper-BigInteger.html"><abbr title="\PhpAmqpLib\Helper\BigInteger">BigInteger</abbr></a></span></code>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">getBigInteger</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$value</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$base</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">10</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Helper-BigInteger.html"><abbr title="\PhpAmqpLib\Helper\BigInteger">BigInteger</abbr></a></span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$value</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$value</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$base</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">10</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$base</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">10</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
@@ -2224,11 +2073,13 @@ or a timeout.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Helper-BigInteger.html"><abbr title="\PhpAmqpLib\Helper\BigInteger">BigInteger</abbr></a></span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Helper-BigInteger.html"><abbr title="\PhpAmqpLib\Helper\BigInteger">BigInteger</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2238,26 +2089,30 @@ or a timeout.</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_getLongMSB">
         getLongMSB()
-        <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#method_getLongMSB" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_getLongMSB" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AbstractClient.php"><a href="files/phpamqplib-wire-abstractclient.html"><abbr title="PhpAmqpLib/Wire/AbstractClient.php">AbstractClient.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">44</span>
+    <span class="phpdocumentor-element-found-in__line">54</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">getLongMSB</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$longInt</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+                    <span class="phpdocumentor-signature__name">getLongMSB</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$longInt</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$longInt</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
+                <span class="phpdocumentor-argument-list__argument__name">$longInt</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2266,11 +2121,13 @@ or a timeout.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">bool</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2280,26 +2137,30 @@ or a timeout.</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_getMSB">
         getMSB()
-        <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#method_getMSB" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_getMSB" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AbstractClient.php"><a href="files/phpamqplib-wire-abstractclient.html"><abbr title="PhpAmqpLib/Wire/AbstractClient.php">AbstractClient.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">53</span>
+    <span class="phpdocumentor-element-found-in__line">63</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">getMSB</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$bytes</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+                    <span class="phpdocumentor-signature__name">getMSB</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$bytes</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$bytes</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$bytes</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2308,11 +2169,13 @@ or a timeout.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">bool</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2322,58 +2185,68 @@ or a timeout.</p>
 >
     <h4 class="phpdocumentor-element__name" id="method_isLittleEndian">
         isLittleEndian()
-        <a href="classes/PhpAmqpLib-Wire-AbstractClient.html#method_isLittleEndian" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_isLittleEndian" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AbstractClient.php"><a href="files/phpamqplib-wire-abstractclient.html"><abbr title="PhpAmqpLib/Wire/AbstractClient.php">AbstractClient.php</abbr></a></abbr>
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPByteStream.php"><a href="files/phpamqplib-wire-amqpbytestream.html"><abbr title="PhpAmqpLib/Wire/AMQPByteStream.php">AMQPByteStream.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">61</span>
+    <span class="phpdocumentor-element-found-in__line">71</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-            <span class="phpdocumentor-signature__static">static</span>    <span class="phpdocumentor-signature__name">isLittleEndian</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">isLittleEndian</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">bool</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
             -method
             -protected
-                                                        "
+                        -abstract                                "
 >
     <h4 class="phpdocumentor-element__name" id="method_rawread">
         rawread()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_rawread" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">150</span>
+    <span class="phpdocumentor-element-found-in__line">26</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">rawread</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$n</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+    <span class="phpdocumentor-signature__abstract">abstract</span>                <span class="phpdocumentor-signature__name">rawread</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$n</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$n</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
+                <span class="phpdocumentor-argument-list__argument__name">$n</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2381,41 +2254,47 @@ or a timeout.</p>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
-        Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
-    </h5>
-    <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><abbr title="\RuntimeException">RuntimeException</abbr></span>
-                                                            
-                                             
-                                    </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPDataReadException.html"><abbr title="\PhpAmqpLib\Exception\AMQPDataReadException">AMQPDataReadException</abbr></a></span>
-                                                            
-                                             
-                                    </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPNoDataException.html"><abbr title="\PhpAmqpLib\Exception\AMQPNoDataException">AMQPNoDataException</abbr></a></span>
-                                                            
-                                             
-                                    </dd>
-                        </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string</span>
-            &mdash;
         
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -protected
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_resetCounters">
+        resetCounters()
+        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_resetCounters" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">434</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">protected</span>
+                    <span class="phpdocumentor-signature__name">resetCounters</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
     
 </article>
                     <article
@@ -2427,89 +2306,34 @@ or a timeout.</p>
     <h4 class="phpdocumentor-element__name" id="method_tell">
         tell()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_tell" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">573</span>
+    <span class="phpdocumentor-element-found-in__line">429</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">tell</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
+                    <span class="phpdocumentor-signature__name">tell</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int</span>
-            &mdash;
         
     
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_wait">
-        wait()
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_wait" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">114</span>
-
-    </aside>
-
-        <p class="phpdocumentor-summary">Waits until some data is retrieved from the socket.</p>
-
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">wait</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
-
-        <section class="phpdocumentor-description"><p>AMQPTimeoutException can be raised if the timeout is set</p>
-</section>
-
-    
-    
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
-        Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
-    </h5>
-    <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPTimeoutException.html"><abbr title="\PhpAmqpLib\Exception\AMQPTimeoutException">AMQPTimeoutException</abbr></a></span>
-                                                            
-                                                 <section class="phpdocumentor-description"><p>when timeout is set and no data received</p>
-</section>
-
-                                    </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPNoDataException.html"><abbr title="\PhpAmqpLib\Exception\AMQPNoDataException">AMQPNoDataException</abbr></a></span>
-                                                            
-                                                 <section class="phpdocumentor-description"><p>when no data is ready to read from IO</p>
-</section>
-
-                                    </dd>
-                        </dl>
-
+            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
-        
-    
+        <span class="phpdocumentor-signature__response_type">int</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2520,128 +2344,124 @@ or a timeout.</p>
     <h4 class="phpdocumentor-element__name" id="method_readSignedLong">
         readSignedLong()
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_readSignedLong" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">289</span>
+    <span class="phpdocumentor-element-found-in__line">140</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">private</span>
-                <span class="phpdocumentor-signature__name">readSignedLong</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
+                    <span class="phpdocumentor-signature__name">readSignedLong</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int</span>
-            &mdash;
         
     
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -private
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_resetCounters">
-        resetCounters()
-        <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_resetCounters" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Wire/AMQPReader.php"><a href="files/phpamqplib-wire-amqpreader.html"><abbr title="PhpAmqpLib/Wire/AMQPReader.php">AMQPReader.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">596</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">private</span>
-                <span class="phpdocumentor-signature__name">resetCounters</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
-
-        <section class="phpdocumentor-description"></section>
-
-    
-    
-
+            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
-        
-    
+        <span class="phpdocumentor-signature__response_type">int</span>
+            </section>
+
 </article>
             </section>
 
         
-    <script type="text/javascript">
-        function loadExternalCodeSnippets(line) {
-            Array.prototype.slice.call(document.querySelectorAll('pre[data-src]')).forEach((pre) => {
-                var src = pre.getAttribute('data-src').replace( /\\/g, '/');
-                var extension = (src.match(/\.(\w+)$/) || [, ''])[1];
-                var language = 'php';
-
-                var code = document.createElement('code');
-                code.className = 'language-' + language;
-
-                pre.textContent = '';
-
-                pre.setAttribute('data-line', line)
-                code.textContent = 'Loading…';
-
-                pre.appendChild(code);
-
-                var xhr = new XMLHttpRequest();
-
-                xhr.open('GET', src, true);
-
-                xhr.onreadystatechange = function () {
-                    if (xhr.readyState == 4) {
-
-                        if (xhr.status < 400 && xhr.responseText) {
-                            code.textContent = xhr.responseText;
-
-                            Prism.highlightElement(code);
-                        }
-                        else if (xhr.status >= 400) {
-                            code.textContent = '✖ Error ' + xhr.status + ' while fetching file: ' + xhr.statusText;
-                        }
-                        else {
-                            code.textContent = '✖ Error: File does not exist, is empty or trying to view from localhost';
-                        }
-                    }
-                };
-
-                xhr.send(null);
-            });
-        }
-
-        var modals = document.querySelectorAll("[data-modal]");
-
-        modals.forEach(function (trigger) {
-            trigger.addEventListener("click", function (event) {
-                //event.preventDefault();
-                const modal = document.getElementById(trigger.dataset.modal);
-                modal.classList.add("phpdocumentor-modal__open");
-                loadExternalCodeSnippets(trigger.dataset.line)
-                const exits = modal.querySelectorAll("[data-exit-button]");
-                exits.forEach(function (exit) {
-                    exit.addEventListener("click", function (event) {
-                        event.preventDefault();
-                        modal.classList.remove("phpdocumentor-modal__open");
-                    });
-                });
-            });
-        });
-    </script>
-
     </article>
-                <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
+                                </section>
+                <section class="phpdocumentor-on-this-page__sidebar">
+                                
+    <section class="phpdocumentor-on-this-page__content">
+        <strong class="phpdocumentor-on-this-page__title">On this page</strong>
+
+        <ul class="phpdocumentor-list -clean">
+            <li class="phpdocumentor-on-this-page-section__title">Table Of Contents</li>
+            <li>
+                <ul class="phpdocumentor-list -clean">
+                                        <li><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#toc-constants">Constants</a></li>
+                                                            <li><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#toc-properties">Properties</a></li>
+                                                            <li><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#toc-methods">Methods</a></li>
+                                    </ul>
+            </li>
+                            <li class="phpdocumentor-on-this-page-section__title">Constants</li>
+                <li>
+                    <ul class="phpdocumentor-list -clean">
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_BIT">BIT</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_LONG">LONG</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_LONGLONG">LONGLONG</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_OCTET">OCTET</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_READ_PHP_INT">READ_PHP_INT</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_SHORT">SHORT</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_SHORTSTR">SHORTSTR</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_SIGNED_LONG">SIGNED_LONG</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_TIMESTAMP">TIMESTAMP</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#constant_PLATFORM_64BIT">PLATFORM_64BIT</a></li>
+                                            </ul>
+                </li>
+            
+                            <li class="phpdocumentor-on-this-page-section__title">Properties</li>
+                <li>
+                    <ul class="phpdocumentor-list -clean">
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#property_bigIntegers">$bigIntegers</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_bitcount">$bitcount</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_bits">$bits</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#property_isLittleEndian">$isLittleEndian</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#property_offset">$offset</a></li>
+                                            </ul>
+                </li>
+            
+                        <li class="phpdocumentor-on-this-page-section__title">Methods</li>
+            <li>
+                <ul class="phpdocumentor-list -clean">
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_close">close()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read">read()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_array">read_array()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_array_object">read_array_object()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_bit">read_bit()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_double">read_double()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_float">read_float()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_long">read_long()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_longlong">read_longlong()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_longstr">read_longstr()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_octet">read_octet()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_php_int">read_php_int()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_short">read_short()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_shortstr">read_shortstr()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_signed_longlong">read_signed_longlong()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_signed_octet">read_signed_octet()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_signed_short">read_signed_short()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_table">read_table()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_table_object">read_table_object()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_timestamp">read_timestamp()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_read_value">read_value()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_readFrameHeader">readFrameHeader()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_convertByteOrder">convertByteOrder()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_correctEndianness">correctEndianness()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_getBigInteger">getBigInteger()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_getLongMSB">getLongMSB()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_getMSB">getMSB()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPByteStream.html#method_isLittleEndian">isLittleEndian()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_rawread">rawread()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_resetCounters">resetCounters()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_tell">tell()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Wire-AMQPReader.html#method_readSignedLong">readSignedLong()</a></li>
+                                    </ul>
+            </li>
+                    </ul>
+    </section>
+
+                </section>
+                            </div>
+            <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
     <section class="phpdocumentor-search-results__dialog">
         <header class="phpdocumentor-search-results__header">
             <h2 class="phpdocumentor-search-results__title">Search results</h2>
@@ -2652,7 +2472,6 @@ or a timeout.</p>
         </section>
     </section>
 </section>
-            </div>
         </div>
         <a href="classes/PhpAmqpLib-Wire-AMQPReader.html#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
 

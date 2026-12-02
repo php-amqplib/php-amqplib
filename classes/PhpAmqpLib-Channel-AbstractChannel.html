@@ -6,11 +6,14 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base href="../">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png"/>
     <link rel="icon" href="images/favicon.ico"/>
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png"/>
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/base.css">
             <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
         <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="css/template.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0/css/all.min.css" integrity="sha256-ybRkN9dBjhcS2qrW1z+hfCxq+1aBdwyQM5wlQoQVt/0=" crossorigin="anonymous" />
@@ -19,6 +22,7 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-highlight/prism-line-highlight.css">
                 <script src="https://cdn.jsdelivr.net/npm/fuse.js@3.4.6"></script>
         <script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
+        <script src="js/template.js"></script>
         <script src="js/search.js"></script>
         <script defer src="js/searchIndex.js"></script>
     </head>
@@ -52,8 +56,8 @@
 <label class="phpdocumentor-sidebar__menu-icon" for="sidebar-button">
     Menu
 </label>
-<aside class="phpdocumentor-column -four phpdocumentor-sidebar">
-                    <section class="phpdocumentor-sidebar__category">
+<aside class="phpdocumentor-column -three phpdocumentor-sidebar">
+                    <section class="phpdocumentor-sidebar__category -namespaces">
             <h2 class="phpdocumentor-sidebar__category-header">Namespaces</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="namespaces/phpamqplib.html" class="">PhpAmqpLib</a>
@@ -90,7 +94,7 @@
             </ul>
 
                         </section>
-                <section class="phpdocumentor-sidebar__category">
+                <section class="phpdocumentor-sidebar__category -packages">
             <h2 class="phpdocumentor-sidebar__category-header">Packages</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="packages/PhpAmqpLib.html" class="">PhpAmqpLib</a>
@@ -98,21 +102,22 @@
 
                         </section>
             
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -reports">
         <h2 class="phpdocumentor-sidebar__category-header">Reports</h2>
                 <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/deprecated.html">Deprecated</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/errors.html">Errors</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/markers.html">Markers</a></h3>
     </section>
 
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -indices">
         <h2 class="phpdocumentor-sidebar__category-header">Indices</h2>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="indices/files.html">Files</a></h3>
     </section>
 </aside>
 
-            <div class="phpdocumentor-column -eight phpdocumentor-content">
-                    <ul class="phpdocumentor-breadcrumbs">
+            <div class="phpdocumentor-column -nine phpdocumentor-content">
+                                <section>
+                                        <ul class="phpdocumentor-breadcrumbs">
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/phpamqplib.html">PhpAmqpLib</a></li>
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/phpamqplib-channel.html">Channel</a></li>
     </ul>
@@ -132,331 +137,308 @@
     
     </h2>
 
+<div class="phpdocumentor-label-line">
+
+
+    <div class="phpdocumentor-label phpdocumentor-label--success"><span>Abstract</span><span>Yes</span></div>
+
+</div>
+
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">24</span>
+    <span class="phpdocumentor-element-found-in__line">25</span>
 
     </aside>
 
         
-    <section class="phpdocumentor-description"></section>
 
 
 
 
-
-
-
-
+    
+    
 <h3 id="toc">
     Table of Contents
-    <a href="#toc" class="headerlink"><i class="fas fa-link"></i></a>
+    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#toc" class="headerlink"><i class="fas fa-link"></i></a>
+
 </h3>
 
+
+
+
+
+
+
+<h4 id="toc-constants">
+    Constants
+    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#toc-constants" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
 <dl class="phpdocumentor-table-of-contents">
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#constant_PROTOCOL_080">PROTOCOL_080</a>
+    <a class="-deprecated" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#constant_PROTOCOL_080">PROTOCOL_080</a>
     <span>
-        &nbsp;= \PhpAmqpLib\Wire\Constants080::VERSION                            </span>
+        &nbsp;: mixed&nbsp;= \PhpAmqpLib\Wire\Constants080::VERSION                            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -constant -public">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#constant_PROTOCOL_091">PROTOCOL_091</a>
+    <a class="-deprecated" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#constant_PROTOCOL_091">PROTOCOL_091</a>
     <span>
-        &nbsp;= \PhpAmqpLib\Wire\Constants091::VERSION                            </span>
+        &nbsp;: mixed&nbsp;= \PhpAmqpLib\Wire\Constants091::VERSION                            </span>
 </dt>
-<dd></dd>
 
-                    <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_auto_decode">$auto_decode</a>
+    </dl>
+
+
+<h4 id="toc-properties">
+    Properties
+    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#toc-properties" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
+<dl class="phpdocumentor-table-of-contents">
+            <dt class="phpdocumentor-table-of-contents__entry -property -protected">
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_auto_decode">$auto_decode</a>
     <span>
-                        &nbsp;: bool            </span>
+                        &nbsp;: mixed            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_channel_id">$channel_id</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_channel_id">$channel_id</a>
     <span>
                         &nbsp;: int|null            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_connection">$connection</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_connection">$connection</a>
     <span>
-                        &nbsp;: null|<a href="classes/PhpAmqpLib-Connection-AbstractConnection.html"><abbr title="\PhpAmqpLib\Connection\AbstractConnection">AbstractConnection</abbr></a>            </span>
+                        &nbsp;: <a href="classes/PhpAmqpLib-Connection-AbstractConnection.html"><abbr title="\PhpAmqpLib\Connection\AbstractConnection">AbstractConnection</abbr></a>|null            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_constants">$constants</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_constants">$constants</a>
     <span>
                         &nbsp;: <a href="classes/PhpAmqpLib-Wire-Constants.html"><abbr title="\PhpAmqpLib\Wire\Constants">Constants</abbr></a>            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_debug">$debug</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_debug">$debug</a>
     <span>
                         &nbsp;: <a href="classes/PhpAmqpLib-Helper-DebugHelper.html"><abbr title="\PhpAmqpLib\Helper\DebugHelper">DebugHelper</abbr></a>            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_dispatch_reader">$dispatch_reader</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_dispatch_reader">$dispatch_reader</a>
     <span>
-                        &nbsp;: <a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a>            </span>
+                        &nbsp;: <a href="classes/PhpAmqpLib-Wire-AMQPBufferReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPBufferReader">AMQPBufferReader</abbr></a>            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_frame_queue">$frame_queue</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_frame_queue">$frame_queue</a>
     <span>
-                        &nbsp;: array&lt;string|int, mixed&gt;            </span>
+                        &nbsp;: <abbr title="\SplQueue">SplQueue</abbr>|array&lt;string|int, <a href="classes/PhpAmqpLib-Channel-Frame.html"><abbr title="\PhpAmqpLib\Channel\Frame">Frame</abbr></a>&gt;            </span>
 </dt>
 <dd>Lower level queue for frames</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_maxBodySize">$maxBodySize</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_maxBodySize">$maxBodySize</a>
     <span>
                         &nbsp;: int            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_method_queue">$method_queue</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_method_queue">$method_queue</a>
     <span>
                         &nbsp;: array&lt;string|int, mixed&gt;            </span>
 </dt>
 <dd>Higher level queue for methods</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_methodMap">$methodMap</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_methodMap">$methodMap</a>
     <span>
                         &nbsp;: <a href="classes/PhpAmqpLib-Helper-Protocol-MethodMap080.html"><abbr title="\PhpAmqpLib\Helper\Protocol\MethodMap080">MethodMap080</abbr></a>|<a href="classes/PhpAmqpLib-Helper-Protocol-MethodMap091.html"><abbr title="\PhpAmqpLib\Helper\Protocol\MethodMap091">MethodMap091</abbr></a>            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_msg_property_reader">$msg_property_reader</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_msg_property_reader">$msg_property_reader</a>
     <span>
-                        &nbsp;: <a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a>            </span>
+                        &nbsp;: <a href="classes/PhpAmqpLib-Wire-AMQPBufferReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPBufferReader">AMQPBufferReader</abbr></a>            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_protocolVersion">$protocolVersion</a>
+    <a class="-deprecated" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_protocolVersion">$protocolVersion</a>
     <span>
                         &nbsp;: string            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_protocolWriter">$protocolWriter</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_protocolWriter">$protocolWriter</a>
     <span>
                         &nbsp;: <a href="classes/PhpAmqpLib-Helper-Protocol-Protocol080.html"><abbr title="\PhpAmqpLib\Helper\Protocol\Protocol080">Protocol080</abbr></a>|<a href="classes/PhpAmqpLib-Helper-Protocol-Protocol091.html"><abbr title="\PhpAmqpLib\Helper\Protocol\Protocol091">Protocol091</abbr></a>            </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_wait_content_reader">$wait_content_reader</a>
-    <span>
-                        &nbsp;: <a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a>            </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -property -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_waitHelper">$waitHelper</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_waitHelper">$waitHelper</a>
     <span>
                         &nbsp;: <a href="classes/PhpAmqpLib-Helper-Protocol-Wait080.html"><abbr title="\PhpAmqpLib\Helper\Protocol\Wait080">Wait080</abbr></a>|<a href="classes/PhpAmqpLib-Helper-Protocol-Wait091.html"><abbr title="\PhpAmqpLib\Helper\Protocol\Wait091">Wait091</abbr></a>            </span>
 </dt>
-<dd></dd>
 
-                <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method___construct">__construct()</a>
+    </dl>
+
+<h4 id="toc-methods">
+    Methods
+    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#toc-methods" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
+<dl class="phpdocumentor-table-of-contents">
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method___construct">__construct()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_dispatch">dispatch()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_dispatch">dispatch()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getChannelId">getChannelId()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getChannelId">getChannelId()</a>
     <span>
                                 &nbsp;: int|null    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getConnection">getConnection()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getConnection">getConnection()</a>
     <span>
                                 &nbsp;: <a href="classes/PhpAmqpLib-Connection-AbstractConnection.html"><abbr title="\PhpAmqpLib\Connection\AbstractConnection">AbstractConnection</abbr></a>|null    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getMethodQueue">getMethodQueue()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getMethodQueue">getMethodQueue()</a>
     <span>
                                 &nbsp;: array&lt;string|int, mixed&gt;    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getProtocolVersion">getProtocolVersion()</a>
+    <a class="-deprecated" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getProtocolVersion">getProtocolVersion()</a>
     <span>
                                 &nbsp;: string    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_hasPendingMethods">hasPendingMethods()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_hasPendingMethods">hasPendingMethods()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_next_frame">next_frame()</a>
-    <span>
-                                &nbsp;: array&lt;string|int, mixed&gt;|mixed    </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_setBodySizeLimit">setBodySizeLimit()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_setBodySizeLimit">setBodySizeLimit()</a>
     <span>
                                 &nbsp;: $this    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_wait">wait()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_wait">wait()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
 <dd>Wait for some expected AMQP methods and dispatch to them.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_wait_content">wait_content()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_wait_content">wait_content()</a>
     <span>
                                 &nbsp;: <a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a>    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_build_method_signature">build_method_signature()</a>
-    <span>
-                                &nbsp;: string    </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_createMessage">createMessage()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_createMessage">createMessage()</a>
     <span>
                                 &nbsp;: <a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a>    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_dispatch_deferred_method">dispatch_deferred_method()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_dispatch_deferred_method">dispatch_deferred_method()</a>
     <span>
                                 &nbsp;: mixed    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_dispatch_to_handler">dispatch_to_handler()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_dispatch_to_handler">dispatch_to_handler()</a>
     <span>
-                                &nbsp;: mixed    </span>
+                                &nbsp;: void    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_extract_args">extract_args()</a>
-    <span>
-                                &nbsp;: string    </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_maybe_wait_for_content">maybe_wait_for_content()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_maybe_wait_for_content">maybe_wait_for_content()</a>
     <span>
                                 &nbsp;: <a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a>|null    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_prepare_method_frame">prepare_method_frame()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_next_frame">next_frame()</a>
+    <span>
+                                &nbsp;: <a href="classes/PhpAmqpLib-Channel-Frame.html"><abbr title="\PhpAmqpLib\Channel\Frame">Frame</abbr></a>    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_onConnectionClosed">onConnectionClosed()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+<dd>Called when a connection-closed exception is cought. Override in subclass that need to perform cleanup.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_parseMethod">parseMethod()</a>
+    <span>
+                                &nbsp;: <a href="classes/PhpAmqpLib-Channel-Method.html"><abbr title="\PhpAmqpLib\Channel\Method">Method</abbr></a>    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_prepare_method_frame">prepare_method_frame()</a>
     <span>
                                 &nbsp;: <a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a>    </span>
 </dt>
 <dd>This is here for performance reasons to batch calls to fwrite from basic.publish</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_process_deferred_methods">process_deferred_methods()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_process_deferred_methods">process_deferred_methods()</a>
     <span>
                                 &nbsp;: array&lt;string|int, mixed&gt;    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_send_method_frame">send_method_frame()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_send_method_frame">send_method_frame()</a>
     <span>
-                                &nbsp;: mixed    </span>
+                                &nbsp;: void    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_should_dispatch_method">should_dispatch_method()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_should_dispatch_method">should_dispatch_method()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_body_frame">validate_body_frame()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_frame">validate_frame()</a>
     <span>
-                                &nbsp;: mixed    </span>
+                                &nbsp;: void    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_frame">validate_frame()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_frame_payload">validate_frame_payload()</a>
     <span>
-                                &nbsp;: mixed    </span>
+                                &nbsp;: void    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_frame_payload">validate_frame_payload()</a>
+    <a class="" href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_method_frame">validate_method_frame()</a>
     <span>
-                                &nbsp;: mixed    </span>
+                                &nbsp;: void    </span>
 </dt>
-<dd></dd>
 
-            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_header_frame">validate_header_frame()</a>
-    <span>
-                                &nbsp;: mixed    </span>
-</dt>
-<dd></dd>
-
-            <dt class="phpdocumentor-table-of-contents__entry -method -protected">
-    <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_method_frame">validate_method_frame()</a>
-    <span>
-                                &nbsp;: mixed    </span>
-</dt>
-<dd></dd>
-
-        </dl>
+    </dl>
 
 
 
@@ -465,20 +447,29 @@
         <h3 class="phpdocumentor-elements__header" id="constants">
             Constants
             <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#constants" class="headerlink"><i class="fas fa-link"></i></a>
+
         </h3>
                     <article class="phpdocumentor-element -constant -public -deprecated">
     <h4 class="phpdocumentor-element__name" id="constant_PROTOCOL_080">
         PROTOCOL_080
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#constant_PROTOCOL_080" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
 
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">29</span>
+    <span class="phpdocumentor-element-found-in__line">30</span>
 
     </aside>
 
+    
+                <div class="phpdocumentor-admonition">
+        <svg class="phpdocumentor-admonition__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+            <article>
+                
+            </article>
+        </div>
     
     <code class="phpdocumentor-signature phpdocumentor-code -deprecated">
     <span class="phpdocumentor-signature__visibility">public</span>
@@ -489,37 +480,32 @@
 
 
     
-        <section class="phpdocumentor-description"></section>
-
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
-        Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
-    </h5>
-    <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">deprecated</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                                
-                                             
-                                    </dd>
-                        </dl>
+    
 
-</article>
+        
+    </article>
                     <article class="phpdocumentor-element -constant -public -deprecated">
     <h4 class="phpdocumentor-element__name" id="constant_PROTOCOL_091">
         PROTOCOL_091
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#constant_PROTOCOL_091" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
 
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">34</span>
+    <span class="phpdocumentor-element-found-in__line">35</span>
 
     </aside>
 
+    
+                <div class="phpdocumentor-admonition">
+        <svg class="phpdocumentor-admonition__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+            <article>
+                
+            </article>
+        </div>
     
     <code class="phpdocumentor-signature phpdocumentor-code -deprecated">
     <span class="phpdocumentor-signature__visibility">public</span>
@@ -530,24 +516,11 @@
 
 
     
-        <section class="phpdocumentor-description"></section>
-
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
-        Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
-    </h5>
-    <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">deprecated</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                                
-                                             
-                                    </dd>
-                        </dl>
+    
 
-</article>
+        
+    </article>
             </section>
 
         
@@ -555,19 +528,21 @@
         <h3 class="phpdocumentor-elements__header" id="properties">
             Properties
             <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#properties" class="headerlink"><i class="fas fa-link"></i></a>
+
         </h3>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_auto_decode">
         $auto_decode
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_auto_decode" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
@@ -577,9 +552,10 @@
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">bool</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">mixed</span>
     <span class="phpdocumentor-signature__name">$auto_decode</span>
      = <span class="phpdocumentor-signature__default-value">false</span></code>
 
@@ -587,19 +563,23 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_channel_id">
         $channel_id
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_channel_id" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
@@ -609,15 +589,19 @@
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">int|null</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">int|null</span>
     <span class="phpdocumentor-signature__name">$channel_id</span>
-    </code>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
 
     
     
     
+
+        
+        
 
 </article>
                     <article
@@ -625,31 +609,36 @@
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_connection">
         $connection
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_connection" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">58</span>
+    <span class="phpdocumentor-element-found-in__line">57</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">null|<a href="classes/PhpAmqpLib-Connection-AbstractConnection.html"><abbr title="\PhpAmqpLib\Connection\AbstractConnection">AbstractConnection</abbr></a></span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Connection-AbstractConnection.html"><abbr title="\PhpAmqpLib\Connection\AbstractConnection">AbstractConnection</abbr></a>|null</span>
     <span class="phpdocumentor-signature__name">$connection</span>
-    </code>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
 
     
     
     
+
+        
+        
 
 </article>
                     <article
@@ -657,13 +646,14 @@
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_constants">
         $constants
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_constants" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
@@ -673,9 +663,10 @@
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Wire-Constants.html"><abbr title="\PhpAmqpLib\Wire\Constants">Constants</abbr></a></span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Wire-Constants.html"><abbr title="\PhpAmqpLib\Wire\Constants">Constants</abbr></a></span>
     <span class="phpdocumentor-signature__name">$constants</span>
     </code>
 
@@ -683,19 +674,23 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_debug">
         $debug
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_debug" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
@@ -705,9 +700,10 @@
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Helper-DebugHelper.html"><abbr title="\PhpAmqpLib\Helper\DebugHelper">DebugHelper</abbr></a></span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Helper-DebugHelper.html"><abbr title="\PhpAmqpLib\Helper\DebugHelper">DebugHelper</abbr></a></span>
     <span class="phpdocumentor-signature__name">$debug</span>
     </code>
 
@@ -715,277 +711,23 @@
     
     
 
+        
+        
+
 </article>
                     <article
         class="
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
     <h4 class="phpdocumentor-element__name" id="property_dispatch_reader">
         $dispatch_reader
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_dispatch_reader" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">85</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a></span>
-    <span class="phpdocumentor-signature__name">$dispatch_reader</span>
-    </code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_frame_queue">
-        $frame_queue
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_frame_queue" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">40</span>
-
-    </aside>
-
-        <p class="phpdocumentor-summary">Lower level queue for frames</p>
-
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">array&lt;string|int, mixed&gt;</span>
-    <span class="phpdocumentor-signature__name">$frame_queue</span>
-     = <span class="phpdocumentor-signature__default-value">array()</span></code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_maxBodySize">
-        $maxBodySize
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_maxBodySize" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">64</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">int</span>
-    <span class="phpdocumentor-signature__name">$maxBodySize</span>
-    </code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_method_queue">
-        $method_queue
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_method_queue" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">46</span>
-
-    </aside>
-
-        <p class="phpdocumentor-summary">Higher level queue for methods</p>
-
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">array&lt;string|int, mixed&gt;</span>
-    <span class="phpdocumentor-signature__name">$method_queue</span>
-     = <span class="phpdocumentor-signature__default-value">array()</span></code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_methodMap">
-        $methodMap
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_methodMap" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">73</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Helper-Protocol-MethodMap080.html"><abbr title="\PhpAmqpLib\Helper\Protocol\MethodMap080">MethodMap080</abbr></a>|<a href="classes/PhpAmqpLib-Helper-Protocol-MethodMap091.html"><abbr title="\PhpAmqpLib\Helper\Protocol\MethodMap091">MethodMap091</abbr></a></span>
-    <span class="phpdocumentor-signature__name">$methodMap</span>
-    </code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_msg_property_reader">
-        $msg_property_reader
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_msg_property_reader" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">79</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a></span>
-    <span class="phpdocumentor-signature__name">$msg_property_reader</span>
-    </code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_protocolVersion">
-        $protocolVersion
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_protocolVersion" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">61</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type">string</span>
-    <span class="phpdocumentor-signature__name">$protocolVersion</span>
-    </code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_protocolWriter">
-        $protocolWriter
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_protocolWriter" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">67</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Helper-Protocol-Protocol080.html"><abbr title="\PhpAmqpLib\Helper\Protocol\Protocol080">Protocol080</abbr></a>|<a href="classes/PhpAmqpLib-Helper-Protocol-Protocol091.html"><abbr title="\PhpAmqpLib\Helper\Protocol\Protocol091">Protocol091</abbr></a></span>
-    <span class="phpdocumentor-signature__name">$protocolWriter</span>
-    </code>
-
-    
-    
-    
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="property_wait_content_reader">
-        $wait_content_reader
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_wait_content_reader" class="headerlink"><i class="fas fa-link"></i></a>
-        <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
@@ -995,15 +737,19 @@
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a></span>
-    <span class="phpdocumentor-signature__name">$wait_content_reader</span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Wire-AMQPBufferReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPBufferReader">AMQPBufferReader</abbr></a></span>
+    <span class="phpdocumentor-signature__name">$dispatch_reader</span>
     </code>
 
     
     
     
+
+        
+        
 
 </article>
                     <article
@@ -1011,31 +757,303 @@
             phpdocumentor-element
             -property
             -protected
-                                                        "
+                                                                    "
 >
-    <h4 class="phpdocumentor-element__name" id="property_waitHelper">
-        $waitHelper
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_waitHelper" class="headerlink"><i class="fas fa-link"></i></a>
+    <h4 class="phpdocumentor-element__name" id="property_frame_queue">
+        $frame_queue
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_frame_queue" class="headerlink"><i class="fas fa-link"></i></a>
+
         <span class="phpdocumentor-element__modifiers">
-                                </span>
+                                            </span>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">70</span>
+    <span class="phpdocumentor-element-found-in__line">41</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Lower level queue for frames</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type"><abbr title="\SplQueue">SplQueue</abbr>|array&lt;string|int, <a href="classes/PhpAmqpLib-Channel-Frame.html"><abbr title="\PhpAmqpLib\Channel\Frame">Frame</abbr></a>&gt;</span>
+    <span class="phpdocumentor-signature__name">$frame_queue</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_maxBodySize">
+        $maxBodySize
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_maxBodySize" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">65</span>
 
     </aside>
 
     
+    
     <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-        <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Helper-Protocol-Wait080.html"><abbr title="\PhpAmqpLib\Helper\Protocol\Wait080">Wait080</abbr></a>|<a href="classes/PhpAmqpLib-Helper-Protocol-Wait091.html"><abbr title="\PhpAmqpLib\Helper\Protocol\Wait091">Wait091</abbr></a></span>
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">int</span>
+    <span class="phpdocumentor-signature__name">$maxBodySize</span>
+     = <span class="phpdocumentor-signature__default-value">0</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_method_queue">
+        $method_queue
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_method_queue" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">47</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Higher level queue for methods</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">array&lt;string|int, mixed&gt;</span>
+    <span class="phpdocumentor-signature__name">$method_queue</span>
+     = <span class="phpdocumentor-signature__default-value">[]</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_methodMap">
+        $methodMap
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_methodMap" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">74</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Helper-Protocol-MethodMap080.html"><abbr title="\PhpAmqpLib\Helper\Protocol\MethodMap080">MethodMap080</abbr></a>|<a href="classes/PhpAmqpLib-Helper-Protocol-MethodMap091.html"><abbr title="\PhpAmqpLib\Helper\Protocol\MethodMap091">MethodMap091</abbr></a></span>
+    <span class="phpdocumentor-signature__name">$methodMap</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_msg_property_reader">
+        $msg_property_reader
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_msg_property_reader" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">79</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Wire-AMQPBufferReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPBufferReader">AMQPBufferReader</abbr></a></span>
+    <span class="phpdocumentor-signature__name">$msg_property_reader</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+                        -deprecated                                            "
+>
+    <h4 class="phpdocumentor-element__name" id="property_protocolVersion">
+        $protocolVersion
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_protocolVersion" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">63</span>
+
+    </aside>
+
+    
+                <div class="phpdocumentor-admonition">
+        <svg class="phpdocumentor-admonition__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+            <article>
+                
+            </article>
+        </div>
+    
+    <code class="phpdocumentor-code phpdocumentor-signature -deprecated">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">string</span>
+    <span class="phpdocumentor-signature__name">$protocolVersion</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_protocolWriter">
+        $protocolWriter
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_protocolWriter" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">68</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Helper-Protocol-Protocol080.html"><abbr title="\PhpAmqpLib\Helper\Protocol\Protocol080">Protocol080</abbr></a>|<a href="classes/PhpAmqpLib-Helper-Protocol-Protocol091.html"><abbr title="\PhpAmqpLib\Helper\Protocol\Protocol091">Protocol091</abbr></a></span>
+    <span class="phpdocumentor-signature__name">$protocolWriter</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_waitHelper">
+        $waitHelper
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_waitHelper" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">71</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type"><a href="classes/PhpAmqpLib-Helper-Protocol-Wait080.html"><abbr title="\PhpAmqpLib\Helper\Protocol\Wait080">Wait080</abbr></a>|<a href="classes/PhpAmqpLib-Helper-Protocol-Wait091.html"><abbr title="\PhpAmqpLib\Helper\Protocol\Wait091">Wait091</abbr></a></span>
     <span class="phpdocumentor-signature__name">$waitHelper</span>
     </code>
 
     
     
     
+
+        
+        
 
 </article>
             </section>
@@ -1044,6 +1062,7 @@
         <h3 class="phpdocumentor-elements__header" id="methods">
             Methods
             <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#methods" class="headerlink"><i class="fas fa-link"></i></a>
+
         </h3>
                     <article
         class="phpdocumentor-element
@@ -1054,32 +1073,36 @@
     <h4 class="phpdocumentor-element__name" id="method___construct">
         __construct()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method___construct" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">92</span>
+    <span class="phpdocumentor-element-found-in__line">89</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Connection-AbstractConnection.html"><abbr title="\PhpAmqpLib\Connection\AbstractConnection">AbstractConnection</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$connection</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$channel_id</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpAmqpLib-Connection-AbstractConnection.html"><abbr title="\PhpAmqpLib\Connection\AbstractConnection">AbstractConnection</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$connection</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$channel_id</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$connection</span>
-                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Connection-AbstractConnection.html"><abbr title="\PhpAmqpLib\Connection\AbstractConnection">AbstractConnection</abbr></a></span>
+                <span class="phpdocumentor-argument-list__argument__name">$connection</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpAmqpLib-Connection-AbstractConnection.html"><abbr title="\PhpAmqpLib\Connection\AbstractConnection">AbstractConnection</abbr></a></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$channel_id</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
+                <span class="phpdocumentor-argument-list__argument__name">$channel_id</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -1087,25 +1110,23 @@
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method___construct_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method___construct_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPRuntimeException.html"><abbr title="\PhpAmqpLib\Exception\AMQPRuntimeException">AMQPRuntimeException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -1117,39 +1138,43 @@
     <h4 class="phpdocumentor-element__name" id="method_dispatch">
         dispatch()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_dispatch" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">195</span>
+    <span class="phpdocumentor-element-found-in__line">192</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">dispatch</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$method_sig</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$args</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$amqpMessage</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">dispatch</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$method_sig</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$args</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$amqpMessage</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$method_sig</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$method_sig</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$args</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$args</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$amqpMessage</span>
-                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a>|null</span>
+                <span class="phpdocumentor-argument-list__argument__name">$amqpMessage</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a>|null</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -1157,25 +1182,23 @@
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_dispatch_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_dispatch_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPRuntimeException.html"><abbr title="\PhpAmqpLib\Exception\AMQPRuntimeException">AMQPRuntimeException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -1187,28 +1210,34 @@
     <h4 class="phpdocumentor-element__name" id="method_getChannelId">
         getChannelId()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getChannelId" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">144</span>
+    <span class="phpdocumentor-element-found-in__line">142</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getChannelId</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|null</span></code>
+                    <span class="phpdocumentor-signature__name">getChannelId</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|null</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">int|null</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int|null</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1219,28 +1248,34 @@
     <h4 class="phpdocumentor-element__name" id="method_getConnection">
         getConnection()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getConnection" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">167</span>
+    <span class="phpdocumentor-element-found-in__line">164</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getConnection</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Connection-AbstractConnection.html"><abbr title="\PhpAmqpLib\Connection\AbstractConnection">AbstractConnection</abbr></a>|null</span></code>
+                    <span class="phpdocumentor-signature__name">getConnection</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Connection-AbstractConnection.html"><abbr title="\PhpAmqpLib\Connection\AbstractConnection">AbstractConnection</abbr></a>|null</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Connection-AbstractConnection.html"><abbr title="\PhpAmqpLib\Connection\AbstractConnection">AbstractConnection</abbr></a>|null</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Connection-AbstractConnection.html"><abbr title="\PhpAmqpLib\Connection\AbstractConnection">AbstractConnection</abbr></a>|null</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1251,74 +1286,92 @@
     <h4 class="phpdocumentor-element__name" id="method_getMethodQueue">
         getMethodQueue()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getMethodQueue" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">175</span>
+    <span class="phpdocumentor-element-found-in__line">172</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">getMethodQueue</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span></code>
+                    <span class="phpdocumentor-signature__name">getMethodQueue</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
             -method
             -public
-                                    -static                    "
+            -deprecated                        -static                    "
 >
     <h4 class="phpdocumentor-element__name" id="method_getProtocolVersion">
         getProtocolVersion()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getProtocolVersion" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">130</span>
+    <span class="phpdocumentor-element-found-in__line">128</span>
 
     </aside>
 
     
-    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <code class="phpdocumentor-code phpdocumentor-signature -deprecated">
     <span class="phpdocumentor-signature__visibility">public</span>
-            <span class="phpdocumentor-signature__static">static</span>    <span class="phpdocumentor-signature__name">getProtocolVersion</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">getProtocolVersion</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+                <div class="phpdocumentor-admonition">
+        <svg class="phpdocumentor-admonition__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+            <article>
+                
+            </article>
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_getProtocolVersion_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getProtocolVersion_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPOutOfRangeException.html"><abbr title="\PhpAmqpLib\Exception\AMQPOutOfRangeException">AMQPOutOfRangeException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1329,70 +1382,34 @@
     <h4 class="phpdocumentor-element__name" id="method_hasPendingMethods">
         hasPendingMethods()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_hasPendingMethods" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">183</span>
+    <span class="phpdocumentor-element-found-in__line">180</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">hasPendingMethods</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+                    <span class="phpdocumentor-signature__name">hasPendingMethods</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
     
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">bool</span>
-            &mdash;
         
     
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -public
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_next_frame">
-        next_frame()
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_next_frame" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">227</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">next_frame</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int|float|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$timeout</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|mixed</span></code>
-
-    
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$timeout</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int|float|null</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-            </dl>
-
-    
-
+            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|mixed</span>
-            &mdash;
-        
-    
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1403,25 +1420,29 @@
     <h4 class="phpdocumentor-element__name" id="method_setBodySizeLimit">
         setBodySizeLimit()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_setBodySizeLimit" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">153</span>
+    <span class="phpdocumentor-element-found-in__line">151</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">setBodySizeLimit</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$max_bytes</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+                    <span class="phpdocumentor-signature__name">setBodySizeLimit</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$max_bytes</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$max_bytes</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
+                <span class="phpdocumentor-argument-list__argument__name">$max_bytes</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int|null</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                     <section class="phpdocumentor-description"><p>Max message body size for this channel</p>
@@ -1432,11 +1453,13 @@
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">$this</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">$this</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1447,11 +1470,12 @@
     <h4 class="phpdocumentor-element__name" id="method_wait">
         wait()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_wait" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">335</span>
+    <span class="phpdocumentor-element-found-in__line">324</span>
 
     </aside>
 
@@ -1459,8 +1483,11 @@
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">wait</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$allowed_methods</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$non_blocking</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int|float|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$timeout</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">wait</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__type">array&lt;string|int, mixed&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$allowed_methods</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$non_blocking</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">int|float|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$timeout</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">0</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
         <section class="phpdocumentor-description"><p>Unexpected methods are queued up for later calls to this PHP
 method.</p>
 </section>
@@ -1468,72 +1495,58 @@ method.</p>
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$allowed_methods</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|null</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$allowed_methods</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, mixed&gt;|null</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">null</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$non_blocking</span>
-                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$non_blocking</span>
+                : <span class="phpdocumentor-argument-list__argument__type">bool</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">false</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$timeout</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int|float|null</span>
-                            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$timeout</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int|float|null</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">0</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_wait_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_wait_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPOutOfBoundsException.html"><abbr title="\PhpAmqpLib\Exception\AMQPOutOfBoundsException">AMQPOutOfBoundsException</abbr></a></span>
-                                                            
-                                             
-                                    </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPRuntimeException.html"><abbr title="\PhpAmqpLib\Exception\AMQPRuntimeException">AMQPRuntimeException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPTimeoutException.html"><abbr title="\PhpAmqpLib\Exception\AMQPTimeoutException">AMQPTimeoutException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPConnectionClosedException.html"><abbr title="\PhpAmqpLib\Exception\AMQPConnectionClosedException">AMQPConnectionClosedException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
+                                    </dd>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPOutOfBoundsException.html"><abbr title="\PhpAmqpLib\Exception\AMQPOutOfBoundsException">AMQPOutOfBoundsException</abbr></a></span>
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -1545,84 +1558,52 @@ method.</p>
     <h4 class="phpdocumentor-element__name" id="method_wait_content">
         wait_content()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_wait_content" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">268</span>
+    <span class="phpdocumentor-element-found-in__line">266</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                <span class="phpdocumentor-signature__name">wait_content</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">wait_content</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
     
     
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_wait_content_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_wait_content_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPRuntimeException.html"><abbr title="\PhpAmqpLib\Exception\AMQPRuntimeException">AMQPRuntimeException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
+                                    </dd>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPInvalidFrameException.html"><abbr title="\PhpAmqpLib\Exception\AMQPInvalidFrameException">AMQPInvalidFrameException</abbr></a></span>
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span>
-            &mdash;
         
     
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_build_method_signature">
-        build_method_signature()
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_build_method_signature" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">482</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">build_method_signature</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$payload</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
-
-    
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$payload</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-            </dl>
-
-    
-
+            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string</span>
-            &mdash;
-        
-    
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1633,32 +1614,36 @@ method.</p>
     <h4 class="phpdocumentor-element__name" id="method_createMessage">
         createMessage()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_createMessage" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">293</span>
+    <span class="phpdocumentor-element-found-in__line">282</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">createMessage</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$propertyReader</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$contentReader</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">createMessage</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$propertyReader</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$bodySize</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$propertyReader</span>
-                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a></span>
+                <span class="phpdocumentor-argument-list__argument__name">$propertyReader</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$contentReader</span>
-                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-AMQPReader.html"><abbr title="\PhpAmqpLib\Wire\AMQPReader">AMQPReader</abbr></a></span>
+                <span class="phpdocumentor-argument-list__argument__name">$bodySize</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -1667,11 +1652,13 @@ method.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1682,25 +1669,29 @@ method.</p>
     <h4 class="phpdocumentor-element__name" id="method_dispatch_deferred_method">
         dispatch_deferred_method()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_dispatch_deferred_method" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">416</span>
+    <span class="phpdocumentor-element-found-in__line">403</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">dispatch_deferred_method</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$queued_method</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">dispatch_deferred_method</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$queued_method</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$queued_method</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;</span>
+                <span class="phpdocumentor-argument-list__argument__name">$queued_method</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, mixed&gt;</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -1709,10 +1700,8 @@ method.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -1724,33 +1713,37 @@ method.</p>
     <h4 class="phpdocumentor-element__name" id="method_dispatch_to_handler">
         dispatch_to_handler()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_dispatch_to_handler" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">528</span>
+    <span class="phpdocumentor-element-found-in__line">490</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">dispatch_to_handler</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">callable&nbsp;</span><span class="phpdocumentor-signature__argument__name">$handler</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$arguments</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">[]</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">dispatch_to_handler</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">callable&nbsp;</span><span class="phpdocumentor-signature__argument__name">$handler</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$arguments</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">[]</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$handler</span>
-                : <span class="phpdocumentor-signature__argument__return-type">callable</span>
+                <span class="phpdocumentor-argument-list__argument__name">$handler</span>
+                : <span class="phpdocumentor-argument-list__argument__type">callable</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$arguments</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">[]</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$arguments</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, mixed&gt;</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">[]</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
@@ -1758,52 +1751,8 @@ method.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
     
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_extract_args">
-        extract_args()
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_extract_args" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">493</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">extract_args</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$payload</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
-
-    
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$payload</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-            </dl>
-
-    
-
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">string</span>
-            &mdash;
-        
     
 </article>
                     <article
@@ -1815,25 +1764,29 @@ method.</p>
     <h4 class="phpdocumentor-element__name" id="method_maybe_wait_for_content">
         maybe_wait_for_content()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_maybe_wait_for_content" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">514</span>
+    <span class="phpdocumentor-element-found-in__line">476</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">maybe_wait_for_content</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$method_sig</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a>|null</span></code>
+                    <span class="phpdocumentor-signature__name">maybe_wait_for_content</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$method_sig</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a>|null</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$method_sig</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$method_sig</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -1842,11 +1795,144 @@ method.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a>|null</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Message-AMQPMessage.html"><abbr title="\PhpAmqpLib\Message\AMQPMessage">AMQPMessage</abbr></a>|null</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -protected
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_next_frame">
+        next_frame()
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_next_frame" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">224</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">protected</span>
+                    <span class="phpdocumentor-signature__name">next_frame</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__type">int|float|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$timeout</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">0</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Channel-Frame.html"><abbr title="\PhpAmqpLib\Channel\Frame">Frame</abbr></a></span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$timeout</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int|float|null</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">0</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Channel-Frame.html"><abbr title="\PhpAmqpLib\Channel\Frame">Frame</abbr></a></span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -protected
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_onConnectionClosed">
+        onConnectionClosed()
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_onConnectionClosed" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">500</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Called when a connection-closed exception is cought. Override in subclass that need to perform cleanup.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">protected</span>
+                    <span class="phpdocumentor-signature__name">onConnectionClosed</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -protected
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_parseMethod">
+        parseMethod()
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_parseMethod" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">453</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">protected</span>
+                    <span class="phpdocumentor-signature__name">parseMethod</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$payload</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Channel-Method.html"><abbr title="\PhpAmqpLib\Channel\Method">Method</abbr></a></span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$payload</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Channel-Method.html"><abbr title="\PhpAmqpLib\Channel\Method">Method</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1857,11 +1943,12 @@ method.</p>
     <h4 class="phpdocumentor-element__name" id="method_prepare_method_frame">
         prepare_method_frame()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_prepare_method_frame" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">259</span>
+    <span class="phpdocumentor-element-found-in__line">256</span>
 
     </aside>
 
@@ -1869,29 +1956,32 @@ method.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">prepare_method_frame</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$method_sig</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a>|string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$args</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">&#039;&#039;</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$pkt</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">prepare_method_frame</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$method_sig</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a>|string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$args</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">''</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$pkt</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a></span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$method_sig</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;</span>
+                <span class="phpdocumentor-argument-list__argument__name">$method_sig</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, mixed&gt;</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$args</span>
-                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a>|string</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">&#039;&#039;</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$args</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a>|string</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">''</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$pkt</span>
-                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a></span>
-                 = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$pkt</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a></span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">null</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
@@ -1899,11 +1989,13 @@ method.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a></span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1914,26 +2006,30 @@ method.</p>
     <h4 class="phpdocumentor-element__name" id="method_process_deferred_methods">
         process_deferred_methods()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_process_deferred_methods" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">391</span>
+    <span class="phpdocumentor-element-found-in__line">378</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">process_deferred_methods</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$allowed_methods</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span></code>
+                    <span class="phpdocumentor-signature__name">process_deferred_methods</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__type">array&lt;string|int, mixed&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$allowed_methods</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$allowed_methods</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|null</span>
-                            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$allowed_methods</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, mixed&gt;|null</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">null</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
@@ -1941,11 +2037,13 @@ method.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -1956,33 +2054,37 @@ method.</p>
     <h4 class="phpdocumentor-element__name" id="method_send_method_frame">
         send_method_frame()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_send_method_frame" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">242</span>
+    <span class="phpdocumentor-element-found-in__line">239</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">send_method_frame</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$method_sig</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a>|string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$args</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">&#039;&#039;</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">send_method_frame</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$method_sig</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a>|string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$args</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">''</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$method_sig</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;</span>
+                <span class="phpdocumentor-argument-list__argument__name">$method_sig</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, mixed&gt;</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$args</span>
-                : <span class="phpdocumentor-signature__argument__return-type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a>|string</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">&#039;&#039;</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$args</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpAmqpLib-Wire-AMQPWriter.html"><abbr title="\PhpAmqpLib\Wire\AMQPWriter">AMQPWriter</abbr></a>|string</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">''</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
@@ -1990,10 +2092,8 @@ method.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -2005,32 +2105,36 @@ method.</p>
     <h4 class="phpdocumentor-element__name" id="method_should_dispatch_method">
         should_dispatch_method()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_should_dispatch_method" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">503</span>
+    <span class="phpdocumentor-element-found-in__line">465</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">should_dispatch_method</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$allowed_methods</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$method_sig</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+                    <span class="phpdocumentor-signature__name">should_dispatch_method</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">array&lt;string|int, mixed&gt;|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$allowed_methods</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$method_sig</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$allowed_methods</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;|null</span>
+                <span class="phpdocumentor-argument-list__argument__name">$allowed_methods</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, mixed&gt;|null</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$method_sig</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$method_sig</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2039,67 +2143,13 @@ method.</p>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">bool</span>
-            &mdash;
         
     
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_validate_body_frame">
-        validate_body_frame()
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_body_frame" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">445</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">validate_body_frame</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$frame_type</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
-
-    
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$frame_type</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-            </dl>
-
-    
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
-        Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
-    </h5>
-    <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPInvalidFrameException.html"><abbr title="\PhpAmqpLib\Exception\AMQPInvalidFrameException">AMQPInvalidFrameException</abbr></a></span>
-                                                            
-                                             
-                                    </dd>
-                        </dl>
-
+            <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
-        
-    
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -2110,39 +2160,36 @@ method.</p>
     <h4 class="phpdocumentor-element__name" id="method_validate_frame">
         validate_frame()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_frame" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">455</span>
+    <span class="phpdocumentor-element-found-in__line">424</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">validate_frame</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$frameType</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$expectedType</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$expectedMessage</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">validate_frame</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpAmqpLib-Channel-Frame.html"><abbr title="\PhpAmqpLib\Channel\Frame">Frame</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$frame</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$expectedType</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$frameType</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
+                <span class="phpdocumentor-argument-list__argument__name">$frame</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpAmqpLib-Channel-Frame.html"><abbr title="\PhpAmqpLib\Channel\Frame">Frame</abbr></a></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$expectedType</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$expectedMessage</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$expectedType</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2150,11 +2197,23 @@ method.</p>
             </dl>
 
     
+    <h5 class="phpdocumentor-tag-list__heading" id="method_validate_frame_tags">
+        Tags
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_frame_tags" class="headerlink"><i class="fas fa-link"></i></a>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPInvalidFrameException.html"><abbr title="\PhpAmqpLib\Exception\AMQPInvalidFrameException">AMQPInvalidFrameException</abbr></a></span>
+                                                                                    
+                                    </dd>
+                        </dl>
+
         
+    
     
 </article>
                     <article
@@ -2166,25 +2225,29 @@ method.</p>
     <h4 class="phpdocumentor-element__name" id="method_validate_frame_payload">
         validate_frame_payload()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_frame_payload" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">471</span>
+    <span class="phpdocumentor-element-found-in__line">441</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">validate_frame_payload</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$payload</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">validate_frame_payload</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpAmqpLib-Channel-Frame.html"><abbr title="\PhpAmqpLib\Channel\Frame">Frame</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$frame</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$payload</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$frame</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpAmqpLib-Channel-Frame.html"><abbr title="\PhpAmqpLib\Channel\Frame">Frame</abbr></a></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2192,81 +2255,27 @@ method.</p>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_validate_frame_payload_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_frame_payload_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPOutOfBoundsException.html"><abbr title="\PhpAmqpLib\Exception\AMQPOutOfBoundsException">AMQPOutOfBoundsException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
-                        </dl>
-
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
-        
-    
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -protected
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_validate_header_frame">
-        validate_header_frame()
-        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_header_frame" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">436</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">validate_header_frame</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$frame_type</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
-
-    
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$frame_type</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-            </dl>
-
-    
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
-        Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
-    </h5>
-    <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPInvalidFrameException.html"><abbr title="\PhpAmqpLib\Exception\AMQPInvalidFrameException">AMQPInvalidFrameException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
                     <article
@@ -2278,25 +2287,29 @@ method.</p>
     <h4 class="phpdocumentor-element__name" id="method_validate_method_frame">
         validate_method_frame()
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_method_frame" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="PhpAmqpLib/Channel/AbstractChannel.php"><a href="files/phpamqplib-channel-abstractchannel.html"><abbr title="PhpAmqpLib/Channel/AbstractChannel.php">AbstractChannel.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">427</span>
+    <span class="phpdocumentor-element-found-in__line">414</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">protected</span>
-                <span class="phpdocumentor-signature__name">validate_method_frame</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$frame_type</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">validate_method_frame</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpAmqpLib-Channel-Frame.html"><abbr title="\PhpAmqpLib\Channel\Frame">Frame</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$frame</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$frame_type</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
+                <span class="phpdocumentor-argument-list__argument__name">$frame</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpAmqpLib-Channel-Frame.html"><abbr title="\PhpAmqpLib\Channel\Frame">Frame</abbr></a></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -2304,93 +2317,107 @@ method.</p>
             </dl>
 
     
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+    <h5 class="phpdocumentor-tag-list__heading" id="method_validate_method_frame_tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_method_frame_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/PhpAmqpLib-Exception-AMQPInvalidFrameException.html"><abbr title="\PhpAmqpLib\Exception\AMQPInvalidFrameException">AMQPInvalidFrameException</abbr></a></span>
-                                                            
-                                             
+                                                                                    
                                     </dd>
                         </dl>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">mixed</span>
-            &mdash;
         
+    
     
 </article>
             </section>
 
         
-    <script type="text/javascript">
-        function loadExternalCodeSnippets(line) {
-            Array.prototype.slice.call(document.querySelectorAll('pre[data-src]')).forEach((pre) => {
-                var src = pre.getAttribute('data-src').replace( /\\/g, '/');
-                var extension = (src.match(/\.(\w+)$/) || [, ''])[1];
-                var language = 'php';
-
-                var code = document.createElement('code');
-                code.className = 'language-' + language;
-
-                pre.textContent = '';
-
-                pre.setAttribute('data-line', line)
-                code.textContent = 'Loading…';
-
-                pre.appendChild(code);
-
-                var xhr = new XMLHttpRequest();
-
-                xhr.open('GET', src, true);
-
-                xhr.onreadystatechange = function () {
-                    if (xhr.readyState == 4) {
-
-                        if (xhr.status < 400 && xhr.responseText) {
-                            code.textContent = xhr.responseText;
-
-                            Prism.highlightElement(code);
-                        }
-                        else if (xhr.status >= 400) {
-                            code.textContent = '✖ Error ' + xhr.status + ' while fetching file: ' + xhr.statusText;
-                        }
-                        else {
-                            code.textContent = '✖ Error: File does not exist, is empty or trying to view from localhost';
-                        }
-                    }
-                };
-
-                xhr.send(null);
-            });
-        }
-
-        var modals = document.querySelectorAll("[data-modal]");
-
-        modals.forEach(function (trigger) {
-            trigger.addEventListener("click", function (event) {
-                //event.preventDefault();
-                const modal = document.getElementById(trigger.dataset.modal);
-                modal.classList.add("phpdocumentor-modal__open");
-                loadExternalCodeSnippets(trigger.dataset.line)
-                const exits = modal.querySelectorAll("[data-exit-button]");
-                exits.forEach(function (exit) {
-                    exit.addEventListener("click", function (event) {
-                        event.preventDefault();
-                        modal.classList.remove("phpdocumentor-modal__open");
-                    });
-                });
-            });
-        });
-    </script>
-
     </article>
-                <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
+                                </section>
+                <section class="phpdocumentor-on-this-page__sidebar">
+                                
+    <section class="phpdocumentor-on-this-page__content">
+        <strong class="phpdocumentor-on-this-page__title">On this page</strong>
+
+        <ul class="phpdocumentor-list -clean">
+            <li class="phpdocumentor-on-this-page-section__title">Table Of Contents</li>
+            <li>
+                <ul class="phpdocumentor-list -clean">
+                                        <li><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#toc-constants">Constants</a></li>
+                                                            <li><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#toc-properties">Properties</a></li>
+                                                            <li><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#toc-methods">Methods</a></li>
+                                    </ul>
+            </li>
+                            <li class="phpdocumentor-on-this-page-section__title">Constants</li>
+                <li>
+                    <ul class="phpdocumentor-list -clean">
+                                                    <li class="-deprecated"><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#constant_PROTOCOL_080">PROTOCOL_080</a></li>
+                                                    <li class="-deprecated"><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#constant_PROTOCOL_091">PROTOCOL_091</a></li>
+                                            </ul>
+                </li>
+            
+                            <li class="phpdocumentor-on-this-page-section__title">Properties</li>
+                <li>
+                    <ul class="phpdocumentor-list -clean">
+                                                    <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_auto_decode">$auto_decode</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_channel_id">$channel_id</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_connection">$connection</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_constants">$constants</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_debug">$debug</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_dispatch_reader">$dispatch_reader</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_frame_queue">$frame_queue</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_maxBodySize">$maxBodySize</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_method_queue">$method_queue</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_methodMap">$methodMap</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_msg_property_reader">$msg_property_reader</a></li>
+                                                    <li class="-deprecated"><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_protocolVersion">$protocolVersion</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_protocolWriter">$protocolWriter</a></li>
+                                                    <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#property_waitHelper">$waitHelper</a></li>
+                                            </ul>
+                </li>
+            
+                        <li class="phpdocumentor-on-this-page-section__title">Methods</li>
+            <li>
+                <ul class="phpdocumentor-list -clean">
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method___construct">__construct()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_dispatch">dispatch()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getChannelId">getChannelId()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getConnection">getConnection()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getMethodQueue">getMethodQueue()</a></li>
+                                            <li class="-deprecated"><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_getProtocolVersion">getProtocolVersion()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_hasPendingMethods">hasPendingMethods()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_setBodySizeLimit">setBodySizeLimit()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_wait">wait()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_wait_content">wait_content()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_createMessage">createMessage()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_dispatch_deferred_method">dispatch_deferred_method()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_dispatch_to_handler">dispatch_to_handler()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_maybe_wait_for_content">maybe_wait_for_content()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_next_frame">next_frame()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_onConnectionClosed">onConnectionClosed()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_parseMethod">parseMethod()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_prepare_method_frame">prepare_method_frame()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_process_deferred_methods">process_deferred_methods()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_send_method_frame">send_method_frame()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_should_dispatch_method">should_dispatch_method()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_frame">validate_frame()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_frame_payload">validate_frame_payload()</a></li>
+                                            <li class=""><a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#method_validate_method_frame">validate_method_frame()</a></li>
+                                    </ul>
+            </li>
+                    </ul>
+    </section>
+
+                </section>
+                            </div>
+            <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
     <section class="phpdocumentor-search-results__dialog">
         <header class="phpdocumentor-search-results__header">
             <h2 class="phpdocumentor-search-results__title">Search results</h2>
@@ -2401,7 +2428,6 @@ method.</p>
         </section>
     </section>
 </section>
-            </div>
         </div>
         <a href="classes/PhpAmqpLib-Channel-AbstractChannel.html#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
 
