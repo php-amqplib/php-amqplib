@@ -421,6 +421,7 @@ class AMQPMessage
      * Returns the properties content
      *
      * @return array
+     * @deprecated Use getProperties() instead
      */
     public function get_properties()
     {
@@ -431,10 +432,11 @@ class AMQPMessage
      * Returns the properties content
      *
      * @return array
+     * @since 3.8.0
      */
     public function getProperties()
     {
-        return $this->get_properties();
+        return $this->properties;
     }
 
     /**
