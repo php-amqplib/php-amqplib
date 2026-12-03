@@ -6,15 +6,14 @@ use PhpAmqpLib\Channel\AMQPChannel;
 use PhpAmqpLib\Connection\AbstractConnection;
 use PhpAmqpLib\Connection\Heartbeat\PCNTLHeartbeatSender;
 use PhpAmqpLib\Message\AMQPMessage;
-use PhpAmqpLib\Tests\Functional\AbstractConnectionTest;
+use PhpAmqpLib\Tests\Functional\AbstractConnectionTestCase;
 
 /**
  * @group connection
  * @group signals
  * @requires extension pcntl
- * @requires PHP 7.1
  */
-class SignalHeartbeatTest extends AbstractConnectionTest
+class SignalHeartbeatTest extends AbstractConnectionTestCase
 {
     /** @var AbstractConnection */
     protected $connection;
@@ -45,7 +44,7 @@ class SignalHeartbeatTest extends AbstractConnectionTest
         $this->sender = new PCNTLHeartbeatSender($this->connection);
         $this->channel = $this->connection->channel();
         $this->channel->exchange_declare($this->exchangeName, 'direct', false, false, false);
-        list($this->queueName, ,) = $this->channel->queue_declare();
+        list($this->queueName, ,) = $this->channel->queue_declare('', false, true);
         $this->channel->queue_bind($this->queueName, $this->exchangeName, $this->queueName);
     }
 

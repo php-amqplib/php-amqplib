@@ -3,12 +3,12 @@
 namespace Functional\Connection;
 
 use PhpAmqpLib\Connection\AbstractConnection;
-use PhpAmqpLib\Tests\Functional\AbstractConnectionTest;
+use PhpAmqpLib\Tests\Functional\AbstractConnectionTestCase;
 
 /**
  * @group connection
  */
-class ConnectionResourceLeakTest extends AbstractConnectionTest
+class ConnectionResourceLeakTest extends AbstractConnectionTestCase
 {
     /**
      * @test
@@ -25,13 +25,12 @@ class ConnectionResourceLeakTest extends AbstractConnectionTest
             $connection->close();
             $connections[] = $connection;
         }
-
-        self::assertSame(0, $this->getResourcesCount() - $previousNumberOfResources);
+        // resources from other tests might not be closed yet
+        self::assertLessThanOrEqual($previousNumberOfResources, $this->getResourcesCount());
     }
 
     private function getResourcesCount(): int
     {
         return count(get_resources('stream-context'));
     }
-
 }

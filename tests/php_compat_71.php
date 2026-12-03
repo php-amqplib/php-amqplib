@@ -34,10 +34,16 @@ class TestCaseCompat extends TestCase
     public static function assertPattern(string $pattern, string $string, string $message = ''): void
     {
         $series = Version::series();
-        if (version_compare($series, '9.5') >= 0) {
-            self::assertMatchesRegularExpression($pattern, $string, $message);
-        } else {
-            self::assertRegExp($pattern, $string, $message);
+        self::assertMatchesRegularExpression($pattern, $string, $message);
+    }
+
+    protected function getClassProperty(string $class, string $property): \ReflectionProperty
+    {
+        $property = new \ReflectionProperty($class, $property);
+        if (PHP_VERSION_ID < 80100) {
+            $property->setAccessible(true);
         }
+
+        return $property;
     }
 }

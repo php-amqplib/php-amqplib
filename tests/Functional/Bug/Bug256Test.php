@@ -3,13 +3,13 @@
 namespace PhpAmqpLib\Tests\Functional\Bug;
 
 use PhpAmqpLib\Message\AMQPMessage;
-use PhpAmqpLib\Tests\Functional\AbstractConnectionTest;
+use PhpAmqpLib\Tests\Functional\AbstractConnectionTestCase;
 use PhpAmqpLib\Wire\AMQPTable;
 
 /**
  * @group connection
  */
-class Bug256Test extends AbstractConnectionTest
+class Bug256Test extends AbstractConnectionTestCase
 {
     protected $exchangeName = 'test_exchange';
 
@@ -37,7 +37,7 @@ class Bug256Test extends AbstractConnectionTest
         $this->connection2 = $this->connection_create('stream');
         $this->channel2 = $this->connection->channel();
 
-        list($this->queueName, ,) = $this->channel2->queue_declare();
+        list($this->queueName, ,) = $this->channel2->queue_declare('', false, true);
         $this->channel2->queue_bind($this->queueName, $this->exchangeName, $this->queueName);
     }
 

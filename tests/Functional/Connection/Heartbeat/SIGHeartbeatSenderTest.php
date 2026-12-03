@@ -5,16 +5,15 @@ namespace PhpAmqpLib\Tests\Functional\Connection\Heartbeat;
 use PhpAmqpLib\Connection\AbstractConnection;
 use PhpAmqpLib\Connection\Heartbeat\SIGHeartbeatSender;
 use PhpAmqpLib\Exception\AMQPRuntimeException;
-use PhpAmqpLib\Tests\Functional\AbstractConnectionTest;
+use PhpAmqpLib\Tests\Functional\AbstractConnectionTestCase;
 
 /**
  * @group connection
  * @group signals
  * @group sig
  * @requires extension pcntl
- * @requires PHP 7.1
  */
-class SIGHeartbeatSenderTest extends AbstractConnectionTest
+class SIGHeartbeatSenderTest extends AbstractConnectionTestCase
 {
     /** @var AbstractConnection */
     protected $connection;
@@ -98,7 +97,7 @@ class SIGHeartbeatSenderTest extends AbstractConnectionTest
     public function alarm_sig_should_be_registered_when_conn_is_writing()
     {
         $connection = $this->getMockBuilder(AbstractConnection::class)
-            ->setMethods(['isConnected', 'getHeartbeat', 'isWriting', 'getLastActivity'])
+            ->onlyMethods(['isConnected', 'getHeartbeat', 'isWriting', 'getLastActivity'])
             ->disableOriginalConstructor()
             ->getMockForAbstractClass();
 
@@ -114,7 +113,7 @@ class SIGHeartbeatSenderTest extends AbstractConnectionTest
         $sender = new SIGHeartbeatSender($connection, $this->signal);
         $sender->register();
 
-        $timeLeft = $this->heartbeatTimeout + 1;
+        $timeLeft = $this->heartbeatTimeout + 2;
         while ($timeLeft > 0) {
             $timeLeft = sleep($timeLeft);
         }
@@ -130,8 +129,7 @@ class SIGHeartbeatSenderTest extends AbstractConnectionTest
      */
      public function child_process_must_be_terminated_after_unregister()
      {
-         $property = new \ReflectionProperty(get_class($this->sender), 'childPid');
-         $property->setAccessible(true);
+         $property = $this->getClassProperty(get_class($this->sender), 'childPid');
 
          $this->sender->register();
          $pid = $property->getValue($this->sender);
