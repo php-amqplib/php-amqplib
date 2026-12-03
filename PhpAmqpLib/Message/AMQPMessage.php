@@ -431,10 +431,10 @@ class AMQPMessage
     /**
      * Returns the properties content
      *
-     * @return array
-     * @since 3.8.0
+     * @return array<string, mixed>
+     * @since 3.8.1
      */
-    public function getProperties()
+    public function getProperties(): array
     {
         return $this->properties;
     }
