@@ -76,6 +76,9 @@ abstract class AbstractConnection extends AbstractChannel
     /** @var null|Wire\AMQPIOReader */
     protected $input;
 
+    /** @var array|null Frame header retained when polling before its payload arrives. */
+    private $frame_header;
+
     /** @var string */
     protected $vhost;
 
@@ -257,6 +260,7 @@ abstract class AbstractConnection extends AbstractChannel
                 parent::__construct($this, 0);
 
                 $this->input = new Wire\AMQPIOReader($this->io);
+                $this->frame_header = null;
 
                 $this->write($this->constants->getHeader());
                 // assume frame was sent successfully, used in $this->wait_channel()
@@ -421,6 +425,7 @@ abstract class AbstractConnection extends AbstractChannel
 
     protected function do_close()
     {
+        $this->frame_header = null;
         $this->frame_queue = new \SplQueue();
         $this->method_queue = [];
         $this->setIsConnected(false);
@@ -593,27 +598,49 @@ abstract class AbstractConnection extends AbstractChannel
 
         $currentTimeout = $this->input->getTimeout();
         $this->input->setTimeout($timeout);
+        $started = microtime(true);
 
         try {
-            $header = $this->input->readFrameHeader();
+            $header = $this->frame_header ?: $this->input->readFrameHeader();
             $frame_type = $header['type'];
             if (!$this->constants->isFrameType($frame_type)) {
                 throw new AMQPInvalidFrameException('Invalid frame type ' . $frame_type);
             }
+            $this->frame_header = $header;
             $size = $header['size'];
 
+            // Keep the header until its payload arrives, including across interrupted waits and polls.
+            if ($timeout > 0) {
+                $remaining = $timeout - (microtime(true) - $started);
+                if ($remaining <= 0) {
+                    throw new AMQPTimeoutException('Timeout waiting for frame payload');
+                }
+            } else {
+                $remaining = $timeout === null ? null : $this->io->getReadTimeout();
+            }
+            $this->input->setTimeout($remaining);
+            while (true) {
+                try {
+                    $payload = $this->input->read(AMQPReader::OCTET + $size);
+                    break;
+                } catch (AMQPNoDataException $e) {
+                    if ($timeout === null) {
+                        throw $e;
+                    }
+                    // A zero read timeout keeps blocking, including across signals.
+                    continue;
+                }
+            }
+            $this->frame_header = null;
+
             // payload + ch
-            $result = unpack('a' . $size . 'payload/Cch', $this->input->read(AMQPReader::OCTET + $size));
+            $result = unpack('a' . $size . 'payload/Cch', $payload);
             $ch = $result['ch'];
             $frame = new Frame($frame_type, $header['channel'], $size, $result['payload']);
         } catch (AMQPTimeoutException $e) {
-            if ($this->input) {
-                $this->input->setTimeout($currentTimeout);
-            }
-            throw $e;
-        } catch (AMQPNoDataException $e) {
-            if ($this->input) {
-                $this->input->setTimeout($currentTimeout);
+            if ($this->frame_header !== null) {
+                $this->do_close();
+                throw new AMQPConnectionClosedException('Timed out reading frame payload', 0, $e);
             }
             throw $e;
         } catch (AMQPConnectionClosedException $exception) {
@@ -624,8 +651,6 @@ abstract class AbstractConnection extends AbstractChannel
                 $this->input->setTimeout($currentTimeout);
             }
         }
-
-        $this->input->setTimeout($currentTimeout);
 
         if ($ch !== Frame::END) {
             throw new AMQPInvalidFrameException(sprintf(
@@ -649,8 +674,14 @@ abstract class AbstractConnection extends AbstractChannel
     {
         // Keeping the original timeout unchanged.
         $_timeout = $timeout;
+        $started = microtime(true);
         while (true) {
-            $start = microtime(true);
+            if ($timeout > 0) {
+                $_timeout = $timeout - (microtime(true) - $started);
+                if ($_timeout <= 0) {
+                    throw new AMQPTimeoutException('Timeout waiting on channel');
+                }
+            }
             try {
                 $frame = $this->wait_frame($_timeout);
             } catch (AMQPTimeoutException $e) {
@@ -659,7 +690,7 @@ abstract class AbstractConnection extends AbstractChannel
                     && microtime(true) - ($this->heartbeat * 2) > $this->last_frame
                 ) {
                     $this->debug->debug_msg('missed server heartbeat (at threshold * 2)');
-                    $this->setIsConnected(false);
+                    $this->do_close();
                     throw new AMQPHeartbeatMissedException('Missed server heartbeat');
                 }
 
@@ -670,15 +701,8 @@ abstract class AbstractConnection extends AbstractChannel
             $frame_channel = $frame->getChannel();
 
             if ($frame_channel === 0 && $frame->isHeartbeat()) {
-                // skip heartbeat frames and reduce the timeout by the time passed
+                // Skip heartbeat frames without extending the channel's timeout.
                 $this->debug->debug_msg('received server heartbeat');
-                if ($_timeout > 0) {
-                    $_timeout -= $this->last_frame - $start;
-                    if ($_timeout <= 0) {
-                        // If timeout has been reached, throw the exception without calling wait_frame
-                        throw new AMQPTimeoutException('Timeout waiting on channel');
-                    }
-                }
                 continue;
             }
 
