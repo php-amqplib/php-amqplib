@@ -8,17 +8,17 @@ use PhpAmqpLib\Connection\Heartbeat\PCNTLHeartbeatSender;
 use PhpAmqpLib\Exception\AMQPHeartbeatMissedException;
 use PhpAmqpLib\Exception\AMQPTimeoutException;
 use PhpAmqpLib\Message\AMQPMessage;
-use PhpAmqpLib\Tests\Functional\AbstractConnectionTest;
+use PhpAmqpLib\Tests\Functional\AbstractConnectionTestCase;
 use PhpAmqpLib\Tests\Functional\ToxiProxy;
 
 /**
- * With the incoming heartbeat check on, something must have come in from the server within two
- * heartbeat intervals. The client's own writes (its heartbeats, publishes) don't count.
+ * Checks incoming silence for polling and blocking consumers without disconnecting a publishing
+ * client whose server heartbeats remain unread.
  *
  * @group connection
  * @see https://github.com/php-amqplib/php-amqplib/issues/1227
  */
-class IncomingHeartbeatCheckTest extends AbstractConnectionTest
+class IncomingHeartbeatCheckTest extends AbstractConnectionTestCase
 {
     private const HEARTBEAT = 1;
 
