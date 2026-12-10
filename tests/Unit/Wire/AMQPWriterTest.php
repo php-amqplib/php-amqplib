@@ -5,6 +5,7 @@ namespace PhpAmqpLib\Tests\Unit\Wire;
 use PhpAmqpLib\Exception\AMQPOutOfRangeException;
 use PhpAmqpLib\Wire;
 use PhpAmqpLib\Wire\AMQPArray;
+use PhpAmqpLib\Wire\AMQPBufferReader;
 use PhpAmqpLib\Wire\AMQPTable;
 use PhpAmqpLib\Wire\AMQPWriter;
 use PhpAmqpLib\Tests\TestCaseCompat;
@@ -136,6 +137,67 @@ class AMQPWriterTest extends TestCaseCompat
 
         $expected = "\x00\x00\x00\x1e\x0ax-long-strS\x00\x00\x00\x00\x0bx-short-strs\x00";
         $this->assertEquals($expected, $writer->getvalue());
+    }
+
+    /**
+     * @test
+     */
+    public function write_floating_point_values()
+    {
+        $writer = new AMQPWriter();
+        $writer->write_float(0.001);
+        $writer->write_double(0.999);
+
+        $this->assertEquals(hex2bin('3a83126f' . '3feff7ced916872b'), $writer->getvalue());
+    }
+
+    /**
+     * @test
+     */
+    public function write_table_with_floating_point_values()
+    {
+        $this->setProtoVersion(Wire\Constants091::VERSION);
+        $writer = new AMQPWriter();
+        $writer->write_table([
+            'x-float' => ['f', 0.25],
+            'x-double' => ['d', -1.5],
+        ]);
+
+        $expected = "\x00\x00\x00\x1f\x07x-floatf\x3e\x80\x00\x00\x08x-doubled\xbf\xf8\x00\x00\x00\x00\x00\x00";
+        $this->assertEquals($expected, $writer->getvalue());
+    }
+
+    /**
+     * @test
+     */
+    public function write_AMQP_table_with_floating_point_values()
+    {
+        $this->setProtoVersion(Wire\Constants091::VERSION);
+        $table = new AMQPTable();
+        $table->set('x-float', 0.25, AMQPTable::T_FLOAT);
+        $table->set('x-double', -1.5, AMQPTable::T_DOUBLE);
+
+        $writer = new AMQPWriter();
+        $writer->write_table($table);
+
+        $expected = "\x00\x00\x00\x1f\x07x-floatf\x3e\x80\x00\x00\x08x-doubled\xbf\xf8\x00\x00\x00\x00\x00\x00";
+        $this->assertEquals($expected, $writer->getvalue());
+    }
+
+    /**
+     * @test
+     */
+    public function write_decoded_table_with_floating_point_values()
+    {
+        $this->setProtoVersion(Wire\Constants091::VERSION);
+        $data = "\x00\x00\x00\x1f\x07x-floatf\x3e\x80\x00\x00\x08x-doubled\xbf\xf8\x00\x00\x00\x00\x00\x00";
+        $reader = new AMQPBufferReader($data);
+        $table = $reader->read_table(true);
+
+        $writer = new AMQPWriter();
+        $writer->write_table($table);
+
+        $this->assertEquals($data, $writer->getvalue());
     }
 
     protected function setProtoVersion($proto)
