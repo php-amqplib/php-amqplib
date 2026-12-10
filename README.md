@@ -24,6 +24,7 @@ This library was originally used for the PHP examples in [RabbitMQ in Action](ht
     - [Connection Recovery](#connection-recovery)
     - [Unix Signals](#unix-signals)
     - [Signal-based Heartbeat](#signal-based-heartbeat)
+    - [Incoming Heartbeat Check](#incoming-heartbeat-check)
 - [Debugging](#debugging)
 - [Contributing](#tests-and-contributing)
 
@@ -243,6 +244,31 @@ $sender->register();
 
 $sender->unregister();
 ```
+
+### Incoming Heartbeat Check
+
+The default heartbeat check counts both reads and writes as activity. A connection that keeps sending can therefore
+stay open after incoming traffic stops. To check for incoming data as well, enable the option:
+
+```php
+<?php
+
+use PhpAmqpLib\Connection\AMQPConnectionConfig;
+use PhpAmqpLib\Connection\AMQPConnectionFactory;
+
+$config = new AMQPConnectionConfig();
+$config->setHeartbeat(30);
+$config->enableIncomingHeartbeatCheck(true);
+$connection = AMQPConnectionFactory::create($config);
+
+```
+
+Unread data also keeps the connection open, so a client that only publishes is not disconnected just because it
+never reads. Those bytes may be old: this check cannot establish that the peer is still reachable while they remain
+unread. A publish-only application must periodically read incoming frames to detect a later loss of incoming traffic.
+
+Leave the option off behind a proxy that sends heartbeats only to a client that sends nothing, such as AMQProxy
+before 3.2.1.
 
 ## Debugging
 
