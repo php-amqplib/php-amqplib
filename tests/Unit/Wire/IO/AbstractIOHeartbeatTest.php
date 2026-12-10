@@ -3,16 +3,16 @@
 namespace PhpAmqpLib\Tests\Unit\Wire\IO;
 
 use PhpAmqpLib\Exception\AMQPHeartbeatMissedException;
+use PhpAmqpLib\Tests\TestCaseCompat;
 use PhpAmqpLib\Wire\IO\AbstractIO;
 use PhpAmqpLib\Wire\IO\SocketIO;
 use PhpAmqpLib\Wire\IO\StreamIO;
-use PHPUnit\Framework\TestCase;
 
 /**
  * @group connection
  * @covers \PhpAmqpLib\Wire\IO\AbstractIO::checkBrokerHeartbeat()
  */
-class AbstractIOHeartbeatTest extends TestCase
+class AbstractIOHeartbeatTest extends TestCaseCompat
 {
     /**
      * @test
@@ -142,8 +142,7 @@ class AbstractIOHeartbeatTest extends TestCase
      */
     private function setSocket($io, $class, $socket): void
     {
-        $property = new \ReflectionProperty($class, 'sock');
-        $property->setAccessible(true);
+        $property = $this->getClassProperty($class, 'sock');
         $property->setValue($io, $socket);
     }
 
@@ -153,7 +152,9 @@ class AbstractIOHeartbeatTest extends TestCase
     private function hasUnreadData($io): bool
     {
         $method = new \ReflectionMethod($io, 'hasUnreadData');
-        $method->setAccessible(true);
+        if (PHP_VERSION_ID < 80100) {
+            $method->setAccessible(true);
+        }
 
         return $method->invoke($io);
     }
