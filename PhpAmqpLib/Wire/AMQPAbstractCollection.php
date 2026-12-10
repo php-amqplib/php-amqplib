@@ -110,6 +110,17 @@ abstract class AMQPAbstractCollection implements \Iterator, \ArrayAccess
     );
 
     /**
+     * Symbols that RabbitMQ also reads, but never writes, mapped to their data type.
+     * RabbitMQ reads 'L' as a signed 64-bit integer, the same as 'l'. Some clients,
+     * such as py-amqp (used by Celery and Kombu), write 64-bit integers as 'L'.
+     *
+     * @var array<string, int>
+     */
+    private static $symbol_aliases_rabbit = array(
+        'L' => self::T_INT_LONGLONG,
+    );
+
+    /**
      * @var array
      */
     protected $data = array();
@@ -472,6 +483,9 @@ abstract class AMQPAbstractCollection implements \Iterator, \ArrayAccess
     final public static function getDataTypeForSymbol($symbol)
     {
         $symbols = array_flip(self::getSupportedDataTypes());
+        if (self::isProtocol(self::PROTOCOL_RBT)) {
+            $symbols += self::$symbol_aliases_rabbit;
+        }
         if (!isset($symbols[$symbol])) {
             throw new Exception\AMQPOutOfRangeException(sprintf(
                 'AMQP-%s doesn\'t define data of type [%s]',
