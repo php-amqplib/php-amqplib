@@ -274,6 +274,32 @@ class AMQPWriter extends AMQPByteStream
     }
 
     /**
+     * Write a float as a 32-bit IEEE 754 value in network byte order
+     *
+     * @param float $n
+     * @return $this
+     */
+    public function write_float($n)
+    {
+        $this->out .= pack('G', $n);
+
+        return $this;
+    }
+
+    /**
+     * Write a float as a 64-bit IEEE 754 value in network byte order
+     *
+     * @param float $n
+     * @return $this
+     */
+    public function write_double($n)
+    {
+        $this->out .= pack('E', $n);
+
+        return $this;
+    }
+
+    /**
      * Write a string up to 255 bytes long after encoding.
      * Assume UTF-8 encoding
      *
@@ -429,6 +455,12 @@ class AMQPWriter extends AMQPByteStream
                 break;
             case AMQPAbstractCollection::T_INT_LONGLONG_U:
                 $this->write_longlong($val);
+                break;
+            case AMQPAbstractCollection::T_FLOAT:
+                $this->write_float($val);
+                break;
+            case AMQPAbstractCollection::T_DOUBLE:
+                $this->write_double($val);
                 break;
             case AMQPAbstractCollection::T_DECIMAL:
                 $this->write_octet($val->getE());
