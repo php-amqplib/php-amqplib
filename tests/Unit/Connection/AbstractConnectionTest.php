@@ -7,13 +7,70 @@ use PhpAmqpLib\Connection\AbstractConnection;
 use PhpAmqpLib\Connection\AMQPConnectionConfig;
 use PhpAmqpLib\Connection\AMQPConnectionFactory;
 use PhpAmqpLib\Exception\AMQPConnectionClosedException;
+use PhpAmqpLib\Exception\AMQPInvalidArgumentException;
 use PhpAmqpLib\Tests\Unit\Test\TestConnection;
+use PhpAmqpLib\Wire\AMQPWriter;
 use PhpAmqpLib\Wire\IO\AbstractIO;
 use PHPUnit\Framework\MockObject\MockObject;
 use PHPUnit\Framework\TestCase;
 
 class AbstractConnectionTest extends TestCase
 {
+    public static function contentBodies(): array
+    {
+        $full = str_repeat("\x00\xCE\xFF\x80", (131072 - 8) / 4);
+
+        return [
+            'empty' => [[]],
+            'binary' => [["\x00\xFF\xCE"]],
+            'exact frame' => [[$full]],
+            'one byte over' => [[$full, 'x']],
+            'two full frames' => [[$full, $full]],
+            'partial final frame' => [[$full, $full, 'end']],
+        ];
+    }
+
+    /**
+     * @dataProvider contentBodies
+     */
+    public function testPrepareContent(array $frames): void
+    {
+        $config = new AMQPConnectionConfig();
+        $config->setIsLazy(true);
+        $connection = AMQPConnectionFactory::create($config);
+        $packet = new AMQPWriter();
+        $packet->write('prefix');
+        $body = implode('', $frames);
+        $properties = "\x80\x00\x03abc";
+
+        $result = $connection->prepare_content(258, 60, 0, strlen($body), $properties, $body, $packet);
+
+        $expected = 'prefix' . hex2bin('02010200000012003c000000000000')
+            . pack('N', strlen($body)) . $properties . "\xCE";
+        foreach ($frames as $frame) {
+            $expected .= "\x03\x01\x02" . pack('N', strlen($frame)) . $frame . "\xCE";
+        }
+        self::assertSame($packet, $result);
+        self::assertSame($expected, $packet->getvalue());
+    }
+
+    public static function invalidContentFields(): array
+    {
+        return [[65536, 60, 0], [1, -1, 0], [1, 60, 65536]];
+    }
+
+    /**
+     * @dataProvider invalidContentFields
+     */
+    public function testPrepareContentRejectsInvalidFields(int $channel, int $class, int $weight): void
+    {
+        $config = new AMQPConnectionConfig();
+        $config->setIsLazy(true);
+        $connection = AMQPConnectionFactory::create($config);
+        $this->expectException(AMQPInvalidArgumentException::class);
+        $connection->prepare_content($channel, $class, $weight, 0, "\x00\x00", '', null);
+    }
+
     /**
      * @test
      */
