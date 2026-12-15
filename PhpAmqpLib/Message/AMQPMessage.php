@@ -421,8 +421,20 @@ class AMQPMessage
      * Returns the properties content
      *
      * @return array
+     * @deprecated Use getProperties() instead
      */
     public function get_properties()
+    {
+        return $this->properties;
+    }
+
+    /**
+     * Returns the properties content
+     *
+     * @return array<string, mixed>
+     * @since 3.8.1
+     */
+    public function getProperties(): array
     {
         return $this->properties;
     }
