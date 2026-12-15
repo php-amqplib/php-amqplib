@@ -205,6 +205,12 @@ See `demo/connection_recovery_consume.php` for a full example.
 
 ### Unix Signals
 
+An idle consumer can return from `wait()` when a signal arrives. Once a delivery
+has started, the client continues reading its content before calling the handler.
+A positive connection read timeout bounds the wait for missing content. If that
+wait expires, the client closes the connection and the broker can redeliver the
+unacknowledged message. A zero read timeout allows an unlimited wait.
+
 If the [PCNTL extension](http://www.php.net/manual/en/book.pcntl.php) is installed (common on Linux), signals are dispatched between consumer loops. You can register custom handlers:
 
 ```php
