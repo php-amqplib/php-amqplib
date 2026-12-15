@@ -163,6 +163,9 @@ Common connection exceptions include:
 - `\RuntimeException`
 - `\ErrorException`
 
+If `$channel->wait()` needs a new frame after the channel has closed, it throws
+`PhpAmqpLib\Exception\AMQPChannelClosedException`.
+
 **Example Recovery Loop:**
 
 ```php

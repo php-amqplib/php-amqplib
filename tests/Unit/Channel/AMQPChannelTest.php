@@ -43,6 +43,19 @@ class AMQPChannelTest extends TestCase
     /**
      * @test
      */
+    public function wait_on_closed_channel(): void
+    {
+        $connection = new TestConnection('user', 'pass', '/', false, 'PLAIN', null, '', new BufferIO());
+        $channel = new TestChannel($connection, 1);
+        $channel->close_connection();
+
+        $this->expectException(AMQPChannelClosedException::class);
+        $channel->wait();
+    }
+
+    /**
+     * @test
+     */
     public function publish_batch_failed_connection(): void
     {
         $connection = new TestConnection('user', 'pass', '/', false, 'PLAIN', null, '', new BufferIO());
