@@ -16,6 +16,7 @@ This library was originally used for the PHP examples in [RabbitMQ in Action](ht
 - [Project Status & Maintainers](#project-status--maintainers)
 - [Requirements](#requirements)
 - [Installation](#installation)
+- [Upgrading from 3.5.x to 3.6.0](#upgrading-from-35x-to-360)
 - [Quick Start](#quick-start)
 - [Advanced Usage](#advanced-usage)
     - [Batch Publishing](#batch-publishing)
@@ -72,6 +73,22 @@ Import the necessary classes:
 use PhpAmqpLib\Connection\AMQPStreamConnection;
 use PhpAmqpLib\Message\AMQPMessage;
 ```
+
+## Upgrading from 3.5.x to 3.6.0
+
+`AMQPSSLConnection` no longer accepts the `$ssl_protocol` constructor argument.
+The optional `?AMQPConnectionConfig $config` moved from the ninth position to
+the eighth. Passing the old protocol string as the eighth argument now throws
+a `TypeError`.
+
+Remove the `$ssl_protocol` argument from existing calls. If you passed a
+config object as the ninth argument, pass it eighth instead. If you omitted
+both arguments, you do not need to change the call. The `$ssl_options`
+argument is unchanged.
+
+See the [3.5.4](https://github.com/php-amqplib/php-amqplib/blob/v3.5.4/PhpAmqpLib/Connection/AMQPSSLConnection.php)
+and [3.6.0](https://github.com/php-amqplib/php-amqplib/blob/v3.6.0/PhpAmqpLib/Connection/AMQPSSLConnection.php)
+constructor signatures.
 
 ## Quick Start
 
