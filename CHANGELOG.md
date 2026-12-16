@@ -153,6 +153,17 @@
 
 [Full Changelog](https://github.com/php-amqplib/php-amqplib/compare/v3.5.4...v3.6.0)
 
+**Upgrade notes:**
+
+- `AMQPSSLConnection` no longer accepts the `$ssl_protocol` constructor argument.
+  Remove it from calls that pass it. If you supplied an
+  `AMQPConnectionConfig` as the ninth positional argument, pass it eighth
+  instead. Passing the old protocol string eighth now throws a `TypeError`.
+  Calls that omitted both arguments need no change; the `$ssl_options`
+  argument is unchanged. See the constructor signatures in
+  [v3.5.4](https://github.com/php-amqplib/php-amqplib/blob/v3.5.4/PhpAmqpLib/Connection/AMQPSSLConnection.php)
+  and [v3.6.0](https://github.com/php-amqplib/php-amqplib/blob/v3.6.0/PhpAmqpLib/Connection/AMQPSSLConnection.php).
+
 **Implemented enhancements:**
 
 - Only call fwrite\(\) if select\(\) said the fd is ready. [\#1132](https://github.com/php-amqplib/php-amqplib/pull/1132) ([Sthing](https://github.com/Sthing))
