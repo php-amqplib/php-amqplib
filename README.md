@@ -73,6 +73,8 @@ use PhpAmqpLib\Connection\AMQPStreamConnection;
 use PhpAmqpLib\Message\AMQPMessage;
 ```
 
+Upgrading an existing installation? See the [upgrade notes](UPGRADING.md).
+
 ## Quick Start
 
 To try the library, open two terminals and start a consumer and publisher.
