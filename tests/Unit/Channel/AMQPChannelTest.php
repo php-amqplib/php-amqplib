@@ -14,6 +14,20 @@ use PHPUnit\Framework\TestCase;
 
 class AMQPChannelTest extends TestCase
 {
+    public function testMultipleAckSelectsPendingTagsUpToAndIncludingTheLimit(): void
+    {
+        $connection = new TestConnection('user', 'pass', '/', false, 'PLAIN', null, '', new BufferIO());
+        $channel = new TestChannel($connection, 1);
+        $method = new \ReflectionMethod($channel, 'get_keys_less_or_equal');
+        if (PHP_VERSION_ID < 80100) {
+            $method->setAccessible(true);
+        }
+
+        $messages = array_fill_keys([1, 3, 5], new AMQPMessage());
+        self::assertSame([1, 3], $method->invoke($channel, $messages, 3));
+        self::assertSame([], $method->invoke($channel, $messages, 0));
+    }
+
     /**
      * @test
      */

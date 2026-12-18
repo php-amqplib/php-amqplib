@@ -875,20 +875,12 @@ class AMQPChannel extends AbstractChannel
     protected function get_keys_less_or_equal(array $messages, $value)
     {
         $value = (int) $value;
-        $keys = array_reduce(
-            array_keys($messages),
-            /**
-             * @param string $key
-             */
-            function ($keys, $key) use ($value) {
-                if ($key <= $value) {
-                    $keys[] = $key;
-                }
-
-                return $keys;
-            },
-            array()
-        );
+        $keys = [];
+        foreach ($messages as $key => $message) {
+            if ($key <= $value) {
+                $keys[] = $key;
+            }
+        }
 
         return $keys;
     }
