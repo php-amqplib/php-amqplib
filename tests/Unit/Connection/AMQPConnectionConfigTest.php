@@ -31,6 +31,44 @@ class AMQPConnectionConfigTest extends TestCase
 
     /**
      * @test
+     * @dataProvider stringSetters
+     */
+    public function string_settings_accept_zero_string(string $setter, string $getter)
+    {
+        $config = new AMQPConnectionConfig();
+        $config->$setter('0');
+        $this->assertSame('0', $config->$getter());
+    }
+
+    /**
+     * @test
+     * @dataProvider stringSetters
+     */
+    public function string_settings_reject_blank_string(string $setter)
+    {
+        $config = new AMQPConnectionConfig();
+
+        foreach (['', '   '] as $value) {
+            try {
+                $config->$setter($value);
+                $this->fail(sprintf('%s() accepted %s', $setter, var_export($value, true)));
+            } catch (\InvalidArgumentException $e) {
+                $this->assertStringContainsString('must be non empty string', $e->getMessage());
+            }
+        }
+    }
+
+    public static function stringSetters(): array
+    {
+        return [
+            'vhost' => ['setVhost', 'getVhost'],
+            'locale' => ['setLocale', 'getLocale'],
+            'network protocol' => ['setNetworkProtocol', 'getNetworkProtocol'],
+        ];
+    }
+
+    /**
+     * @test
      */
     public function external_auth_with_user_credentials()
     {

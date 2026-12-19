@@ -571,8 +571,7 @@ final class AMQPConnectionConfig
 
     private static function assertStringNotEmpty($value, string $param): void
     {
-        $value = trim($value);
-        if (empty($value)) {
+        if (trim($value) === '') {
             throw new InvalidArgumentException(sprintf('Parameter "%s" must be non empty string', $param));
         }
     }
