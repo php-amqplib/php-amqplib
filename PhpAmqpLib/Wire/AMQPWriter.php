@@ -2,6 +2,7 @@
 
 namespace PhpAmqpLib\Wire;
 
+use PhpAmqpLib\Channel\Frame;
 use PhpAmqpLib\Exception\AMQPInvalidArgumentException;
 use PhpAmqpLib\Exception\AMQPOutOfRangeException;
 use PhpAmqpLib\Helper\BigInteger;
@@ -16,6 +17,8 @@ class AMQPWriter extends AMQPByteStream
 
     /** @var int */
     protected $bitcount = 0;
+
+    protected const INT_MAX = self::PLATFORM_64BIT ? (1 << 32) - 1 : PHP_INT_MAX;
 
     private function flushbits()
     {
@@ -494,6 +497,42 @@ class AMQPWriter extends AMQPByteStream
                     'Unsupported type "%s"',
                     $type
                 ));
+        }
+    }
+
+    public function startFrameHeader(int $channel, int $frameLength, int $classId, int $weight): self
+    {
+        self::assertShort($channel);
+        self::assertShort($classId);
+        self::assertShort($weight);
+        self::assertLong($frameLength);
+
+        $this->out .= pack('CnNnn', Frame::TYPE_HEADER, $channel, $frameLength, $classId, $weight);
+
+        return $this;
+    }
+
+    public function startFrameBody(int $channel, int $frameLength): self
+    {
+        self::assertShort($channel);
+        self::assertLong($frameLength);
+
+        $this->out .= pack('CnN', Frame::TYPE_BODY, $channel, $frameLength);
+
+        return $this;
+    }
+
+    protected static function assertShort(int $value): void
+    {
+        if ($value < 0 || $value > 65535) {
+            throw new AMQPInvalidArgumentException('Short integer is out of range: ' . $value);
+        }
+    }
+
+    protected static function assertLong(int $value): void
+    {
+        if ($value < 0 || $value > self::INT_MAX) {
+            throw new AMQPInvalidArgumentException('Long integer is out of range: ' . $value);
         }
     }
 }
