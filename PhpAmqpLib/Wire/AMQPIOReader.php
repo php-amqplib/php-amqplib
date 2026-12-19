@@ -8,6 +8,7 @@ use PhpAmqpLib\Exception\AMQPNoDataException;
 use PhpAmqpLib\Exception\AMQPTimeoutException;
 use PhpAmqpLib\Helper\MiscHelper;
 use PhpAmqpLib\Wire\IO\AbstractIO;
+use PhpAmqpLib\Wire\IO\StreamIO;
 use RuntimeException;
 
 class AMQPIOReader extends AMQPReader
@@ -55,11 +56,22 @@ class AMQPIOReader extends AMQPReader
      */
     protected function rawread(int $n): string
     {
-        $res = '';
+        // Subclasses may override read() or select() and must use the usual path.
+        $tryRead = $n > 0 && get_class($this->io) === StreamIO::class;
         while (true) {
-            $this->wait();
+            if (!$tryRead) {
+                $this->wait();
+            }
             try {
-                $res = $this->io->read($n);
+                if ($tryRead) {
+                    $tryRead = false;
+                    $res = $this->io->readIfReady($n);
+                    if ($res === null) {
+                        continue;
+                    }
+                } else {
+                    $res = $this->io->read($n);
+                }
                 break;
             } catch (AMQPTimeoutException $e) {
                 if ($this->getTimeout() > 0) {

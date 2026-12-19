@@ -19,7 +19,7 @@ class AMQPBufferReader extends AMQPReader
     public function __construct(string $buffer)
     {
         $this->buffer = $buffer;
-        $this->length = mb_strlen($buffer, 'ASCII');
+        $this->length = strlen($buffer);
     }
 
     public function close(): void
@@ -39,7 +39,7 @@ class AMQPBufferReader extends AMQPReader
     public function reset(string $str): void
     {
         $this->buffer = $str;
-        $this->length = mb_strlen($this->buffer, 'ASCII');
+        $this->length = strlen($this->buffer);
         $this->offset = 0;
         $this->resetCounters();
     }
@@ -54,10 +54,12 @@ class AMQPBufferReader extends AMQPReader
                                             ));
         }
 
-        $res = mb_substr($this->buffer, 0, $n, 'ASCII');
-        $this->buffer = mb_substr($this->buffer, $n, null, 'ASCII');
+        $res = substr($this->buffer, $this->offset, $n);
         $this->length -= $n;
         $this->offset += $n;
+        if ($this->length === 0) {
+            $this->buffer = '';
+        }
 
         return $res;
     }
