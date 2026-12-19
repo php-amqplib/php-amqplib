@@ -7,6 +7,7 @@ use PhpAmqpLib\Channel\AMQPChannel;
 use PhpAmqpLib\Channel\Frame;
 use PhpAmqpLib\Exception\AMQPConnectionClosedException;
 use PhpAmqpLib\Exception\AMQPHeartbeatMissedException;
+use PhpAmqpLib\Exception\AMQPInvalidArgumentException;
 use PhpAmqpLib\Exception\AMQPInvalidFrameException;
 use PhpAmqpLib\Exception\AMQPIOException;
 use PhpAmqpLib\Exception\AMQPNoDataException;
@@ -128,18 +129,6 @@ abstract class AbstractConnection extends AbstractChannel
 
     /** @var AMQPConnectionConfig|null */
     protected $config;
-
-    /**
-     * Circular buffer to speed up prepare_content().
-     * Max size limited by $prepare_content_cache_max_size.
-     *
-     * @var array
-     * @see prepare_content()
-     */
-    private $prepare_content_cache = array();
-
-    /** @var int Maximal size of $prepare_content_cache */
-    private $prepare_content_cache_max_size = 100;
 
     /**
      * Maximum time to wait for channel operations, in seconds
@@ -476,53 +465,39 @@ abstract class AbstractConnection extends AbstractChannel
     {
         $pkt = $pkt ?: new AMQPWriter();
 
-        // Content already prepared ?
-        $key_cache = sprintf(
-            '%s|%s|%s|%s',
-            $channel,
-            $packed_properties,
-            $class_id,
-            $weight
-        );
-
-        if (!isset($this->prepare_content_cache[$key_cache])) {
-            $w = new AMQPWriter();
-            $w->write_octet(2);
-            $w->write_short($channel);
-            $w->write_long(mb_strlen($packed_properties, 'ASCII') + 12);
-            $w->write_short($class_id);
-            $w->write_short($weight);
-            $this->prepare_content_cache[$key_cache] = $w->getvalue();
-            if (count($this->prepare_content_cache) > $this->prepare_content_cache_max_size) {
-                reset($this->prepare_content_cache);
-                $old_key = key($this->prepare_content_cache);
-                unset($this->prepare_content_cache[$old_key]);
-            }
+        // pack() silently truncates out-of-range values.
+        if ($channel < 0 || $channel > 65535) {
+            throw new AMQPInvalidArgumentException('Short out of range: ' . $channel);
         }
-        $pkt->write($this->prepare_content_cache[$key_cache]);
+        $headerSize = strlen($packed_properties) + 12;
+        if ($headerSize > 4294967295) {
+            throw new AMQPInvalidArgumentException('Long out of range: ' . $headerSize);
+        }
+        if ($class_id < 0 || $class_id > 65535) {
+            throw new AMQPInvalidArgumentException('Short out of range: ' . $class_id);
+        }
+        if ($weight < 0 || $weight > 65535) {
+            throw new AMQPInvalidArgumentException('Short out of range: ' . $weight);
+        }
 
+        $pkt->write(pack('CnNnn', Frame::TYPE_HEADER, $channel, $headerSize, $class_id, $weight));
         $pkt->write_longlong($body_size);
         $pkt->write($packed_properties);
+        $pkt->write_octet(Frame::END);
 
-        $pkt->write_octet(0xCE);
-
-
-        // memory efficiency: walk the string instead of biting
-        // it. good for very large packets (close in size to
-        // memory_limit setting)
-        $position = 0;
-        $bodyLength = mb_strlen($body, 'ASCII');
-        while ($position < $bodyLength) {
-            $payload = mb_substr($body, $position, $this->frame_max - 8, 'ASCII');
-            $position += $this->frame_max - 8;
-
-            $pkt->write_octet(3);
-            $pkt->write_short($channel);
-            $pkt->write_long(mb_strlen($payload, 'ASCII'));
-
-            $pkt->write($payload);
-
-            $pkt->write_octet(0xCE);
+        $bodyLength = strlen($body);
+        $maxPayload = $this->frame_max - Frame::FRAME_HEADER_SIZE - 1;
+        if ($bodyLength > 0 && $bodyLength <= $maxPayload) {
+            $pkt->write(pack('CnN', Frame::TYPE_BODY, $channel, $bodyLength));
+            $pkt->write($body);
+            $pkt->write_octet(Frame::END);
+        } else {
+            for ($offset = 0; $offset < $bodyLength; $offset += $maxPayload) {
+                $payload = substr($body, $offset, $maxPayload);
+                $pkt->write(pack('CnN', Frame::TYPE_BODY, $channel, strlen($payload)));
+                $pkt->write($payload);
+                $pkt->write_octet(Frame::END);
+            }
         }
 
         return $pkt;
