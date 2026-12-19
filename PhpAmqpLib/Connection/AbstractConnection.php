@@ -136,10 +136,10 @@ abstract class AbstractConnection extends AbstractChannel
      * @var array
      * @see prepare_content()
      */
-    private $prepare_content_cache = array();
+    private array $prepare_content_cache = [];
 
     /** @var int Maximal size of $prepare_content_cache */
-    private $prepare_content_cache_max_size = 100;
+    private int $prepare_content_cache_max_size = 100;
 
     /**
      * Maximum time to wait for channel operations, in seconds
@@ -472,57 +472,45 @@ abstract class AbstractConnection extends AbstractChannel
      * @param AMQPWriter|null $pkt
      * @return AMQPWriter
      */
-    public function prepare_content($channel, $class_id, $weight, $body_size, $packed_properties, $body, $pkt)
+    public function prepare_content($channel, $class_id, $weight, $body_size, $packed_properties, $body, $pkt = null)
     {
         $pkt = $pkt ?: new AMQPWriter();
-
-        // Content already prepared ?
+        $frameLength = mb_strlen($packed_properties, 'ASCII') + 12;
         $key_cache = sprintf(
-            '%s|%s|%s|%s',
+            '%u|%u|%u|%u',
             $channel,
-            $packed_properties,
+            $frameLength,
             $class_id,
             $weight
         );
 
         if (!isset($this->prepare_content_cache[$key_cache])) {
             $w = new AMQPWriter();
-            $w->write_octet(2);
-            $w->write_short($channel);
-            $w->write_long(mb_strlen($packed_properties, 'ASCII') + 12);
-            $w->write_short($class_id);
-            $w->write_short($weight);
+            $w->startFrameHeader($channel, $frameLength, $class_id, $weight);
             $this->prepare_content_cache[$key_cache] = $w->getvalue();
             if (count($this->prepare_content_cache) > $this->prepare_content_cache_max_size) {
-                reset($this->prepare_content_cache);
-                $old_key = key($this->prepare_content_cache);
-                unset($this->prepare_content_cache[$old_key]);
+                unset($this->prepare_content_cache[array_key_first($this->prepare_content_cache)]);
             }
         }
         $pkt->write($this->prepare_content_cache[$key_cache]);
 
         $pkt->write_longlong($body_size);
         $pkt->write($packed_properties);
-
-        $pkt->write_octet(0xCE);
-
+        $pkt->write_octet(Frame::END);
 
         // memory efficiency: walk the string instead of biting
         // it. good for very large packets (close in size to
         // memory_limit setting)
         $position = 0;
         $bodyLength = mb_strlen($body, 'ASCII');
+        $chunkSize = $this->frame_max - 8;
         while ($position < $bodyLength) {
-            $payload = mb_substr($body, $position, $this->frame_max - 8, 'ASCII');
-            $position += $this->frame_max - 8;
+            $payload = mb_substr($body, $position, $chunkSize, 'ASCII');
+            $position += $chunkSize;
 
-            $pkt->write_octet(3);
-            $pkt->write_short($channel);
-            $pkt->write_long(mb_strlen($payload, 'ASCII'));
-
+            $pkt->startFrameBody($channel, mb_strlen($payload, 'ASCII'));
             $pkt->write($payload);
-
-            $pkt->write_octet(0xCE);
+            $pkt->write_octet(Frame::END);
         }
 
         return $pkt;
@@ -532,7 +520,7 @@ abstract class AbstractConnection extends AbstractChannel
      * @param int $channel
      * @param array $method_sig
      * @param AMQPWriter|string $args
-     * @param null $pkt
+     * @param AMQPWriter|null $pkt
      * @throws AMQPIOException
      */
     protected function send_channel_method_frame($channel, $method_sig, $args = '', $pkt = null)
