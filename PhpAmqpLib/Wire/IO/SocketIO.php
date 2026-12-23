@@ -60,21 +60,11 @@ class SocketIO extends AbstractIO
      */
     public function connect()
     {
-        $this->sock = socket_create(!$this->isIpv6() ? AF_INET : AF_INET6, SOCK_STREAM, SOL_TCP);
-
-        list($sec, $uSec) = MiscHelper::splitSecondsMicroseconds($this->write_timeout);
-        socket_set_option($this->sock, SOL_SOCKET, SO_SNDTIMEO, array('sec' => $sec, 'usec' => $uSec));
-        list($sec, $uSec) = MiscHelper::splitSecondsMicroseconds($this->read_timeout);
-        socket_set_option($this->sock, SOL_SOCKET, SO_RCVTIMEO, array('sec' => $sec, 'usec' => $uSec));
-
-        $this->setErrorHandler();
-        try {
-            $connected = socket_connect($this->sock, $this->host, $this->port);
-            $this->throwOnError();
-        } catch (\ErrorException $e) {
-            $connected = false;
-        } finally {
-            $this->restoreErrorHandler();
+        $isIpv6 = $this->isIpv6();
+        $connected = $this->connectSocket($isIpv6 ? AF_INET6 : AF_INET);
+        if (!$connected && $isIpv6 && $this->hasIpv4Address()) {
+            // This machine may have no IPv6, or the server may listen on IPv4 only.
+            $connected = $this->connectSocket(AF_INET);
         }
         if (!$connected) {
             $errno = socket_last_error($this->sock);
@@ -317,6 +307,39 @@ class SocketIO extends AbstractIO
     {
         parent::setErrorHandler();
         socket_clear_error($this->sock);
+    }
+
+    private function connectSocket(int $family): bool
+    {
+        // Fails when the operating system has no support for this address family.
+        $this->sock = @socket_create($family, SOCK_STREAM, SOL_TCP) ?: null;
+        if ($this->sock === null) {
+            return false;
+        }
+
+        list($sec, $uSec) = MiscHelper::splitSecondsMicroseconds($this->write_timeout);
+        socket_set_option($this->sock, SOL_SOCKET, SO_SNDTIMEO, array('sec' => $sec, 'usec' => $uSec));
+        list($sec, $uSec) = MiscHelper::splitSecondsMicroseconds($this->read_timeout);
+        socket_set_option($this->sock, SOL_SOCKET, SO_RCVTIMEO, array('sec' => $sec, 'usec' => $uSec));
+
+        $this->setErrorHandler();
+        try {
+            $connected = socket_connect($this->sock, $this->host, $this->port);
+            $this->throwOnError();
+        } catch (\ErrorException $e) {
+            $connected = false;
+        } finally {
+            $this->restoreErrorHandler();
+        }
+
+        return $connected;
+    }
+
+    private function hasIpv4Address(): bool
+    {
+        // An IPv6 address such as ::ffff:127.0.0.1 can also match an IPv4 lookup.
+        return strpos($this->host, ':') === false
+            && socket_addrinfo_lookup($this->host, null, ['ai_family' => AF_INET]) !== false;
     }
 
     private function isIpv6(): bool
