@@ -1,5 +1,6 @@
 <?php
 
+// Start this first: php amqp_message_headers_recv.php foo=bar
 require __DIR__ . '/config.php';
 
 use PhpAmqpLib\Connection\AMQPStreamConnection;
@@ -9,11 +10,22 @@ use PhpAmqpLib\Message\AMQPMessage;
 use PhpAmqpLib\Wire\AMQPTable;
 
 $headers = array_slice($argv, 1);
+$usage = "Usage: $argv[0] header1=value1 [header2=value2]\n";
 if (empty($headers)) {
-    file_put_contents('php://stderr', "Usage: $argv[0] [header1=value1] [header2=value2]\n");
+    file_put_contents('php://stderr', $usage);
     exit(1);
 }
 
+$bindArguments = [];
+foreach ($headers as $header) {
+    $parts = explode('=', $header, 2);
+    if (count($parts) !== 2 || $parts[0] === '') {
+        file_put_contents('php://stderr', $usage);
+        exit(1);
+    }
+    $bindArguments[$parts[0]] = $parts[1];
+}
+$binding = new AMQPTable($bindArguments);
 
 $connection = new AMQPStreamConnection(HOST, PORT, USER, PASS, VHOST);
 $channel = $connection->channel();
@@ -23,13 +35,7 @@ $channel->exchange_declare($exchangeName, AMQPExchangeType::HEADERS);
 
 list($queueName, ,) = $channel->queue_declare('', false, false, true);
 
-$bindArguments = [];
-foreach ($headers as $header) {
-    list ($key, $value) = explode('=', $header, 2);
-    $bindArguments[$key] = $value;
-}
-
-$channel->queue_bind($queueName, $exchangeName, '', false, new AMQPTable($bindArguments));
+$channel->queue_bind($queueName, $exchangeName, '', false, $binding);
 
 echo ' [*] Waiting for logs. To exit press CTRL+C', "\n";
 
