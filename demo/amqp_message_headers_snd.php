@@ -1,5 +1,6 @@
 <?php
 
+// Send the body from all arguments, for example: php amqp_message_headers_snd.php hello world
 require __DIR__ . '/config.php';
 
 use PhpAmqpLib\Connection\AMQPStreamConnection;
@@ -13,10 +14,7 @@ $channel = $connection->channel();
 $exchangeName = 'topic_headers_test';
 $channel->exchange_declare($exchangeName, AMQPExchangeType::HEADERS);
 
-$data = implode(' ', array_slice($argv, 2));
-if (empty($data)) {
-    $data = 'Hello World!';
-}
+$data = count($argv) > 1 ? implode(' ', array_slice($argv, 1)) : 'Hello World!';
 
 $message = new AMQPMessage($data);
 $headers = new Wire\AMQPTable(array(
