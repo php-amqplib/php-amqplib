@@ -17,7 +17,7 @@ $channel->exchange_declare($destination, AMQPExchangeType::DIRECT, false, true, 
 
 $channel->exchange_bind($destination, $source);
 
-$channel->exchange_unbind($source, $destination);
+$channel->exchange_unbind($destination, $source);
 
 $channel->close();
 $connection->close();

@@ -236,14 +236,15 @@ define('AMQP_WITHOUT_SIGNALS', true);
 If using PCNTL (Linux), you can register a heartbeat sender to keep connections alive:
 
 ```php
-use PhpAmqpLib\Heartbeat\PCNTLHeartbeatSender;
+use PhpAmqpLib\Connection\Heartbeat\PCNTLHeartbeatSender;
 
 $sender = new PCNTLHeartbeatSender($connection);
 $sender->register();
-
-// ... your code ...
-
-$sender->unregister();
+try {
+    // ... your code ...
+} finally {
+    $sender->unregister();
+}
 ```
 
 ## Debugging
@@ -261,11 +262,13 @@ define('AMQP_DEBUG', true);
 ## Tutorials
 
 - [Official RabbitMQ Tutorials](http://www.rabbitmq.com/tutorials/tutorial-one-php.html)
-- `amqp_ha_consumer.php`: Mirrored queues
-- `amqp_consumer_exclusive.php`: Fanout exchanges with exclusive queues
-- `amqp_consumer_fanout_{1,2}.php`: Fanout exchanges with named queues
-- `amqp_consumer_pcntl_heartbeat.php`: Signal-based heartbeat usage
-- `basic_get.php`: Using `basic_get` to poll for messages
+- [Choose an exchange and route messages](doc/routing.md)
+- [Declare shared and exclusive queues](doc/queues.md)
+- [Acknowledge deliveries and stop consumers](doc/consumers.md)
+- [Handle publisher confirms and mandatory returns](doc/confirms.md)
+- [Expire and dead-letter messages](doc/dead-lettering.md)
+- [Name connections and configure heartbeats](doc/connections.md)
+- [Poll for messages with `basic_get`](demo/basic_get.php)
 
 ## Contributing
 
