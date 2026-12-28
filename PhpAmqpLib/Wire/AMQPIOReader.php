@@ -2,6 +2,7 @@
 
 namespace PhpAmqpLib\Wire;
 
+use PhpAmqpLib\Exception\AMQPConnectionClosedException;
 use PhpAmqpLib\Exception\AMQPDataReadException;
 use PhpAmqpLib\Exception\AMQPIOException;
 use PhpAmqpLib\Exception\AMQPNoDataException;
@@ -55,17 +56,13 @@ class AMQPIOReader extends AMQPReader
      */
     protected function rawread(int $n): string
     {
-        $res = '';
-        while (true) {
-            $this->wait();
-            try {
-                $res = $this->io->read($n);
-                break;
-            } catch (AMQPTimeoutException $e) {
-                if ($this->getTimeout() > 0) {
-                    throw $e;
-                }
-            }
+        $this->wait();
+        try {
+            $res = $this->io->read($n);
+        } catch (AMQPTimeoutException $e) {
+            // The IO may have consumed part of the read before timing out.
+            $this->close();
+            throw new AMQPConnectionClosedException('Timed out reading incomplete data', 0, $e);
         }
         $this->offset += $n;
 

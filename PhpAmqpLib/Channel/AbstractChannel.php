@@ -10,6 +10,7 @@ use PhpAmqpLib\Exception\AMQPNoDataException;
 use PhpAmqpLib\Exception\AMQPNotImplementedException;
 use PhpAmqpLib\Exception\AMQPOutOfBoundsException;
 use PhpAmqpLib\Exception\AMQPOutOfRangeException;
+use PhpAmqpLib\Exception\AMQPTimeoutException;
 use PhpAmqpLib\Helper\DebugHelper;
 use PhpAmqpLib\Helper\Protocol\MethodMap080;
 use PhpAmqpLib\Helper\Protocol\MethodMap091;
@@ -265,7 +266,7 @@ abstract class AbstractChannel
      */
     public function wait_content(): AMQPMessage
     {
-        $frame = $this->next_frame();
+        $frame = $this->nextContentFrame();
         $this->validate_frame($frame, Frame::TYPE_HEADER);
         $payload = $frame->getPayload();
         // skip class-id and weight(4 bytes) and start from size, everything else is properties
@@ -289,7 +290,7 @@ abstract class AbstractChannel
             ->setBodySize($bodySize);
 
         while ($bodySize > $bodyReceivedBytes) {
-            $frame = $this->next_frame();
+            $frame = $this->nextContentFrame();
             // @link https://www.rabbitmq.com/resources/specs/amqp0-9-1.pdf 4.2.6.2 The Content Body
             $this->validate_frame($frame, Frame::TYPE_BODY);
             $bodyReceivedBytes += $frame->getSize();
@@ -305,6 +306,21 @@ abstract class AbstractChannel
         $message->setBody($body);
 
         return $message;
+    }
+
+    protected function nextContentFrame(): Frame
+    {
+        while (true) {
+            try {
+                return $this->next_frame($this->connection->getReadTimeout());
+            } catch (AMQPNoDataException $e) {
+                // Preserve delivery state when an unlimited wait is interrupted.
+                continue;
+            } catch (AMQPTimeoutException $e) {
+                $this->connection->do_close();
+                throw new AMQPConnectionClosedException('Timed out waiting for message content', 0, $e);
+            }
+        }
     }
 
     /**
@@ -355,7 +371,12 @@ abstract class AbstractChannel
 
             $this->debug->debug_method_signature('> %s', $method_sig);
 
-            $amqpMessage = $this->maybe_wait_for_content($method_sig);
+            try {
+                $amqpMessage = $this->maybe_wait_for_content($method_sig);
+            } catch (AMQPConnectionClosedException $exception) {
+                $this->onConnectionClosed();
+                throw $exception;
+            }
 
             if ($this->should_dispatch_method($allowed_methods, $method_sig)) {
                 return $this->dispatch($method_sig, $method->getArguments(), $amqpMessage);
