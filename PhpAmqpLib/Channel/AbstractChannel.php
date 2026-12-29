@@ -220,6 +220,7 @@ abstract class AbstractChannel
     /**
      * @param int|float|null $timeout
      * @return Frame
+     * @throws AMQPChannelClosedException
      */
     protected function next_frame(int|float|null $timeout = 0): Frame
     {
@@ -227,6 +228,10 @@ abstract class AbstractChannel
 
         if (!$this->frame_queue->isEmpty()) {
             return $this->frame_queue->dequeue();
+        }
+
+        if ($this->connection === null) {
+            throw new AMQPChannelClosedException('Channel connection is closed.');
         }
 
         return $this->connection->wait_channel($this->channel_id, $timeout);
@@ -319,6 +324,7 @@ abstract class AbstractChannel
      * @throws \PhpAmqpLib\Exception\AMQPRuntimeException
      * @throws \PhpAmqpLib\Exception\AMQPTimeoutException
      * @throws \PhpAmqpLib\Exception\AMQPConnectionClosedException
+     * @throws AMQPChannelClosedException
      * @throws AMQPOutOfBoundsException
      */
     public function wait($allowed_methods = null, $non_blocking = false, $timeout = 0)
