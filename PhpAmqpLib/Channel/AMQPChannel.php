@@ -989,10 +989,11 @@ class AMQPChannel extends AbstractChannel
         if (null !== $callback) {
             Assert::isCallable($callback);
         }
-        if ($nowait && empty($consumer_tag)) {
+        $hasConsumerTag = !empty($consumer_tag) || $consumer_tag === '0';
+        if ($nowait && !$hasConsumerTag) {
             throw new \InvalidArgumentException('Cannot start consumer without consumer_tag and no-wait=true');
         }
-        if (!empty($consumer_tag) && array_key_exists($consumer_tag, $this->callbacks)) {
+        if ($hasConsumerTag && array_key_exists($consumer_tag, $this->callbacks)) {
             throw new \InvalidArgumentException('This consumer tag is already registered.');
         }
 
