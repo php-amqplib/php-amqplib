@@ -3,7 +3,6 @@
 namespace PhpAmqpLib\Wire;
 
 use PhpAmqpLib\Exception\AMQPOutOfBoundsException;
-use PhpAmqpLib\Helper\BigInteger;
 
 /**
  * AMQP protocol decimal value.
@@ -44,10 +43,20 @@ class AMQPDecimal
      */
     public function asBCvalue()
     {
-        $n = new BigInteger($this->n);
-        $e = new BigInteger('1' . str_repeat('0', $this->e));
-        list($q) = $n->divide($e);
-        return $q->toString();
+        $digits = (string) $this->n;
+        $sign = '';
+        if (isset($digits[0]) && $digits[0] === '-') {
+            $sign = '-';
+            $digits = substr($digits, 1);
+        }
+
+        if ($this->e === 0) {
+            return $sign . $digits;
+        }
+
+        $digits = str_pad($digits, $this->e + 1, '0', STR_PAD_LEFT);
+
+        return $sign . substr($digits, 0, -$this->e) . '.' . substr($digits, -$this->e);
     }
 
     /**
