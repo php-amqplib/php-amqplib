@@ -47,6 +47,14 @@ class MiscHelperTest extends TestCaseCompat
             ['3.1', [3, 100000]],
             [3.123456, [3, 123456]],
             ['3.123456', [3, 123456]],
+            // Float remainders just below the exact microsecond count
+            // must round up instead of truncating one microsecond short
+            [3.3, [3, 300000]],
+            [2.675, [2, 675000]],
+            [1.005, [1, 5000]],
+            // Rounding up across a whole second carries into the seconds
+            [1.9999999, [2, 0]],
+            [-1.5, [-2, 500000]],
         ];
     }
 
