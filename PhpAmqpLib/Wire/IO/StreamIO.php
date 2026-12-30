@@ -18,6 +18,8 @@ class StreamIO extends AbstractIO
     /** @var null|resource */
     private $sock;
 
+    private bool $canReadBeforeSelect = false;
+
     /**
      * @param string $host
      * @param int $port
@@ -122,9 +124,10 @@ class StreamIO extends AbstractIO
             throw new AMQPIOException('Timeout could not be set');
         }
 
+        $this->canReadBeforeSelect = false;
         // php cannot capture signals while streams are blocking
         if ($this->canDispatchPcntlSignal) {
-            stream_set_blocking($this->sock, false);
+            $this->canReadBeforeSelect = stream_set_blocking($this->sock, false);
             stream_set_write_buffer($this->sock, 0);
             if (function_exists('stream_set_read_buffer')) {
                 stream_set_read_buffer($this->sock, 0);
@@ -139,6 +142,7 @@ class StreamIO extends AbstractIO
 
         $options = stream_context_get_options($context);
         if (isset($options['ssl']['crypto_method'])) {
+            $this->canReadBeforeSelect = false;
             $this->enableCrypto();
         }
 
@@ -173,9 +177,30 @@ class StreamIO extends AbstractIO
      */
     public function read($len)
     {
-        $this->check_heartbeat();
+        return $this->readBytes($len, false);
+    }
 
-        list($timeout_sec, $timeout_uSec) = MiscHelper::splitSecondsMicroseconds($this->read_timeout);
+    /**
+     * Return null if the reader needs to wait for the first byte.
+     * Once a partial read succeeds, finish it using the normal IO timeout.
+     *
+     * @internal
+     */
+    public function readIfReady(int $len): ?string
+    {
+        if (!$this->canReadBeforeSelect) {
+            return null;
+        }
+
+        // Dispatch pending signals even when the stream is continuously readable.
+        pcntl_signal_dispatch();
+
+        return $this->readBytes($len, true);
+    }
+
+    private function readBytes(int $len, bool $tryFirstByte): ?string
+    {
+        $this->check_heartbeat();
 
         $read_start = microtime(true);
         $read = 0;
@@ -202,6 +227,10 @@ class StreamIO extends AbstractIO
             }
 
             if ($buffer === '') {
+                if ($tryFirstByte && $read === 0) {
+                    return null;
+                }
+                list($timeout_sec, $timeout_uSec) = MiscHelper::splitSecondsMicroseconds($this->read_timeout);
                 $read_now = microtime(true);
                 $t_read = $read_now - $read_start;
                 if ($t_read > $this->read_timeout) {
@@ -214,7 +243,7 @@ class StreamIO extends AbstractIO
 
             $this->last_read = microtime(true);
             $read_start = $this->last_read;
-            $read += mb_strlen($buffer, 'ASCII');
+            $read += strlen($buffer);
             $data .= $buffer;
         }
 

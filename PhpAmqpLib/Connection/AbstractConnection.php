@@ -9,7 +9,6 @@ use PhpAmqpLib\Exception\AMQPConnectionClosedException;
 use PhpAmqpLib\Exception\AMQPHeartbeatMissedException;
 use PhpAmqpLib\Exception\AMQPInvalidFrameException;
 use PhpAmqpLib\Exception\AMQPIOException;
-use PhpAmqpLib\Exception\AMQPNoDataException;
 use PhpAmqpLib\Exception\AMQPRuntimeException;
 use PhpAmqpLib\Exception\AMQPSocketException;
 use PhpAmqpLib\Exception\AMQPTimeoutException;
@@ -590,20 +589,8 @@ abstract class AbstractConnection extends AbstractChannel
             }
             $size = $header['size'];
 
-            // payload + ch
-            $result = unpack('a' . $size . 'payload/Cch', $this->input->read(AMQPReader::OCTET + $size));
-            $ch = $result['ch'];
-            $frame = new Frame($frame_type, $header['channel'], $size, $result['payload']);
-        } catch (AMQPTimeoutException $e) {
-            if ($this->input) {
-                $this->input->setTimeout($currentTimeout);
-            }
-            throw $e;
-        } catch (AMQPNoDataException $e) {
-            if ($this->input) {
-                $this->input->setTimeout($currentTimeout);
-            }
-            throw $e;
+            $data = $this->input->read($size + 1);
+            $ch = ord($data[$size]);
         } catch (AMQPConnectionClosedException $exception) {
             $this->do_close();
             throw $exception;
@@ -613,8 +600,6 @@ abstract class AbstractConnection extends AbstractChannel
             }
         }
 
-        $this->input->setTimeout($currentTimeout);
-
         if ($ch !== Frame::END) {
             throw new AMQPInvalidFrameException(sprintf(
                 'Framing error, unexpected byte: %x',
@@ -622,7 +607,7 @@ abstract class AbstractConnection extends AbstractChannel
             ));
         }
 
-        return $frame;
+        return new Frame($frame_type, $header['channel'], $size, substr($data, 0, $size));
     }
 
     /**
