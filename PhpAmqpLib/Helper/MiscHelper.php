@@ -27,7 +27,20 @@ class MiscHelper
      */
     public static function splitSecondsMicroseconds($number)
     {
-        return array((int)floor($number), (int)(fmod($number, 1) * 1000000));
+        // Round to the nearest microsecond instead of truncating the
+        // float remainder: fmod(3.3, 1) * 1000000 is 299999.999..., so
+        // truncation turned a 3.3s timeout into 3s + 299999us. Working
+        // from the total also keeps the microseconds within [0, 999999]
+        // for negative values, where floor() and fmod() disagree in sign.
+        $totalMicroseconds = (int)round($number * 1000000);
+        $seconds = intdiv($totalMicroseconds, 1000000);
+        $microseconds = $totalMicroseconds - $seconds * 1000000;
+        if ($microseconds < 0) {
+            $seconds--;
+            $microseconds += 1000000;
+        }
+
+        return array($seconds, $microseconds);
     }
 
     /**
